@@ -23,65 +23,67 @@ Los ORCID están en el rango `0000-0000-0000-xxxx`, que ORCID no asigna, con dí
 Lo mínimo para todos: `nombre`, `apellidos`, `nombre_completo`, `apellidos_nombre`. Lo que sigue suma lo que usan las salidas y Thoth.
 
 ### A1 — Lucía Ferreyra Ibarra
-- nombre: Lucía · apellidos: Ferreyra Ibarra
-- orcid: 0000-0000-0000-1012
-- email_principal: lferreyra@example.org
-- sitio_web_personal: https://example.org/lferreyra
-- afiliacion_actual: Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas · facultad: Facultad de Filosofía y Letras
-- ciudad_afiliacion: Buenos Aires · pais_afiliacion: Argentina (AR)
-- ror_afiliacion_actual: https://ror.org/0081fs513
-- biografia_corta: Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX.
+- nombre:  · apellidos:
+- orcid:
+- email_principal:
+- sitio_web_personal:
+- afiliacion_actual:
+- ciudad_afiliacion:
+- ror_afiliacion_actual:
+- biografia_corta:
 
 ### A2 — Martín Ocampo
-- nombre: Martín · apellidos: Ocampo
-- orcid: 0000-0000-0000-1020
-- email_principal: mocampo@example.org
-- afiliacion_actual: Consejo Nacional de Investigaciones Científicas y Técnicas · cargo_actual: Investigador adjunto
-- ciudad_afiliacion: Buenos Aires · pais_afiliacion: Argentina (AR)
-- ror_afiliacion_actual: https://ror.org/03cqe8w59
-- biografia_corta: Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur.
+- nombre:  · apellidos:
+- orcid:
+- email_principal:
+- afiliacion_actual:
+- ciudad_afiliacion:
+- ror_afiliacion_actual:
+- biografia_corta:
 
 ### A3 — Valeria Sosa Quiroga
-- nombre: Valeria · apellidos: Sosa Quiroga
+- nombre:  · apellidos:
 - orcid: (vacío)
-- afiliacion_actual: Archivo Regional de Villa Ficticia (institución inventada, sin ROR)
-- ciudad_afiliacion: Villa Ficticia · pais_afiliacion: Argentina (AR)
-- biografia_corta: Archivista. Coordina la digitalización de fondos documentales de imprentas locales.
+- afiliacion_actual:  (institución inventada, sin ROR)
+- ciudad_afiliacion:
+- biografia_corta: .
 
 ### A4 — Ana Beatriz Moreira
-- nombre: Ana Beatriz · apellidos: Moreira
-- orcid: 0000-0000-0000-1039
-- afiliacion_actual: Universidade de São Paulo
-- ciudad_afiliacion: São Paulo · pais_afiliacion: Brasil (BR)
-- ror_afiliacion_actual: https://ror.org/036rp1748
-- idioma_nativo: portugués
-- biografia_corta: Professora de Ciência da Informação. Pesquisa a edição acadêmica em acesso aberto no Brasil.
+- nombre:  · apellidos:
+- orcid:
+- afiliacion_actual:
+- ciudad_afiliacion:
+- ror_afiliacion_actual:
+- idioma_nativo:
+- biografia_corta: .
 
 ### A5 — Diego Herrera Paz
-- nombre: Diego · apellidos: Herrera Paz
-- orcid: 0000-0000-0000-1047
-- afiliacion_actual: Universidad Nacional Autónoma de México
-- ciudad_afiliacion: Ciudad de México · pais_afiliacion: México (MX)
-- ror_afiliacion_actual: https://ror.org/01tmp8f25
-- biografia_corta: Traductor e investigador en estudios de traducción académica.
+- nombre:  · apellidos:
+- orcid:
+- afiliacion_actual:
+- ciudad_afiliacion:
+- ror_afiliacion_actual:
+- biografia_corta: .
 
 ### A6 — Elena Rivas Montes
-- nombre: Elena · apellidos: Rivas Montes
-- orcid: 0000-0000-0000-1055
-- afiliacion_actual: Universidad Nacional de La Plata
-- ciudad_afiliacion: La Plata · pais_afiliacion: Argentina (AR)
-- ror_afiliacion_actual: https://ror.org/01tjs6929
-- biografia_corta: Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial.
+- nombre:  · apellidos:
+- orcid:
+- afiliacion_actual:
+- ciudad_afiliacion:
+- ror_afiliacion_actual:
+- biografia_corta:
 
 ### A7 — Tomás Aguirre
-- nombre: Tomás · apellidos: Aguirre
+- nombre:  · apellidos:
 - Sin ORCID ni afiliación, a propósito.
-- sitio_web_personal: https://example.org/taguirre
+- sitio_web_personal:
 
 ### A8 — Carla Benítez
-- nombre: Carla · apellidos: Benítez
-- afiliacion_actual: Universidad Nacional de La Plata · ror_afiliacion_actual: https://ror.org/01tjs6929
+- nombre:  · apellidos:
+- afiliacion_actual:
+- ror_afiliacion_actual:
 
 ### A9 — Julián Paredes
-- nombre: Julián · apellidos: Paredes
-- afiliacion_actual: Universidad de Buenos Aires · ror_afiliacion_actual: https://ror.org/0081fs513
+- nombre:  · apellidos:
+- afiliacion_actual:
+- ror_afiliacion_actual:

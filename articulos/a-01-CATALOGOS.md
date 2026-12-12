@@ -1,5 +1,3 @@
-# Catálogos que ya no existen
-
 ## El problema
 
 Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.[^1]

@@ -1,5 +1,3 @@
-# Introducción
-
 ## Un problema común
 
 Los capítulos de este volumen comparten un punto de partida: el archivo de la editorial que estudian no existe, está incompleto o es inaccesible. Esa situación, lejos de ser excepcional, es la regla para la mayoría de las editoriales universitarias de América Latina.

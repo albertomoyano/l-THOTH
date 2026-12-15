@@ -43,6 +43,3 @@ Libro ficticio para verificar las salidas de libros y la exportación a Thoth. E
 - **Textos de catalogación y legales** (SC-25): sus marcadores son tuyos; cargalos como en cualquier libro.
 - **Páginas:** las escribe la composición (SC-109). No se cargan a mano.
 
-## Marca de prueba
-
-El proyecto se llama `l-THOTH` y la editorial es ficticia. Si en revistas usás otra marca (estado, nota interna), aplicala igual acá. Este libro no debe pasar a gbWeb ni depositarse en Crossref.

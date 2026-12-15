@@ -1,0 +1,17 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Dedicatoria</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">fm</bibliomisc>
+  <bibliomisc role="orden-seccion">03</bibliomisc>
+  <bibliomisc role="tipo-capitulo">dedicatoria</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

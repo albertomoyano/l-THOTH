@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-20-SOBRE-AUTORES.md" sha256="44fe2d3855e330956042cb865e4f9924f79234098e358928d9771503305b3e69"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-116" role="sobre-autores"><info>
+  <title>Sobre los autores</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">20</bibliomisc>
+  <bibliomisc role="tipo-capitulo">sobre_autores</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">15-15</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>
+<para>
+  <emphasis role="strong">Lucía Ferreyra Ibarra.</emphasis> Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina.
+</para>
+<para>
+  <emphasis role="strong">Martín Ocampo.</emphasis> Historiador, investigador del CONICET. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur.
+</para>
+<para>
+  <emphasis role="strong">Valeria Sosa Quiroga.</emphasis> Archivista. Coordina la digitalización de fondos documentales de imprentas locales.
+</para>
+<para>
+  <emphasis role="strong">Ana Beatriz Moreira.</emphasis> Profesora de Ciencia de la Información en la Universidade de São Paulo.
+</para>
+<para>
+  <emphasis role="strong">Diego Herrera Paz.</emphasis> Traductor e investigador en estudios de traducción académica, Universidad Nacional Autónoma de México.
+</para>
+<para>
+  <emphasis role="strong">Colectivo de Estudios del Libro.</emphasis> Grupo de investigación interuniversitario dedicado a la historia de la edición en América Latina.
+</para>
+</appendix>

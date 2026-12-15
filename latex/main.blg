@@ -1,0 +1,9 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is '/home/alberto/00_Produccion/Thoth/latex/main.blg'
+[48] biber:340> INFO - === mar dic 15, 2026, 00:45:03
+[61] Biber.pm:419> INFO - Reading '/home/alberto/00_Produccion/Thoth/latex/main.bcf'
+[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[108] bbl.pm:660> INFO - Writing '/home/alberto/00_Produccion/Thoth/latex/main.bbl' with encoding 'UTF-8'
+[108] bbl.pm:763> INFO - Output to /home/alberto/00_Produccion/Thoth/latex/main.bbl
+[108] Biber.pm:131> WARN - The file '/home/alberto/00_Produccion/Thoth/latex/main.bcf' does not contain any citations!
+[108] Biber.pm:133> INFO - WARNINGS: 1

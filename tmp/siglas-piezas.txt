@@ -1,0 +1,9 @@
+pieza	jats/c-fm-03-DEDICATORIA.xml
+pieza	jats/c-fm-10-PROLOGO.xml
+pieza	jats/c-fm-11-INTRODUCCION.xml
+pieza	jats/c-a-01-CATALOGOS.xml
+pieza	jats/c-a-02-IMPRENTAS.xml
+pieza	jats/c-a-03-DEPOSITO-LEGAL.xml
+pieza	jats/c-a-04-TRADUCCIONES.xml
+pieza	jats/c-bm-10-APENDICE.xml
+pieza	jats/c-bm-20-SOBRE-AUTORES.xml

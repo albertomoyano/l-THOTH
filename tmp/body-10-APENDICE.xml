@@ -1,0 +1,47 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="datos-mínimos-para-describir-un-fondo-editorial">
+  <title>Datos mínimos para describir un fondo editorial</title>
+  <table xml:id="tbl-01-apendice">
+  <title>Datos mínimos</title>
+  <?gb-cuadro cuerpo="normal" separacion="normal" columnas="texto texto" cortes="" bloques="" ancho="columna"?>
+  <tgroup cols="2">
+  <colspec colname="c1" align="left"/>
+  <colspec colname="c2" align="left"/>
+  <thead>
+  <row>
+  <entry colname="c1">Dato</entry>
+  <entry colname="c2">Descripción</entry>
+  </row>
+  </thead>
+  <tbody>
+  <row>
+  <entry colname="c1">Productor</entry>
+  <entry colname="c2">Nombre de la editorial y de la institución de la que depende</entry>
+  </row>
+  <row>
+  <entry colname="c1">Fechas</entry>
+  <entry colname="c2">Años extremos de la documentación</entry>
+  </row>
+  <row>
+  <entry colname="c1">Volumen</entry>
+  <entry colname="c2">Cantidad de cajas, metros lineales o archivos digitales</entry>
+  </row>
+  <row>
+  <entry colname="c1">Contenido</entry>
+  <entry colname="c2">Tipos de documentos: correspondencia, contratos, originales, catálogos</entry>
+  </row>
+  <row>
+  <entry colname="c1">Acceso</entry>
+  <entry colname="c2">Condiciones de consulta y de reproducción</entry>
+  </row>
+  </tbody>
+  </tgroup>
+  </table>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="identificadores">
+  <title>Identificadores</title>
+  <para>
+    Siempre que sea posible, la descripción debe incluir identificadores persistentes de la institución (ROR) y de las personas (ORCID), para que el fondo pueda vincularse con otros registros (véase <xref linkend="tbl-01-apendice"/>).
+  </para>
+</section>
+</section>

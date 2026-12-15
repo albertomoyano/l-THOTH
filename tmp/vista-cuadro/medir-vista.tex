@@ -1,0 +1,10 @@
+% medir-vista.tex — LO ESCRIBE vista_cuadro.sh. NO EDITAR
+\newsavebox{\gbvista}
+\directlua{dofile("\luaescapestring{/home/alberto/05_Proyectos/gbPublisher/.hidden/engine/vista_cuadro_medir.lua}")}
+\AtBeginDocument{\directlua{gbvista.pagina()}}
+\AddToHook{env/table/begin}{\directlua{gbvista.flotante = true}}
+\AddToHook{env/table/end}{\directlua{gbvista.flotante = false}}
+\AddToHook{env/sidewaystable/begin}{\directlua{gbvista.flotante = true}}
+\AddToHook{env/sidewaystable/end}{\directlua{gbvista.flotante = false}}
+\AddToHook{env/tabular/before}{\directlua{gbvista.empezar()}\begin{lrbox}{\gbvista}}
+\AddToHook{env/tabular/after}{\end{lrbox}\directlua{gbvista.medir()}\usebox{\gbvista}}

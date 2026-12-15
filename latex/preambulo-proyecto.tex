@@ -1,0 +1,94 @@
+% ============================================================
+% preambulo-proyecto.tex
+% ------------------------------------------------------------
+% ARCHIVO DERIVADO — GENERADO POR gbpublisher
+% NO EDITAR A MANO: SE REESCRIBE EN CADA GENERACIÓN DEL
+% main.tex. LOS CAMBIOS SE HACEN EN LA BASE.
+%
+% SÍ SE VERSIONA: EL COMMIT ES LA GARANTÍA DE TRAZA DE QUÉ SE
+% PUBLICÓ. POR ESO NO LLEVA MARCA DE TIEMPO.
+% ------------------------------------------------------------
+% ESTA CAPA SOLO DEFINE VALORES. NO CARGA NINGÚN PAQUETE.
+% VA PRIMERA PORQUE geometry Y fontspec NECESITAN LOS VALORES
+% EN EL MOMENTO DEL \usepackage.
+% ============================================================
+
+% --- PRESTACIONES DE SALIDA (derivadas de estado_libro) ---
+\newif\ifgbshowframe
+\newif\ifgbhomeoarchy
+\newif\ifgbenlaces
+\newif\ifgbcruces
+\newif\ifgbcodigocolor
+% EL MAESTRO DEL PDF/A DEFINE \gbPerfilPreservacion
+\ifdefined\gbPerfilPreservacion
+  \gbshowframefalse
+  \gbhomeoarchyfalse
+  \gbenlacestrue
+  \gbcrucesfalse
+  \gbcodigocolortrue
+\else
+  \gbshowframefalse
+  \gbhomeoarchyfalse
+  \gbenlacestrue
+  \gbcrucesfalse
+  \gbcodigocolortrue
+\fi
+
+% --- FORMATO DE PÁGINA (formatos_pdf id=32) ---
+\def\gbanchopagina{15.50cm}
+\def\gbaltopagina{23.00cm}
+\def\gbmargeninterior{2.00cm}
+\def\gbmargenexterior{2.00cm}
+\def\gbmargensuperior{2.00cm}
+\def\gbmargeninferior{2.00cm}
+\def\gbnombreformato{Estudio 2A / 04}
+\def\gbanchomontaje{18.00truecm}
+\def\gbaltomontaje{25.50truecm}
+
+% --- IDIOMA ---
+\def\gbidiomas{main=spanish}
+\def\gbidiomaprincipal{spanish}
+\newif\ifgbcjk   \gbcjkfalse
+
+% --- BIBLIOGRAFÍA ---
+\def\estandar{verona-modern}
+\newif\ifgbbibporcapitulo   \gbbibporcapitulotrue
+\def\gbarchivobib{./referencias/ref-l-THOTH.bib}
+
+% --- METADATOS DEL PDF ---
+\def\gbtitulo{Territorios del archivo}
+\def\gbsubtitulo{Prácticas editoriales y memoria del libro en América Latina}
+\def\gbtituloabreviado{Territorios del archivo}
+\def\gbautores{Lucía Ferreyra Ibarra, Martín Ocampo, Julián Paredes}
+\def\gbeditorial{Editorial Universitaria de Prueba y Ediciones del Litoral Imaginario}
+\def\gbciudad{Ciudad Autónoma de Buenos Aires}
+\def\gbanio{2027}
+\def\gbisbn{978-987-00-0081-5}
+\edef\gbdoi{\detokenize{10.5555/lthoth.2027}}
+\def\gblicencia{CC BY 4.0}
+\def\gburllicencia{https://creativecommons.org/licenses/by/4.0/}
+\def\gbpalabrasclave{archivos editoriales; historia del libro; edición universitaria; América Latina; metadatos}
+
+% --- VERSIÓN DE gbpublisher ---
+\def\gbversion{0.0.481}
+
+% --- PRIMERAS DEL LIBRO (SC-25) ---
+\def\gbautoriaportada{\gbNombrePortada{Lucía Ferreyra Ibarra (comp.)}, \gbNombrePortada{Martín Ocampo (comp.)} y \gbNombrePortada{Julián Paredes (ed.)}}
+\def\gbleyendaautoria{compiladores}
+\def\gblogoportada{}
+\def\gblogocoleccion{}
+\def\gbTextoCatalogacion{Lucía Ferreyra Ibarra (comp.), Martín Ocampo (comp.) y Julián Paredes (ed.)\\
+Territorios del archivo. Prácticas editoriales y memoria del libro en América Latina. 1.\textsuperscript{a} ed.\\
+Ciudad Autónoma de Buenos Aires: 2027.\\
+30 p.; 15.50x23.00cm. ISBN 978-987-00-0081-5\\
+1. {[}MATERIA{]}. I. Título.\\
+CDD {[}NÚMERO{]}\\
+Fecha de catalogación: {[}DD/MM/AAAA{]}\\
+© 2027, Lucía Ferreyra Ibarra (comp.), Martín Ocampo (comp.) y Julián Paredes (ed.)\\
+© 2027, Editorial Universitaria de Prueba y Ediciones del Litoral Imaginario\\
+Hecho el depósito que marca la ley 11.723}
+\def\gbTextoLegal{\url{https://example.org/l-thoth/}
+
+{[}TEXTO DE RESERVA DE DERECHOS O LICENCIA{]}
+
+Este libro se terminó de imprimir en {[}MES{]} de {[}AAAA{]} en {[}IMPRENTA{]}, {[}DIRECCIÓN{]}. Tirada: {[}NÚMERO{]} ejemplares.}

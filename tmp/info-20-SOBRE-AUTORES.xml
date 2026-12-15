@@ -1,0 +1,19 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Sobre los autores</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">20</bibliomisc>
+  <bibliomisc role="tipo-capitulo">sobre_autores</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">15-15</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

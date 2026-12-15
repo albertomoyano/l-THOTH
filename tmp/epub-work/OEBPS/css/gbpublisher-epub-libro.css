@@ -1,0 +1,603 @@
+/* ============================================================
+   gbpublisher-epub.css
+   ============================================================
+   HOJA DE ESTILO MINIMALISTA PARA EL EPUB DEL LIBRO.
+   Basada en el CSS del EPUB de revistas (coherencia entre
+   productos), adaptada a las clases del docbook-to-epub.xsl.
+
+   PRINCIPIOS (heredados de revistas):
+   - Diseño sobrio para E-READERS VIEJOS (no para pantalla).
+   - Noto Serif embebida, fallback Georgia.
+   - font-size en em (respeta el tamaño del lector).
+   - Colores sobrios; azul #2d5a8e solo para enlaces/acentos.
+   - Reset mínimo en body (no en *, que Kindle puede ignorar).
+   - Sin dependencia de JS ni de características de pantalla.
+   ============================================================ */
+
+/* --- 1. FUENTES: Noto Serif (4 variantes) --- */
+@font-face {
+  font-family: 'Noto Serif';
+  font-weight: normal; font-style: normal;
+  src: url('../fonts/NotoSerif-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif';
+  font-weight: bold; font-style: normal;
+  src: url('../fonts/NotoSerif-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif';
+  font-weight: normal; font-style: italic;
+  src: url('../fonts/NotoSerif-Italic.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Noto Serif';
+  font-weight: bold; font-style: italic;
+  src: url('../fonts/NotoSerif-BoldItalic.ttf') format('truetype');
+}
+
+/* --- 2. BASE --- */
+body {
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 1em;
+  line-height: 1.5;
+  text-align: left;
+  color: #1a1a18;
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTENEDORES ESTRUCTURALES (sin estilo visual propio) */
+.capitulo { margin: 0; }
+.cap-section { margin: 0; }
+
+/* --- 3. TÍTULOS --- */
+.cap-titulo {
+  font-weight: bold;
+  font-size: 1.5em;
+  line-height: 1.3;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+/* SUBTÍTULO DEL CAPÍTULO: DEBAJO DEL TÍTULO, EN CURSIVA, COMO EN LA
+   APERTURA DEL PDF. EL MARGEN DE ARRIBA ES NEGATIVO PARA ACERCARLO AL
+   TÍTULO, QUE YA DEJA 0.5em DEBAJO */
+.cap-subtitulo {
+  font-style: italic;
+  font-size: 1.15em;
+  line-height: 1.3;
+  margin-top: -0.2em;
+  margin-bottom: 1em;
+}
+.sec-titulo {
+  font-weight: bold;
+  line-height: 1.3;
+  margin-top: 1.4em;
+  margin-bottom: 0.4em;
+}
+h2.sec-titulo { font-size: 1.2em; }
+h3.sec-titulo { font-size: 1.05em; }
+h4.sec-titulo, h5.sec-titulo, h6.sec-titulo { font-size: 1em; }
+.seccion-titulo {
+  font-size: 1.1em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 1.5em;
+  margin-bottom: 0.6em;
+}
+
+/* --- 4. AUTORÍA DEL CAPÍTULO --- */
+.cap-autoria {
+  font-size: 0.95em;
+  color: #444;
+  margin-top: 0;
+  margin-bottom: 1.5em;
+}
+
+/* --- 5. TEXTO E INLINE --- */
+.versalitas { font-variant: small-caps; }   /* [x]{.smallcaps} DEL .md (SC-30) */
+p { margin-top: 0; margin-bottom: 0.7em; }
+em { font-style: italic; }
+/* ÉNFASIS DENTRO DE ÉNFASIS: REDONDA, COMO \emph EN LaTeX (SC-57) */
+em em { font-style: normal; }
+strong { font-weight: bold; }
+sup { font-size: 0.75em; vertical-align: super; line-height: 0; }
+sub { font-size: 0.75em; vertical-align: sub; line-height: 0; }
+a { color: #2d5a8e; }
+.code-inline { font-family: monospace; font-size: 0.9em; }
+
+/* --- 6. LISTAS --- */
+ul, ol { margin-top: 0; margin-bottom: 0.7em; padding-left: 1.5em; }
+li { margin-bottom: 0.2em; }
+.lista-definicion { margin-top: 0.5em; margin-bottom: 0.7em; }
+.lista-definicion dt { font-weight: bold; margin-top: 0.5em; }
+.lista-definicion dd { margin-left: 1.2em; margin-bottom: 0.3em; }
+
+/* --- 7. CITA EN BLOQUE --- */
+.cita-bloque {
+  margin-left: 1.5em;
+  margin-right: 0;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  padding-left: 0.8em;
+  border-left: 2px solid #aaa;
+  font-style: normal;
+  font-size: 0.95em;
+}
+
+/* --- 8. CITA DE FUENTE (source / primary-source) --- */
+.cita-fuente {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  padding-left: 0.8em;
+  border-left: 2px solid #888;
+}
+.cita-fuente-texto {
+  font-size: 0.95em;
+  margin-bottom: 0.3em;
+}
+.cita-fuente-proc {
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #555;
+  text-align: right;
+  margin-top: 0.3em;
+  margin-bottom: 0;
+}
+
+/* --- 9. EPÍGRAFE --- */
+/* EPÍGRAFE (SC-35): BLOQUE A LA DERECHA, 60 % DE LA COLUMNA, SIN CORTE
+   DE PALABRA. TEXTO A LA IZQUIERDA; FILETE DE 0,6 PT Y ATRIBUCIÓN A LA
+   DERECHA. SIN ATRIBUCIÓN NO HAY FILETE: EL FILETE ES EL BORDE DE ELLA.
+   SELECTORES CON .epigrafe p: TIENEN QUE GANARLE A .article-body p, QUE
+   ALINEA A LA IZQUIERDA EN EL HTML.
+   LAS MISMAS REGLAS EN gbpublisher.css, gbpublisher-epub-libro.css,
+   jats-to-html.xsl Y m_GenerarEpub. */
+.epigrafe {
+  width: 60%;
+  margin: 1.5em 0 1.5em auto;
+  font-size: 0.9em;
+  -webkit-hyphens: none;
+  hyphens: none;
+}
+.epigrafe p.epigrafe-texto {
+  text-align: left;
+  text-indent: 0;
+  font-style: normal;
+  margin: 0;
+}
+.epigrafe p.epigrafe-texto + p.epigrafe-texto {
+  margin-top: 0.5em;
+}
+.epigrafe p.epigrafe-atrib {
+  text-align: right;
+  text-indent: 0;
+  font-style: normal;
+  margin: 0.5em 0 0 0;
+  padding-top: 0.5em;
+  border-top: 0.6pt solid currentColor;
+}
+
+/* DEDICATORIA: EL BLOQUE DEL EPÍGRAFE SIN ATRIBUCIÓN (SIN FILETE), SOLO EN
+   SU PÁGINA, BAJADO COMO EN EL PDF. ALLÁ SON 30 mm (\gbBajadaDedicatoria)
+   SOBRE UN CUERPO DE 10 pt: 85 pt, 8,5 CUERPOS. EN em Y NO EN mm, PORQUE LA
+   PANTALLA NO TIENE TOPE DE CAJA; NI EN vh, QUE LOS LECTORES PAGINADOS NO
+   RESPETAN DE FORMA PAREJA. VA EN LA SECCIÓN Y NO EN .epigrafe: AHÍ EL em
+   SERÍA EL DE SU LETRA MENOR (0.9em). */
+.dedicatoria {
+  padding-top: 8.5em;
+}
+.dedicatoria .epigrafe {
+  margin-top: 0;
+}
+
+/* RECUADROS (SC-41): FONDO GRIS 7 %. recuadro: FILETE DE 1 PT Y ESQUINAS
+   DE 5 PT. recuadro-barra: SIN FILETE, ESQUINAS RECTAS Y BARRA DE 1 PICA
+   CON TEXTO BLANCO CENTRADO EN ALTO, EN SANS NEGRITA. EN EL EPUB LA
+   BARRA LLEGA EN MAYÚSCULAS DESDE EL XSLT: SIN text-transform.
+   LAS MISMAS REGLAS EN gbpublisher.css, jats-to-html.xsl (AZUL),
+   gbpublisher-epub-libro.css Y m_GenerarEpub (NEGRO). */
+.recuadro {
+  margin: 1.5em 0;
+  background: #ededed;
+  border: 1pt solid #000000;
+  border-radius: 5pt;
+}
+.recuadro.recuadro-barra {
+  border: none;
+  border-radius: 0;
+}
+.recuadro .recuadro-cuerpo {
+  padding: 8pt;
+}
+.recuadro .recuadro-cuerpo > p:first-child {
+  text-indent: 0;
+  margin-top: 0;
+}
+/* SIN EL MARGEN DEL ÚLTIMO PÁRRAFO: EL BLANCO DE ABAJO ES IGUAL AL DE ARRIBA */
+.recuadro .recuadro-cuerpo > p:last-child {
+  margin-bottom: 0;
+}
+.recuadro p.recuadro-titulo {
+  margin: 0;
+  padding: 0 8pt;
+  /* LA PICA DEL PDF EN MEDIDAS RELATIVAS: LETRA AL 80 % E INTERLÍNEA
+     DE 1,5, UNA BARRA DE 1,2 EM DEL CUERPO. CON MEDIDAS FIJAS LA BARRA
+     NO ACOMPAÑA AL LECTOR QUE AGRANDA LA LETRA */
+  font-size: 0.8em;
+  line-height: 1.5;
+  text-indent: 0;
+  text-align: left;
+  background: #000000;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* --- 10. ALERTAS / RECUADROS --- */
+/* <div> (no <aside>) para lectores viejos. Diferenciación por
+   una barra lateral izquierda y una etiqueta textual, sin depender
+   de color de fondo intenso (que en e-ink no se distingue). */
+.alerta {
+  border: 1px solid #ccc;
+  border-left-width: 4px;
+  padding: 0.7em 1em;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  background: #fafaf8;
+}
+.alerta-etiqueta {
+  font-weight: bold;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 0;
+  margin-bottom: 0.4em;
+}
+.alerta-cuerpo > :last-child { margin-bottom: 0; }
+/* VARIANTES: la barra lateral cambia de gris según el tipo.
+   En e-ink los colores se ven como grises; el borde y la etiqueta
+   son la señal principal. */
+.alerta-info      { border-left-color: #2d5a8e; }
+.alerta-note      { border-left-color: #5a6b7a; }
+.alerta-tip       { border-left-color: #2e7d52; }
+.alerta-important { border-left-color: #8e4b9e; }
+.alerta-warning   { border-left-color: #b8860b; }
+.alerta-caution   { border-left-color: #b03a2e; }
+
+/* --- 11. MATERIAL SUPLEMENTARIO --- */
+.suplementario {
+  border: 1px dashed #bbb;
+  padding: 0.7em 1em;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.suplementario-etiqueta {
+  font-weight: bold;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #2d5a8e;
+  margin-top: 0;
+  margin-bottom: 0.4em;
+}
+.suplementario-cuerpo > :last-child { margin-bottom: 0; }
+
+/* --- 12. VERSO --- */
+/* VERSO (SC-49). LA COMPOSICIÓN DEL PDF (PAQUETE verse): BASTARDILLA,
+   A 2,5 em DEL MARGEN (\leftmargini DE LA CLASE book); ENTRE ESTROFAS,
+   0,75 DE LÍNEA (\stanzaskip). CADA VERSO ES UN BLOQUE: SI NO ENTRA,
+   SIGUE A 3 em DEL MARGEN DEL POEMA (\vindent). LA SANGRÍA ES 1,5 em POR
+   NIVEL (\vgap) SOBRE LA PRIMERA LÍNEA: text-indent NEGATIVO HASTA EL
+   NIVEL 2. EN UN EPÍGRAFE, LA LETRA DEL EPÍGRAFE, SIN BASTARDILLA NI
+   MARGEN.
+   LAS MISMAS REGLAS EN gbpublisher.css, gbpublisher-epub-libro.css,
+   jats-to-html.xsl Y m_GenerarEpub. */
+.verso {
+  margin: 1.5em 0 1.5em 2.5em;
+  font-style: italic;
+}
+.estrofa + .estrofa {
+  margin-top: 0.75em;
+}
+.verso-linea {
+  display: block;
+  padding-left: 3em;
+  text-indent: -3em;
+  text-align: left;
+}
+.verso-linea.nivel-1 { text-indent: -1.5em; }
+.verso-linea.nivel-2 { text-indent: 0; }
+.verso-linea.nivel-3 { text-indent: 1.5em; }
+.verso-linea.nivel-4 { text-indent: 3em; }
+.verso-linea.nivel-5 { text-indent: 4.5em; }
+.verso-linea.nivel-6 { text-indent: 6em; }
+.verso-linea.nivel-7 { text-indent: 7.5em; }
+.verso-linea.nivel-8 { text-indent: 9em; }
+.verso-linea.nivel-9 { text-indent: 10.5em; }
+.epigrafe .verso-epigrafe {
+  margin: 0;
+  font-style: normal;
+}
+/* LA BASTARDILLA DENTRO DEL VERSO SALE REDONDA, COMO EL \emph DEL PDF */
+.verso em { font-style: normal; }
+.epigrafe .verso-epigrafe em { font-style: italic; }
+
+/* --- 13. CONVERSACIÓN (SC-43) --- */
+/* COMO EL HTML, TODO EN NEGRO: LA ETIQUETA (YA EN MAYÚSCULAS) EN NEGRITA.
+   GEMELOS: m_GenerarEpub (NEGRO), gbpublisher.css Y jats-to-html.xsl (AZUL). */
+.turno-etiqueta { font-weight: bold; }
+
+/* --- 14. CÓDIGO --- */
+/* CÓDIGO (SC-42): FONDO NEGRO, TEXTO BLANCO, SIN COLOR. EL NÚMERO DE
+   LÍNEA Y EL ↩ VAN COMO TEXTO (gb-n, gb-ret): NO TODOS LOS LECTORES
+   DIBUJAN EL CONTENIDO GENERADO POR CSS. pre-wrap: EN UNA PANTALLA
+   ANGOSTA LA LÍNEA LARGA SE PARTE EN VEZ DE SALIRSE.
+   GEMELOS: gbpublisher-epub-libro.css (LIBROS) Y m_GenerarEpub
+   (REVISTAS). */
+.gb-codigo {
+  margin: 1em 0;
+  background: #000000;
+  color: #ffffff;
+}
+.gb-codigo-cab {
+  font-family: monospace;
+  font-size: 0.75em;
+  color: #ffffff;
+  border-bottom: 1px solid #555555;
+  padding: 0.2em 0.6em;
+}
+.gb-codigo-cuerpo {
+  margin: 0;
+  padding: 0.5em 0.6em 0.5em 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 0.8em;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+.gb-codigo-cuerpo code {
+  font-family: monospace;
+  background: none;
+  color: #ffffff;
+}
+.gb-n {
+  display: inline-block;
+  width: 2em;
+  padding-right: 0.8em;
+  text-align: right;
+  color: #999999;
+}
+.gb-ret { color: #999999; }
+.gb-listado { margin: 1em 0; }
+.gb-listado .gb-codigo { margin: 0; }
+.gb-codigo-pie { font-size: 0.9em; margin-top: 0.3em; }
+
+/* --- 15. TABLAS --- */
+/* En EPUB, tablas con bordes simples (más robusto en e-readers
+   viejos que el diseño sin bordes con fondos alternos de la web). */
+/* WRAPPER CON SCROLL HORIZONTAL: una tabla más ancha que el visor
+   no rompe el layout; queda contenida con scroll (como en revistas). */
+.tabla-wrap {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.tabla-datos {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.9em;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.tabla-datos th, .tabla-datos td {
+  border: 1px solid #ccc;
+  padding: 0.3em 0.5em;
+  text-align: left;
+}
+.tabla-datos th { font-weight: bold; background: #f0efeb; }
+.tabla-datos caption {
+  font-size: 0.85em;
+  color: #555;
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 0.3em;
+}
+
+/* CUADRO (SC-66): DEBAJO DE LA TABLA, COMO EN EL PDF, «Cuadro N» CON EL
+   TÍTULO Y LA NOTA */
+.cuadro-pie {
+  font-size: 0.85em;
+  margin-top: 0.3em;
+  margin-bottom: 0;
+  text-indent: 0;
+}
+.cuadro-label { font-weight: bold; }
+.cuadro-nota { font-size: 0.85em; }
+.cuadro-nota p { margin-top: 0.2em; text-indent: 0; }
+
+/* --- 16. FIGURAS --- */
+.figura {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  text-align: center;
+}
+.figura img { max-width: 100%; height: auto; }
+.figura-caption {
+  font-size: 0.85em;
+  color: #555;
+  margin-top: 0.3em;
+  margin-bottom: 0;
+}
+.figura-label { font-weight: bold; }
+
+/* --- 17. NOTAS AL PIE (endnotes) --- */
+.nota-ref a { color: #2d5a8e; text-decoration: none; }
+.notas-final {
+  margin-top: 2em;
+  border-top: 1px solid #ccc;
+  padding-top: 1em;
+}
+.nota-item {
+  margin-bottom: 0.6em;
+  font-size: 0.9em;
+}
+.nota-num { font-weight: bold; }
+.nota-backlink {
+  font-size: 0.85em;
+  text-decoration: none;
+  margin-left: 0.3em;
+}
+
+/* --- 18. REFERENCIAS / BIBLIOGRAFÍA --- */
+.bibliografia {
+  margin-top: 2em;
+  border-top: 1px solid #ccc;
+  padding-top: 1em;
+}
+.ref-item {
+  margin-bottom: 0.7em;
+  font-size: 0.9em;
+  text-indent: -1.2em;
+  padding-left: 1.2em;   /* SANGRÍA FRANCESA para las referencias */
+}
+/* VERSALITAS DE biblatex (SC-56): EL TEXTO LLEGA CON SU CAJA («Abdala,
+   Omar») Y SE VE COMO EN EL PDF, TODO EN VERSALITAS. NOTO SERIF TRAE smcp Y
+   c2sc (MEDIDO). UN LECTOR QUE IGNORE LA REGLA MUESTRA EL NOMBRE COMO ESTÁ
+   EN LA BASE, EN MAYÚSCULAS Y MINÚSCULAS */
+.versalitas-todas { font-variant-caps: all-small-caps; }
+.xref-bibr { color: #2d5a8e; text-decoration: none; }
+.ref-numero { font-weight: bold; }
+/* REFERENCIAS NUMÉRICAS DE biblatex (IEEE, SC-57): LA ETIQUETA [n] OCUPA
+   UNA COLUMNA DEL ANCHO DE LA MÁS ANCHA DE LA LISTA (ref-etiqueta-N, N =
+   CIFRAS) Y TODAS LAS LÍNEAS DEL TEXTO ARRANCAN DESPUÉS, COMO EN EL PDF.
+   ANCHOS MEDIDOS EN CHROMIUM CON NOTO SERIF BOLD: [8] 1.39em, [24] 1.96em,
+   [113] 2.52em. UN LECTOR QUE IGNORE inline-block MUESTRA «[1] » SEGUIDO
+   DEL TEXTO, CON LA SANGRÍA FRANCESA */
+.ref-item.ref-biblatex-num.ref-etiqueta-1 { text-indent: -1.8em; padding-left: 1.8em; }
+.ref-item.ref-biblatex-num.ref-etiqueta-2 { text-indent: -2.4em; padding-left: 2.4em; }
+.ref-item.ref-biblatex-num.ref-etiqueta-3 { text-indent: -3.0em; padding-left: 3.0em; }
+.ref-biblatex-num .ref-numero {
+  display: inline-block;
+  text-indent: 0;          /* EL inline-block HEREDA LA SANGRÍA NEGATIVA */
+}
+.ref-etiqueta-1 .ref-numero { width: 1.8em; }
+.ref-etiqueta-2 .ref-numero { width: 2.4em; }
+.ref-etiqueta-3 .ref-numero { width: 3.0em; }
+.ref-authors, .ref-personas { font-weight: bold; }
+.ref-title-roman { font-style: normal; }
+.ref-source-italic { font-style: italic; }
+.ref-year { }
+.ref-doi { font-size: 0.85em; }
+.ref-doi a { color: #2d5a8e; }
+
+/* --- 19. PRIMERAS: TAPA, PORTADA Y CRÉDITOS (SC-25) ---
+   LAS PÁGINAS QUE ESCRIBE m_GenerarEpubLibro DESDE LA BASE.
+   SIN VERSALITAS: LOS LECTORES DE EPUB NO LAS RESPETAN DE FORMA
+   PAREJA. LOS NOMBRES VAN EN MAYÚSCULAS Y MINÚSCULAS, COMO ESTÁN
+   EN LA BASE.
+   LOS LOGOS CENTRADOS Y SIN AGRANDAR: max-width LOS ACHICA SOLO
+   SI NO ENTRAN EN LA PANTALLA. */
+
+/* TAPA (cover): LA IMAGEN O, SI NO HAY, UNA TAPA DE TEXTO */
+.tapa { text-align: center; margin: 0; }
+.tapa-img { max-width: 100%; height: auto; }
+.tapa-titulo { font-size: 1.6em; margin: 3em 0 0.5em 0; }
+.tapa-subtitulo { font-size: 1.15em; margin: 0 0 2em 0; }
+.tapa-autor { margin: 0 0 0.5em 0; }
+.tapa-editorial { margin: 3em 0 0 0; }
+
+/* PORTADA (titlepage) */
+.portada { text-align: center; margin: 0; }
+.portada-autores { font-size: 1.1em; margin: 2em 0 0 0; }
+.portada-leyenda { margin: 0.2em 0 0 0; }
+.portada-titulo { font-size: 1.6em; line-height: 1.25; margin: 3em 0 0.8em 0; }
+.portada-subtitulo { font-size: 1.15em; margin: 0 0 3em 0; }
+.portada-logo { margin: 3em 0 0 0; }
+/* LOGOS A ANCHO FIJO SOBRE LA PANTALLA, CON LA PROPORCIÓN DEL PDF: LOS DOS
+   A 110 mm SOBRE UNA CAJA DE 110 mm. EL DE PORTADA ERA DE 20 mm (18 %) HASTA
+   EL 29/10/2026: EN UNA COEDICIÓN LLEVA LOS SELLOS DE TODAS LAS EDITORIALES Y
+   NECESITA EL ANCHO DE LA CAJA, COMO EL DE COLECCIÓN */
+.portada-logo img { width: 100%; height: auto; }
+
+/* CRÉDITOS (copyright-page) */
+.creditos { font-size: 0.9em; margin: 0; }
+.creditos-logo { text-align: center; margin: 0 0 2em 0; }
+.creditos-logo img { width: 100%; height: auto; }
+.creditos-ficha p { margin: 0 0 1em 0; }
+.creditos-legal { margin-top: 2em; }
+.creditos-legal p { margin: 0 0 0.8em 0; }
+
+/* FROUFROU (SC-36): TRES ASTERISCOS CENTRADOS A 1 cm. LA DISTANCIA LA DA EL
+   MARGEN DE CADA span, NO UN ESPACIO: NO DEPENDE DE LA FUENTE. FUNCIONA
+   PORQUE docbook-to-epub.xsl ESCRIBE LOS span PEGADOS, SIN INDENTAR; EL HTML
+   USA OTRA REGLA (gbpublisher.css). */
+.froufrou {
+  text-align: center;
+  text-indent: 0;
+  margin: 1.5em 0;
+}
+.froufrou span + span {
+  margin-left: 1cm;
+}
+
+/* LA LISTA DE SIGLAS DEL LIBRO (1.18.0): DOS COLUMNAS, LA SIGLA Y SU
+   DESARROLLO, COMO EN EL PDF. LA PRIMERA MIDE LO QUE LA SIGLA MÁS ANCHA
+   (max-content). UN LECTOR SIN GRID LA MUESTRA COMO UNA LISTA DE
+   DEFINICIONES COMÚN, CON EL DESARROLLO DEBAJO */
+dl.siglas {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1.5em;
+  row-gap: 0.2em;
+  margin: 1em 0;
+}
+dl.siglas dt { grid-column: 1; margin: 0; font-weight: normal; }
+dl.siglas dd { grid-column: 2; margin: 0; }
+
+/* EL GLOSARIO DEL LIBRO (1.18.0): PÁRRAFO FRANCÉS, COMO EN EL PDF. EL
+   TÉRMINO (<dfn>) EN NEGRITA Y « – » ABREN EL PRIMER PÁRRAFO; LAS LÍNEAS SIGUIENTES
+   Y LOS DEMÁS PÁRRAFOS VAN SANGRADOS. UNA LETRA POR SECCIÓN */
+.glosario-letra-titulo { font-size: 1.2em; margin: 1.5em 0 0.5em 0; }
+.glosario-entrada { margin: 0 0 0.5em 0; }
+.glosario-entrada p { margin: 0; padding-left: 1.5em; text-indent: -1.5em; }
+.glosario-entrada p + p { text-indent: 0; }
+.glosario-entrada dfn { font-style: normal; font-weight: bold; }
+.glosario-entrada dfn em, .glosario-entrada dfn i { font-style: italic; }
+
+/* --- FÓRMULAS (SC-110) --- */
+/* EL MathML DEL CANÓNICO (formula-comun.xsl). LA FÓRMULA EN BLOQUE VA
+   ADENTRO DEL PÁRRAFO QUE LA INTRODUCE, COMO EN EL PDF: EL TEXTO QUE
+   SIGUE CONTINÚA EL MISMO <p>. UNA FÓRMULA MÁS ANCHA QUE LA PANTALLA SE
+   DESPLAZA DE COSTADO EN VEZ DE DESBORDAR LA PÁGINA: LOS CORTES SON
+   DECISIÓN DEL PDF (aligned, split) */
+math[display="block"] {
+  display: block;
+  margin: 0.6em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* LA NUMERADA (SC-110): LA FÓRMULA CENTRADA EN EL ESPACIO QUE QUEDA Y EL
+   NÚMERO A LA DERECHA, «(9.1)», COMO EN EL PDF. EL span OCUPA EL RENGLÓN
+   ENTERO ADENTRO DEL <p> */
+.formula-numerada {
+  display: flex;
+  align-items: center;
+  margin: 0.6em 0;
+}
+.formula-numerada math[display="block"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+}
+.formula-numero {
+  flex: 0 0 auto;
+  padding-left: 1em;
+  white-space: nowrap;
+}

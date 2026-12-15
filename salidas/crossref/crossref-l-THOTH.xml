@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.4.0"
+           xmlns:ai="http://www.crossref.org/AccessIndicators.xsd"
+           xmlns:fr="http://www.crossref.org/fundref.xsd"
+           xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           version="5.4.0"
+           xsi:schemaLocation="http://www.crossref.org/schema/5.4.0 https://www.crossref.org/schemas/crossref5.4.0.xsd">
+   <head>
+      <doi_batch_id>l-THOTH-20261213214403</doi_batch_id>
+      <timestamp>20261213214403</timestamp>
+      <depositor>
+         <depositor_name>Editorial Universitaria de Prueba</depositor_name>
+         <email_address>depositos@example.org</email_address>
+      </depositor>
+      <registrant>Editorial Universitaria de Prueba</registrant>
+   </head>
+   <body>
+      <book book_type="edited_book">
+         <book_series_metadata language="es">
+            <series_metadata>
+               <titles>
+                  <title>Estudios del Libro y la Edición</title>
+               </titles>
+               <issn>0000-0094</issn>
+            </series_metadata>
+            <contributors>
+               <person_name sequence="first" contributor_role="editor">
+                  <given_name>Lucía</given_name>
+                  <surname>Ferreyra Ibarra</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1012</ORCID>
+               </person_name>
+               <person_name sequence="additional" contributor_role="editor">
+                  <given_name>Martín</given_name>
+                  <surname>Ocampo</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1020</ORCID>
+               </person_name>
+               <person_name sequence="additional" contributor_role="editor">
+                  <given_name>Julián</given_name>
+                  <surname>Paredes</surname>
+               </person_name>
+               <person_name sequence="additional" contributor_role="translator">
+                  <given_name>Diego</given_name>
+                  <surname>Herrera Paz</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1047</ORCID>
+               </person_name>
+            </contributors>
+            <titles>
+               <title>Territorios del archivo</title>
+               <subtitle>Prácticas editoriales y memoria del libro en América Latina</subtitle>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>Este volumen reúne investigaciones sobre los archivos de la edición en América Latina. Los capítulos analizan catálogos, correspondencia, libros de imprenta y registros de depósito legal para reconstruir cómo se produjeron, circularon y conservaron los libros académicos durante el siglo XX. La primera parte se ocupa de la materialidad de los archivos y de los problemas de su conservación; la segunda, de la circulación de libros y traducciones entre Argentina, Brasil y México. El libro propone, además, un conjunto de criterios para describir fondos editoriales con metadatos abiertos</jats:p>
+            </jats:abstract>
+            <jats:abstract xml:lang="en">
+               <jats:p>This volume brings together research on publishing archives in Latin America. The chapters examine catalogues, correspondence, printing ledgers and legal deposit records to reconstruct how academic books were produced, circulated and preserved during the twentieth century. The first part deals with the materiality of archives and the problems of their preservation; the second, with the circulation of books and translations between Argentina, Brazil and Mexico</jats:p>
+            </jats:abstract>
+            <volume>IV</volume>
+            <edition_number>1</edition_number>
+            <publication_date media_type="print">
+               <month>03</month>
+               <day>15</day>
+               <year>2027</year>
+            </publication_date>
+            <isbn media_type="print">978-987-00-0081-5</isbn>
+            <isbn media_type="electronic">978-987-00-0082-2</isbn>
+            <publisher>
+               <publisher_name>Editorial Universitaria de Prueba</publisher_name>
+               <publisher_place>Ciudad Autónoma de Buenos Aires, Argentina</publisher_place>
+            </publisher>
+            <ai:program name="AccessIndicators">
+               <ai:license_ref applies_to="vor">https://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+            </ai:program>
+            <doi_data>
+               <doi>10.5555/lthoth.2027</doi>
+               <resource>https://example.org/l-thoth/</resource>
+            </doi_data>
+         </book_series_metadata>
+         <content_item component_type="chapter" publication_type="full_text" language="es">
+            <contributors>
+               <person_name sequence="first" contributor_role="author">
+                  <given_name>Martín</given_name>
+                  <surname>Ocampo</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1020</ORCID>
+               </person_name>
+            </contributors>
+            <titles>
+               <title>Introducción</title>
+               <subtitle>Leer los archivos de la edición</subtitle>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>La introducción presenta el problema común del volumen —la dispersión de los archivos editoriales— y explica cómo se organizan los capítulos.</jats:p>
+            </jats:abstract>
+            <pages>
+               <first_page>XIII</first_page>
+               <last_page>XIII</last_page>
+            </pages>
+            <doi_data>
+               <doi>10.5555/lthoth.2027.00</doi>
+               <resource>https://example.org/l-thoth/h-fm-11-INTRODUCCION.html</resource>
+            </doi_data>
+         </content_item>
+         <content_item component_type="chapter" publication_type="full_text" language="es">
+            <contributors>
+               <person_name sequence="first" contributor_role="author">
+                  <given_name>Lucía</given_name>
+                  <surname>Ferreyra Ibarra</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1012</ORCID>
+               </person_name>
+               <person_name sequence="additional" contributor_role="author">
+                  <given_name>Martín</given_name>
+                  <surname>Ocampo</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1020</ORCID>
+               </person_name>
+            </contributors>
+            <titles>
+               <title>Catálogos que ya no existen</title>
+               <subtitle>Reconstruir el fondo de una editorial universitaria</subtitle>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>El capítulo reconstruye el catálogo de una editorial universitaria cerrada en 1976 a partir de fuentes indirectas: reseñas, avisos de prensa, fichas de bibliotecas y registros de depósito legal. Propone un método para estimar cuántos títulos faltan y evaluar la confiabilidad de cada fuente.</jats:p>
+            </jats:abstract>
+            <jats:abstract xml:lang="en">
+               <jats:p>This chapter reconstructs the catalogue of a university press closed in 1976 from indirect sources: reviews, press advertisements, library records and legal deposit registers. It proposes a method to estimate missing titles and to assess the reliability of each source.</jats:p>
+            </jats:abstract>
+            <jats:abstract xml:lang="pt">
+               <jats:p>O capítulo reconstrói o catálogo de uma editora universitária fechada em 1976 a partir de fontes indiretas: resenhas, anúncios de imprensa, fichas de bibliotecas e registros de depósito legal.</jats:p>
+            </jats:abstract>
+            <pages>
+               <first_page>3</first_page>
+               <last_page>4</last_page>
+            </pages>
+            <fr:program name="fundref">
+               <fr:assertion name="fundgroup">
+                  <fr:assertion name="funder_name">Agencia Nacional de Promoción Científica y Tecnológica<fr:assertion name="ror">https://ror.org/03stxzb56</fr:assertion>
+                  </fr:assertion>
+                  <fr:assertion name="award_number">PICT-2099-00001</fr:assertion>
+               </fr:assertion>
+            </fr:program>
+            <doi_data>
+               <doi>10.5555/lthoth.2027.01</doi>
+               <resource>https://example.org/l-thoth/h-a-01-CATALOGOS.html</resource>
+            </doi_data>
+         </content_item>
+         <content_item component_type="chapter" publication_type="full_text" language="es">
+            <contributors>
+               <person_name sequence="first" contributor_role="author">
+                  <given_name>Valeria</given_name>
+                  <surname>Sosa Quiroga</surname>
+               </person_name>
+            </contributors>
+            <titles>
+               <title>Libros de imprenta como fuente</title>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.</jats:p>
+            </jats:abstract>
+            <pages>
+               <first_page>5</first_page>
+               <last_page>5</last_page>
+            </pages>
+            <doi_data>
+               <doi>10.5555/lthoth.2027.02</doi>
+               <resource>https://example.org/l-thoth/h-a-02-IMPRENTAS.html</resource>
+            </doi_data>
+         </content_item>
+         <content_item component_type="chapter" publication_type="full_text" language="es">
+            <contributors>
+               <organization sequence="first" contributor_role="author">Colectivo de Estudios del Libro</organization>
+            </contributors>
+            <titles>
+               <title>El depósito legal como archivo involuntario</title>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>El capítulo examina los registros de depósito legal como un archivo que nadie se propuso armar y discute sus límites como fuente para la historia de la edición.</jats:p>
+            </jats:abstract>
+            <jats:abstract xml:lang="en">
+               <jats:p>The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.</jats:p>
+            </jats:abstract>
+            <pages>
+               <first_page>9</first_page>
+               <last_page>9</last_page>
+            </pages>
+            <doi_data>
+               <doi>10.5555/lthoth.2027.03</doi>
+               <resource>https://example.org/l-thoth/h-a-03-DEPOSITO-LEGAL.html</resource>
+            </doi_data>
+         </content_item>
+         <content_item component_type="chapter" publication_type="full_text" language="es">
+            <contributors>
+               <person_name sequence="first" contributor_role="author">
+                  <given_name>Ana Beatriz</given_name>
+                  <surname>Moreira</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1039</ORCID>
+               </person_name>
+               <person_name sequence="additional" contributor_role="translator">
+                  <given_name>Diego</given_name>
+                  <surname>Herrera Paz</surname>
+                  <ORCID>https://orcid.org/0000-0000-0000-1047</ORCID>
+               </person_name>
+            </contributors>
+            <titles>
+               <title>Traducir para circular</title>
+               <subtitle>Libros académicos entre Brasil y la Argentina</subtitle>
+            </titles>
+            <jats:abstract xml:lang="es">
+               <jats:p>La autora analiza los programas de traducción que hicieron circular libros académicos brasileños en la Argentina entre 1990 y 2020, y los criterios con que las editoriales eligieron qué traducir.</jats:p>
+            </jats:abstract>
+            <jats:abstract xml:lang="pt">
+               <jats:p>A autora analisa os programas de tradução que fizeram circular livros acadêmicos brasileiros na Argentina entre 1990 e 2020.</jats:p>
+            </jats:abstract>
+            <pages>
+               <first_page>11</first_page>
+               <last_page>11</last_page>
+            </pages>
+            <doi_data>
+               <doi>10.5555/lthoth.2027.04</doi>
+               <resource>https://example.org/l-thoth/h-a-04-TRADUCCIONES.html</resource>
+            </doi_data>
+         </content_item>
+      </book>
+   </body>
+</doi_batch>

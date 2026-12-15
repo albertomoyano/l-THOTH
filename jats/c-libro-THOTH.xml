@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-03-DEDICATORIA.md" sha256="bbbf5da855b7480d1306eed312aac0288f785af9928105d065c631343ad47d99"?><?gb-fuente archivo="front-matter/fm-10-PROLOGO.md" sha256="e5dff0c2cbea3e594b8ad5bb69a5c8d621e15e32893b4048f73f8eb91ecaf021"?><?gb-fuente archivo="front-matter/fm-11-INTRODUCCION.md" sha256="18c5008464d91cde6dc0bffa324f1d61dc740e5ba88ee4880918ee61b9ceea7f"?><?gb-fuente archivo="articulos/a-01-CATALOGOS.md" sha256="496f4806325aefa8fd616e639e595316d2bbaec64ac9ce168cd2a9dee919e83c"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="c56dc0eea1594e5e73ddaa02142273502f1f1989836be54b866411ccfd98a1de"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="8737972cb3f80a8a66cf8de8095ceb2e9ebce5473ea2a3978cc81882cc8a7be4"?><?gb-fuente archivo="articulos/a-04-TRADUCCIONES.md" sha256="4b10e7c6c99898da5e5c85755266f5402178f3fd8e9bc517102a1f9b208537b1"?><?gb-fuente archivo="back-matter/bm-10-APENDICE.md" sha256="986eb37813b16ee47c860a78f8a05bbc24be35b05cbaefeb042666fcf155748a"?><?gb-fuente archivo="cuadros/tbl-01-apendice.md" sha256="55d86272f4f13efa58f7dc8e75b25431285d7962f69d298c02ef8c029d949db9"?><?gb-fuente archivo="back-matter/bm-20-SOBRE-AUTORES.md" sha256="44fe2d3855e330956042cb865e4f9924f79234098e358928d9771503305b3e69"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+  <title>Territorios del archivo</title>
+  <subtitle>Prácticas editoriales y memoria del libro en América Latina</subtitle>
+  <titleabbrev>Territorios del archivo</titleabbrev>
+  <biblioid class="isbn" role="print">978-987-00-0081-5</biblioid>
+  <biblioid class="isbn" role="epub">978-987-00-0082-2</biblioid>
+  <biblioid class="doi">10.5555/lthoth.2027</biblioid>
+  <bibliomisc role="url-descarga-pdf">https://example.org/l-thoth/l-thoth.pdf</bibliomisc>
+  <bibliomisc role="url-descarga-epub">https://example.org/l-thoth/l-thoth.epub</bibliomisc>
+  <editor role="compiler">
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </editor>
+  <editor role="compiler">
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </editor>
+  <editor>
+    <personname>
+      <firstname>Julián</firstname>
+      <surname>Paredes</surname>
+    </personname>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <address>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+  </editor>
+  <othercredit class="other" otherclass="prologuista-externo">
+    <personname>
+      <firstname>Elena</firstname>
+      <surname>Rivas Montes</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1055</uri>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <city>La Plata</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial</para></personblurb>
+  </othercredit>
+  <othercredit class="translator">
+    <personname>
+      <firstname>Diego</firstname>
+      <surname>Herrera Paz</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1047</uri>
+    <affiliation>
+      <orgname>Universidad Nacional Autónoma de México</orgname>
+      <address>
+        <city>Ciudad de México</city>
+        <country>México</country>
+        <otheraddr role="ror">https://ror.org/01tmp8f25</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Traductor e investigador en estudios de traducción académica</para></personblurb>
+  </othercredit>
+  <othercredit class="graphicdesigner">
+    <personname>
+      <firstname>Tomás</firstname>
+      <surname>Aguirre</surname>
+    </personname>
+  </othercredit>
+  <othercredit class="other" otherclass="director-coleccion">
+    <personname>
+      <firstname>Carla</firstname>
+      <surname>Benítez</surname>
+    </personname>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+  </othercredit>
+  <publisher>
+    <publishername>Editorial Universitaria de Prueba</publishername>
+    <address>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <street>Av. Ficticia 1234</street>
+      <city>Ciudad Autónoma de Buenos Aires</city>
+      <country>Argentina</country>
+      <email>depositos@example.org</email>
+      <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+    </address>
+  </publisher>
+  <publisher>
+    <publishername>Ediciones del Litoral Imaginario</publishername>
+    <address>
+      <street>Calle Inventada 567</street>
+      <city>Rosario</city>
+      <country>Argentina</country>
+    </address>
+  </publisher>
+  <biblioset relation="series">
+    <title>Estudios del Libro y la Edición</title>
+    <titleabbrev>ELE</titleabbrev>
+    <biblioid class="issn">0000-0094</biblioid>
+    <volumenum>IV</volumenum>
+  </biblioset>
+  <biblioset relation="subseries">
+    <title>Archivos</title>
+    <titleabbrev>ARC</titleabbrev>
+    <volumenum>2</volumenum>
+  </biblioset>
+  <edition>Primera edición</edition>
+  <edition role="numeric">1</edition>
+  <bibliomisc role="numero-paginas">30</bibliomisc>
+  <bibliomisc role="encuadernacion">rustica</bibliomisc>
+  <pubdate role="completa">2027-03-15</pubdate>
+  <pubdate>2027</pubdate>
+  <bibliomisc role="mes-publicacion">Marzo</bibliomisc>
+  <bibliomisc role="idiomas-publicacion">es</bibliomisc>
+  <bibliomisc role="tipo-libro">obra_colectiva</bibliomisc>
+  <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
+  <subjectset scheme="area-conocimiento">
+    <subject><subjectterm>Humanidades</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="disciplina">
+    <subject><subjectterm>Estudios del libro</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="subdisciplina">
+    <subject><subjectterm>Historia de la edición</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="OECD">
+    <subject><subjectterm>5.8</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="thema">
+    <subject><subjectterm>KNTP</subjectterm></subject>
+    <subject><subjectterm>GLC</subjectterm></subject>
+    <subject><subjectterm>1KLSA</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="bisac">
+    <subject><subjectterm>LAN025000</subjectterm></subject>
+  </subjectset>
+  <keywordset>
+    <keyword>archivos editoriales; historia del libro; edición universitaria; América Latina; metadatos</keyword>
+  </keywordset>
+  <abstract xml:lang="es">
+    <para>Este volumen reúne investigaciones sobre los archivos de la edición en América Latina. Los capítulos analizan catálogos, correspondencia, libros de imprenta y registros de depósito legal para reconstruir cómo se produjeron, circularon y conservaron los libros académicos durante el siglo XX. La primera parte se ocupa de la materialidad de los archivos y de los problemas de su conservación; la segunda, de la circulación de libros y traducciones entre Argentina, Brasil y México. El libro propone, además, un conjunto de criterios para describir fondos editoriales con metadatos abiertos</para>
+  </abstract>
+  <abstract role="traducido" xml:lang="en">
+    <para>This volume brings together research on publishing archives in Latin America. The chapters examine catalogues, correspondence, printing ledgers and legal deposit records to reconstruct how academic books were produced, circulated and preserved during the twentieth century. The first part deals with the materiality of archives and the problems of their preservation; the second, with the circulation of books and translations between Argentina, Brazil and Mexico</para>
+  </abstract>
+  <bibliomisc role="descripcion">Investigadoras e investigadores de Argentina, Brasil y México recorren archivos de editoriales, imprentas y bibliotecas para preguntarse qué queda de un libro cuando su catálogo desaparece y cómo se reconstruye su historia</bibliomisc>
+  <bibliomisc role="objetivos-alcance">Ofrecer un estado de la cuestión sobre los archivos de la edición académica latinoamericana y proponer criterios comunes para describirlos</bibliomisc>
+  <bibliomisc role="tipo-acceso">abierto</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <legalnotice role="acceso-abierto">
+    <para>Acceso abierto inmediato, sin cargos para autores ni lectores.</para>
+  </legalnotice>
+  <bibliomisc role="url-libro">https://example.org/l-thoth/</bibliomisc>
+  <bibliomisc role="url-oai-pmh">https://example.org/l-thoth/</bibliomisc>
+  <bibliomisc role="repo-produccion-url">https://github.com/albertomoyano/l-THOTH</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <mediaobject role="tapa">
+    <imageobject>
+      <imagedata fileref="../media/foto-tapa.jpg"/>
+    </imageobject>
+    <textobject>
+      <phrase>Cubierta de Territorios del archivo</phrase>
+    </textobject>
+  </mediaobject>
+<bibliomisc role="lugar-bibliografia">por_capitulo</bibliomisc></info><dedication xml:lang="es" xml:id="cap-108"><info>
+  <title>Dedicatoria</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  
+  
+  
+  
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">fm</bibliomisc><bibliomisc role="orden-seccion">03</bibliomisc><bibliomisc role="tipo-capitulo">dedicatoria</bibliomisc></info>
+<para>
+  A quienes guardaron papeles que nadie les pidió guardar.
+</para>
+</dedication><preface xml:lang="es" xml:id="cap-109" role="prologo"><info>
+  <title>Prólogo</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Elena</firstname>
+      <surname>Rivas Montes</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1055</uri>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <city>La Plata</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial</para></personblurb>
+  </author>
+  <bibliomisc role="paginas">XI-XI</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Elena Rivas Montes</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">fm</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">prologo</bibliomisc></info>
+<para>
+  Durante mucho tiempo, la historia de la edición académica en nuestra región se escribió con lo que había a mano: los libros mismos, algunas memorias de editores y, con suerte, un catálogo impreso. Los archivos de las editoriales casi nunca formaban parte del relato, porque casi nunca sobrevivían.
+</para>
+<para>
+  Este libro parte de esa ausencia y la convierte en método. Sus autores no se lamentan por los papeles perdidos: se preguntan qué otras huellas dejó cada libro y cómo leerlas. Imprentas, bibliotecas, registros oficiales y programas de traducción aparecen aquí como archivos involuntarios, armados por otros y con otros fines.<footnote><para>
+    La expresión <quote>archivo involuntario</quote> se discute en el
+    capítulo dedicado al depósito legal.
+  </para></footnote>
+</para>
+<para>
+  Quien edite libros hoy encontrará en estas páginas algo más que historia. Encontrará una advertencia: los metadatos que cargamos al publicar son el archivo que otros van a leer dentro de cincuenta años.
+</para>
+</preface><chapter xml:lang="es" xml:id="cap-110" role="introduccion"><info>
+  <title>Introducción</title>
+  <subtitle>Leer los archivos de la edición</subtitle>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.00</biblioid>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>La introducción presenta el problema común del volumen —la dispersión de los archivos editoriales— y explica cómo se organizan los capítulos.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+archivos editoriales</keyword>
+    <keyword>historia del libro</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">XIII-XIII</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Martín Ocampo</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">fm</bibliomisc><bibliomisc role="orden-seccion">11</bibliomisc><bibliomisc role="tipo-capitulo">introduccion</bibliomisc></info>
+<section xml:id="cap-110.un-problema-comun">
+  <title>Un problema común</title>
+  <para>
+    Los capítulos de este volumen comparten un punto de partida: el archivo de la editorial que estudian no existe, está incompleto o es inaccesible. Esa situación, lejos de ser excepcional, es la regla para la mayoría de las editoriales universitarias de América Latina.
+  </para>
+</section>
+<section xml:id="cap-110.organizacion-del-libro">
+  <title>Organización del libro</title>
+  <para>
+    La primera parte, <quote>Materialidades del archivo</quote>, reúne dos trabajos sobre fuentes que sustituyen al archivo ausente: los catálogos reconstruidos y los libros de trabajo de las imprentas. La segunda parte, <quote>Circulaciones</quote>, sigue a los libros fuera de la editorial: en los registros de depósito legal y en los programas de traducción entre Brasil y la Argentina.
+  </para>
+  <para>
+    Cierra el volumen un apéndice con una guía breve para describir un fondo editorial, pensada para quienes trabajan hoy en editoriales y bibliotecas.
+  </para>
+</section>
+<section xml:id="cap-110.agradecimientos">
+  <title>Agradecimientos</title>
+  <para>
+    Agradecemos a las bibliotecas y archivos que abrieron sus fondos, y a la Editorial Universitaria de Prueba y Ediciones del Litoral Imaginario, que hicieron posible esta coedición.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-111"><info>
+  <title>Catálogos que ya no existen</title>
+  <subtitle>Reconstruir el fondo de una editorial universitaria</subtitle>
+  <titleabbrev>Catálogos que ya no existen</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.01</biblioid>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </author>
+  <author>
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>El capítulo reconstruye el catálogo de una editorial universitaria cerrada en 1976 a partir de fuentes indirectas: reseñas, avisos de prensa, fichas de bibliotecas y registros de depósito legal. Propone un método para estimar cuántos títulos faltan y evaluar la confiabilidad de cada fuente.</para>
+  </abstract>
+  <abstract xml:lang="en">
+    <para>This chapter reconstructs the catalogue of a university press closed in 1976 from indirect sources: reviews, press advertisements, library records and legal deposit registers. It proposes a method to estimate missing titles and to assess the reliability of each source.</para>
+  </abstract>
+  <abstract xml:lang="pt">
+    <para>O capítulo reconstrói o catálogo de uma editora universitária fechada em 1976 a partir de fontes indiretas: resenhas, anúncios de imprensa, fichas de bibliotecas e registros de depósito legal.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+catálogos editoriales</keyword>
+    <keyword>edición universitaria</keyword>
+    <keyword>fuentes indirectas</keyword>
+  </keywordset>
+  <keywordset xml:lang="en">
+    <keyword>
+publishers catalogues</keyword>
+    <keyword>university presses</keyword>
+    <keyword>indirect sources</keyword>
+  </keywordset>
+  <keywordset xml:lang="pt">
+    <keyword>
+catálogos editoriais</keyword>
+    <keyword>edição universitária</keyword>
+    <keyword>fontes indiretas</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">3-4</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <biblioset role="financiamiento">
+    <orgname>Agencia Nacional de Promoción Científica y Tecnológica</orgname>
+    <biblioid class="other" otherclass="ror">https://ror.org/03stxzb56</biblioid>
+    <biblioid class="other" otherclass="numero-proyecto">PICT-2099-00001</biblioid>
+  </biblioset>
+  <bibliomisc role="funding-statement">
+Este trabajo fue financiado por la Agencia Nacional de Promoción Científica y Tecnológica, proyecto PICT-2099-00001.</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Lucía Ferreyra Ibarra, Martín Ocampo</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">01</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<section xml:id="cap-111.el-problema">
+  <title>El problema</title>
+  <para>
+    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.<footnote><para>
+      La lista se conserva en una colección particular y fue consultada con
+      autorización.
+    </para></footnote>
+  </para>
+</section>
+<section xml:id="cap-111.las-fuentes-indirectas">
+  <title>Las fuentes indirectas</title>
+  <para>
+    Para reconstruir el fondo trabajamos con cuatro tipos de fuentes:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        reseñas publicadas en revistas académicas;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        avisos de novedades en la prensa;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        fichas de catálogo de bibliotecas universitarias;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        registros de depósito legal.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    Ninguna es completa. Cada una, sin embargo, cubre períodos y temas distintos, y su cruce permite estimar cuántos títulos faltan.
+  </para>
+  <figure xml:id="fig-mural">
+    <title>Pie de la figura</title>
+    <mediaobject>
+      <imageobject><imagedata fileref="media/fig-mural.jpg" width="100%"/></imageobject>
+      <textobject><phrase>Mural</phrase></textobject>
+    </mediaobject>
+  </figure>
+  <section xml:id="cap-111.confiabilidad-de-cada-fuente">
+    <title>Confiabilidad de cada fuente</title>
+    <para>
+      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+    </para>
+    <blockquote>
+      <para>
+        Un catálogo reconstruido no es el catálogo perdido: es una hipótesis sobre él, con su margen de error declarado.
+      </para>
+    </blockquote>
+  </section>
+</section>
+<section xml:id="cap-111.resultados">
+  <title>Resultados</title>
+  <para>
+    El cruce de las cuatro fuentes identificó 214 títulos, de los cuales 37 aparecen en una sola fuente. Proponemos tratarlos como dudosos hasta encontrar un ejemplar.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-112"><info>
+  <title>Libros de imprenta como fuente</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.02</biblioid>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Valeria</firstname>
+      <surname>Sosa Quiroga</surname>
+    </personname>
+    <affiliation>
+      <orgname>Archivo Regional de Villa Ficticia</orgname>
+      <address>
+        <country>Argentina</country>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Archivista. Coordina la digitalización de fondos documentales de imprentas locales</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+imprentas</keyword>
+    <keyword>libros de trabajo</keyword>
+    <keyword>tiradas</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">5-5</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Valeria Sosa Quiroga</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">02</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<section xml:id="cap-112.que-registra-una-imprenta">
+  <title>Qué registra una imprenta</title>
+  <para>
+    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.
+  </para>
+</section>
+<section xml:id="cap-112.tres-imprentas-locales">
+  <title>Tres imprentas locales</title>
+  <para>
+    Revisamos los libros de trabajo de tres imprentas que trabajaron para editoriales universitarias entre 1950 y 1980. En los tres casos, los registros permiten identificar el libro solo cuando se los cruza con otras fuentes.<footnote><para>
+      Los fondos de dos de las imprentas están en proceso de digitalización.
+    </para></footnote>
+  </para>
+</section>
+<section xml:id="cap-112.lo-que-se-puede-recuperar">
+  <title>Lo que se puede recuperar</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        tiradas reales, que a veces difieren de las declaradas en el colofón;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        el papel utilizado y su gramaje;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        los tiempos de producción, desde la entrega de originales hasta la salida.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-113"><info>
+  <title>El depósito legal como archivo involuntario</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.03</biblioid>
+  
+  
+  
+  
+  <author>
+    <orgname>
+Colectivo de Estudios del Libro</orgname>
+  </author>
+  <abstract xml:lang="es">
+    <para>El capítulo examina los registros de depósito legal como un archivo que nadie se propuso armar y discute sus límites como fuente para la historia de la edición.</para>
+  </abstract>
+  <abstract xml:lang="en">
+    <para>The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+depósito legal</keyword>
+    <keyword>bibliotecas nacionales</keyword>
+  </keywordset>
+  <keywordset xml:lang="en">
+    <keyword>
+legal deposit</keyword>
+    <keyword>national libraries</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">9-9</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Colectivo de Estudios del Libro</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">03</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<section xml:id="cap-113.un-archivo-que-nadie-quiso-armar">
+  <title>Un archivo que nadie quiso armar</title>
+  <para>
+    El depósito legal obliga a los editores a entregar ejemplares a la biblioteca nacional. Su propósito es conservar la producción del país, no documentar a las editoriales. Sin embargo, sus registros terminan siendo uno de los pocos rastros sistemáticos de su actividad.
+  </para>
+</section>
+<section xml:id="cap-113.limites-de-la-fuente">
+  <title>Límites de la fuente</title>
+  <para>
+    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año.
+  </para>
+</section>
+<section xml:id="cap-113.usos-posibles">
+  <title>Usos posibles</title>
+  <para>
+    Aun con esos límites, los registros permiten fechar ediciones, distinguir reimpresiones de nuevas ediciones y detectar títulos que no figuran en ninguna otra fuente.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-114"><info>
+  <title>Traducir para circular</title>
+  <subtitle>Libros académicos entre Brasil y la Argentina</subtitle>
+  <bibliomisc role="titulo-original" xml:lang="pt">Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina</bibliomisc>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="idioma-original">pt</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.04</biblioid>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Ana Beatriz</firstname>
+      <surname>Moreira</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1039</uri>
+    <affiliation>
+      <orgname>Universidade de São Paulo</orgname>
+      <address>
+        <city>São Paulo</city>
+        <country>Brasil</country>
+        <otheraddr role="ror">https://ror.org/036rp1748</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Professora de Ciência da Informação. Pesquisa a edição acadêmica em acesso aberto no Brasil</para></personblurb>
+  </author>
+  <othercredit class="translator">
+    <personname>
+      <firstname>Diego</firstname>
+      <surname>Herrera Paz</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1047</uri>
+    <affiliation>
+      <orgname>Universidad Nacional Autónoma de México</orgname>
+      <address>
+        <city>Ciudad de México</city>
+        <country>México</country>
+        <otheraddr role="ror">https://ror.org/01tmp8f25</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Traductor e investigador en estudios de traducción académica</para></personblurb>
+  </othercredit>
+  <bibliomisc role="nota-autoria">
+Traducción del portugués de Diego Herrera Paz.</bibliomisc>
+  <abstract xml:lang="es">
+    <para>La autora analiza los programas de traducción que hicieron circular libros académicos brasileños en la Argentina entre 1990 y 2020, y los criterios con que las editoriales eligieron qué traducir.</para>
+  </abstract>
+  <abstract xml:lang="pt">
+    <para>A autora analisa os programas de tradução que fizeram circular livros acadêmicos brasileiros na Argentina entre 1990 e 2020.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+traducción</keyword>
+    <keyword>circulación del libro</keyword>
+    <keyword>Brasil</keyword>
+    <keyword>Argentina</keyword>
+  </keywordset>
+  <keywordset xml:lang="pt">
+    <keyword>tradução</keyword>
+    <keyword>circulação do livro</keyword>
+    <keyword>Brasil</keyword>
+    <keyword>Argentina</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">11-11</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Ana Beatriz Moreira</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">04</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<section xml:id="cap-114.los-programas-de-traduccion">
+  <title>Los programas de traducción</title>
+  <para>
+    Entre 1990 y 2020, distintos programas públicos financiaron la traducción de libros académicos brasileños al español. Este capítulo analiza qué títulos se tradujeron y quién decidió hacerlo.
+  </para>
+</section>
+<section xml:id="cap-114.criterios-de-seleccion">
+  <title>Criterios de selección</title>
+  <para>
+    Las editoriales argentinas eligieron, sobre todo, libros que ya tenían lectores en el país: autores citados en los programas de las materias y obras de referencia en ciencias sociales.<footnote><para>
+      Los datos provienen de las convocatorias publicadas y de entrevistas
+      con editores.
+    </para></footnote>
+  </para>
+</section>
+<section xml:id="cap-114.efectos-en-el-catalogo">
+  <title>Efectos en el catálogo</title>
+  <para>
+    Las traducciones ocuparon un lugar pequeño en los catálogos, pero duradero: varias siguen en circulación y algunas son hoy más leídas en español que en portugués.
+  </para>
+</section>
+</chapter><appendix xml:lang="es" xml:id="cap-115"><info>
+  <title>Apéndice</title>
+  <subtitle>Guía para describir un fondo editorial</subtitle>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  
+  
+  
+  
+  <author>
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </author>
+  <author>
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </author>
+  <bibliomisc role="paginas">13-13</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Lucía Ferreyra Ibarra, Martín Ocampo</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
+<section xml:id="cap-115.datos-minimos-para-describir-un-fondo-editorial">
+  <title>Datos mínimos para describir un fondo editorial</title>
+  <table xml:id="tbl-01-apendice">
+  <title>Datos mínimos</title>
+  <?gb-cuadro cuerpo="normal" separacion="normal" columnas="texto texto" cortes="" bloques="" ancho="columna"?>
+  <tgroup cols="2">
+  <colspec colname="c1" align="left"/>
+  <colspec colname="c2" align="left"/>
+  <thead>
+  <row>
+  <entry colname="c1">Dato</entry>
+  <entry colname="c2">Descripción</entry>
+  </row>
+  </thead>
+  <tbody>
+  <row>
+  <entry colname="c1">Productor</entry>
+  <entry colname="c2">Nombre de la editorial y de la institución de la que depende</entry>
+  </row>
+  <row>
+  <entry colname="c1">Fechas</entry>
+  <entry colname="c2">Años extremos de la documentación</entry>
+  </row>
+  <row>
+  <entry colname="c1">Volumen</entry>
+  <entry colname="c2">Cantidad de cajas, metros lineales o archivos digitales</entry>
+  </row>
+  <row>
+  <entry colname="c1">Contenido</entry>
+  <entry colname="c2">Tipos de documentos: correspondencia, contratos, originales, catálogos</entry>
+  </row>
+  <row>
+  <entry colname="c1">Acceso</entry>
+  <entry colname="c2">Condiciones de consulta y de reproducción</entry>
+  </row>
+  </tbody>
+  </tgroup>
+  </table>
+</section>
+<section xml:id="cap-115.identificadores">
+  <title>Identificadores</title>
+  <para>
+    Siempre que sea posible, la descripción debe incluir identificadores persistentes de la institución (ROR) y de las personas (ORCID), para que el fondo pueda vincularse con otros registros (véase <xref linkend="tbl-01-apendice"/>).
+  </para>
+</section>
+</appendix><appendix xml:lang="es" xml:id="cap-116" role="sobre-autores"><info>
+  <title>Sobre los autores</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  
+  
+  
+  
+  <bibliomisc role="paginas">15-15</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">20</bibliomisc><bibliomisc role="tipo-capitulo">sobre_autores</bibliomisc></info>
+<para>
+  <emphasis role="strong">Lucía Ferreyra Ibarra.</emphasis> Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina.
+</para>
+<para>
+  <emphasis role="strong">Martín Ocampo.</emphasis> Historiador, investigador del CONICET. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur.
+</para>
+<para>
+  <emphasis role="strong">Valeria Sosa Quiroga.</emphasis> Archivista. Coordina la digitalización de fondos documentales de imprentas locales.
+</para>
+<para>
+  <emphasis role="strong">Ana Beatriz Moreira.</emphasis> Profesora de Ciencia de la Información en la Universidade de São Paulo.
+</para>
+<para>
+  <emphasis role="strong">Diego Herrera Paz.</emphasis> Traductor e investigador en estudios de traducción académica, Universidad Nacional Autónoma de México.
+</para>
+<para>
+  <emphasis role="strong">Colectivo de Estudios del Libro.</emphasis> Grupo de investigación interuniversitario dedicado a la historia de la edición en América Latina.
+</para>
+</appendix></book>

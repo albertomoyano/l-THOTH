@@ -1,0 +1,140 @@
+%%GB:MAIN:1
+% ============================================================
+% main.tex — GENERADO POR gbpublisher
+% ------------------------------------------------------------
+% ARCHIVO DECLARATIVO. NO CONTIENE TEXTO DEL LIBRO: SOLO
+% DECLARA QUÉ SE COMPILA Y EN QUÉ ORDEN.
+%
+% LA LISTA DE PIEZAS SALE DE LA BASE, NO DE UN LISTADO DE LA
+% CARPETA. UN CANÓNICO QUE ESTÉ EN jats/ Y NO
+% ESTÉ DECLARADO EN EL PROYECTO NO ENTRA.
+%
+% LOS MARCADORES %%GB: SON CONTRATO CON LOS SCRIPTS EXTERNOS
+% DE PERSONALIZACIÓN, NO COMENTARIOS DECORATIVOS. %%GB:MAIN:1
+% ES LA VERSIÓN DEL FORMATO: UN SCRIPT QUE ENTIENDE LA 1 Y
+% ENCUENTRA UNA 2 DEBE FRENAR EN VEZ DE HACER UN REEMPLAZO A
+% MEDIAS.
+%
+% ESTE ARCHIVO Y TODO LO QUE DECLARA SON AUTÓNOMOS: LLEVANDO
+% LA CARPETA DEL PROYECTO A OTRA MÁQUINA CON TeX Live COMPLETO,
+% Y SIN gbpublisher, COMPILA. NINGUNA RUTA ABSOLUTA, NINGÚN
+% PAQUETE FUERA DE TeX Live, NINGÚN --shell-escape.
+% ============================================================
+
+\documentclass[twoside,openright]{book}
+
+%%GB:PREAMBULO:INICIO
+\input{preambulo-proyecto}
+\input{preambulo-contrato}
+\input{preambulo-estetica}
+\input{preambulo-hyperref}
+%%GB:PREAMBULO:FIN
+
+\gbRequiereContrato{24}
+
+%%GB:SELECCION:INICIO
+% PARA COMPILAR UNA SOLA PIEZA, DESCOMENTAR Y EDITAR.
+% ATENCIÓN: CON \includeonly LA PAGINACIÓN Y LAS REFERENCIAS
+% CRUZADAS SALEN DE LOS .aux EXISTENTES. SI EL LIBRO NUNCA SE
+% COMPILÓ ENTERO, LOS NÚMEROS ESTÁN MAL.
+% \includeonly{}
+%%GB:SELECCION:FIN
+
+%%GB:MODO:INICIO
+% COMPILACIÓN RÁPIDA SIN TOCAR EL PREÁMBULO.
+% \setkeys{Gin}{draft}
+% \overfullrule=5pt
+%%GB:MODO:FIN
+
+\begin{document}
+
+% ============================================================
+% CONTADORES EN PRELIMINARES Y POSLIMINARES
+% ------------------------------------------------------------
+% EN ESAS ZONAS \chapter NO EJECUTA \refstepcounter{chapter},
+% QUE ES LO ÚNICO QUE REINICIA section, footnote, figure, table
+% Y equation. SIN LOS AJUSTES DE ABAJO, UNA SECCIÓN DE
+% PRELIMINARES SALE «0.1», UNA DE POSLIMINARES CONTINÚA «1.3»,
+% LA NOTA DE LA SEGUNDA PIEZA ARRANCA EN 2 Y UNA FIGURA DE
+% POSLIMINARES SALE «Figura 1.2». ES CÓMO ESTÁ ESCRITA LA CLASE
+% book, NO UN ERROR DEL GENERADOR.
+% ============================================================
+
+%%GB:FRONT:INICIO
+\frontmatter
+\setcounter{secnumdepth}{0}
+\gbContadoresSinCapitulo
+\gbMarcasPieza{}{}
+\gbHojasCortesia
+\gbPortadilla
+\gbPortada
+\gbCreditos
+\setcounter{footnote}{0}
+\gbMarcasPieza{Dedicatoria}{Lucía Ferreyra Ibarra | Martín Ocampo | Julián Paredes}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-fm-03-DEDICATORIA}
+\tableofcontents
+\setcounter{footnote}{0}
+\gbMarcasPieza{Prólogo}{Elena Rivas Montes}
+\gbAperturaPieza{\gbNombreApertura{Elena Rivas Montes}}
+\gbIndicePieza{Elena Rivas Montes}
+\include{c-fm-10-PROLOGO}
+\setcounter{footnote}{0}
+\gbMarcasPieza{Introducción}{Martín Ocampo}
+\gbAperturaPieza{\gbNombreApertura{Martín Ocampo}}
+\gbIndicePieza{Martín Ocampo}
+\include{c-fm-11-INTRODUCCION}
+%%GB:FRONT:FIN
+
+%%GB:BODY:INICIO
+\mainmatter
+\setcounter{secnumdepth}{3}
+
+\gbParte{Materialidades del archivo}{Materialidades del archivo}{}
+\gbMarcasPieza{Catálogos que ya no existen}{Lucía Ferreyra Ibarra | Martín Ocampo}
+\gbAperturaPieza{\gbNombreApertura{Lucía Ferreyra Ibarra} y \gbNombreApertura{Martín Ocampo}}
+\gbIndicePieza{Lucía Ferreyra Ibarra y Martín Ocampo}
+\include{c-a-01-CATALOGOS}
+\gbMarcasPieza{Libros de imprenta como fuente}{Valeria Sosa Quiroga}
+\gbAperturaPieza{\gbNombreApertura{Valeria Sosa Quiroga}}
+\gbIndicePieza{Valeria Sosa Quiroga}
+\include{c-a-02-IMPRENTAS}
+
+\gbParte{Circulaciones}{Circulaciones}{}
+\gbMarcasPieza{El depósito legal como archivo involuntario}{Lucía Ferreyra Ibarra | Martín Ocampo | Julián Paredes}
+\gbAperturaPieza{\gbNombreApertura{Colectivo de Estudios del Libro}}
+\gbIndicePieza{}
+\include{c-a-03-DEPOSITO-LEGAL}
+\gbMarcasPieza{Traducir para circular}{Ana Beatriz Moreira}
+\gbAperturaPieza{\gbNombreApertura{Ana Beatriz Moreira}}
+\gbIndicePieza{Ana Beatriz Moreira}
+\include{c-a-04-TRADUCCIONES}
+%%GB:BODY:FIN
+
+%%GB:APENDICES:INICIO
+\setcounter{secnumdepth}{3}
+\appendix
+\gbMarcasPieza{Apéndice}{Lucía Ferreyra Ibarra | Martín Ocampo}
+\gbAperturaPieza{\gbNombreApertura{Lucía Ferreyra Ibarra} y \gbNombreApertura{Martín Ocampo}}
+\gbIndicePieza{Lucía Ferreyra Ibarra y Martín Ocampo}
+\include{c-bm-10-APENDICE}
+%%GB:APENDICES:FIN
+
+%%GB:BACK:INICIO
+\backmatter
+\setcounter{secnumdepth}{0}
+\gbContadoresSinCapitulo
+\gbMarcasPieza{}{}
+\setcounter{footnote}{0}
+\gbMarcasPieza{Sobre los autores}{Lucía Ferreyra Ibarra | Martín Ocampo | Julián Paredes}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-bm-20-SOBRE-AUTORES}
+
+\begin{gbcolofon}
+\gbTextoColofon
+\end{gbcolofon}
+%%GB:BACK:FIN
+
+\end{document}

@@ -1,0 +1,54 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Apéndice</title>
+  <subtitle>Guía para describir un fondo editorial</subtitle>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">10</bibliomisc>
+  <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </author>
+  <author>
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </author>
+  <bibliomisc role="paginas">13-13</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Lucía Ferreyra Ibarra, Martín Ocampo</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

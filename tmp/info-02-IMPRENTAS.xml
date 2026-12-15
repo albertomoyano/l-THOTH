@@ -1,0 +1,44 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Libros de imprenta como fuente</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.02</biblioid>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">02</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Valeria</firstname>
+      <surname>Sosa Quiroga</surname>
+    </personname>
+    <affiliation>
+      <orgname>Archivo Regional de Villa Ficticia</orgname>
+      <address>
+        <country>Argentina</country>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Archivista. Coordina la digitalización de fondos documentales de imprentas locales</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+imprentas</keyword>
+    <keyword>libros de trabajo</keyword>
+    <keyword>tiradas</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">5-5</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Valeria Sosa Quiroga</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

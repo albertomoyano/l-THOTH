@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="pub-id" xml:lang="es">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:identifier id="pub-id">urn:isbn:978-987-00-0082-2</dc:identifier>
+<dc:title>Territorios del archivo</dc:title>
+<dc:language>es</dc:language>
+<dc:creator id="creador1">Lucía Ferreyra Ibarra</dc:creator>
+<meta refines="#creador1" property="role" scheme="marc:relators">edc</meta>
+<meta refines="#creador1" property="file-as">Ferreyra Ibarra, Lucía</meta>
+<dc:creator id="creador2">Martín Ocampo</dc:creator>
+<meta refines="#creador2" property="role" scheme="marc:relators">edc</meta>
+<meta refines="#creador2" property="file-as">Ocampo, Martín</meta>
+<dc:creator id="creador3">Julián Paredes</dc:creator>
+<meta refines="#creador3" property="role" scheme="marc:relators">edc</meta>
+<meta refines="#creador3" property="file-as">Paredes, Julián</meta>
+<dc:contributor id="contribuidor1">Elena Rivas Montes</dc:contributor>
+<meta refines="#contribuidor1" property="role" scheme="marc:relators">wfw</meta>
+<meta refines="#contribuidor1" property="file-as">Rivas Montes, Elena</meta>
+<dc:contributor id="contribuidor2">Diego Herrera Paz</dc:contributor>
+<meta refines="#contribuidor2" property="role" scheme="marc:relators">trl</meta>
+<meta refines="#contribuidor2" property="file-as">Herrera Paz, Diego</meta>
+<dc:contributor id="contribuidor3">Tomás Aguirre</dc:contributor>
+<meta refines="#contribuidor3" property="role" scheme="marc:relators">ill</meta>
+<meta refines="#contribuidor3" property="file-as">Aguirre, Tomás</meta>
+<dc:publisher>Editorial Universitaria de Prueba</dc:publisher>
+<dc:publisher>Ediciones del Litoral Imaginario</dc:publisher>
+<dc:date>2027</dc:date>
+<dc:description>Investigadoras e investigadores de Argentina, Brasil y México recorren archivos de editoriales, imprentas y bibliotecas para preguntarse qué queda de un libro cuando su catálogo desaparece y cómo se reconstruye su historia</dc:description>
+<dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+<meta property="dcterms:modified">2026-12-15T00:56:10Z</meta>
+<meta name="cover" content="cover-image"/>
+</metadata>
+<manifest>
+<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+<item id="css" href="css/gbpublisher-epub-libro.css" media-type="text/css"/>
+<item id="font-notoserif-regular" href="fonts/NotoSerif-Regular.ttf" media-type="font/ttf"/>
+<item id="font-notoserif-bold" href="fonts/NotoSerif-Bold.ttf" media-type="font/ttf"/>
+<item id="font-notoserif-italic" href="fonts/NotoSerif-Italic.ttf" media-type="font/ttf"/>
+<item id="font-notoserif-bolditalic" href="fonts/NotoSerif-BoldItalic.ttf" media-type="font/ttf"/>
+<item id="cover-image" href="images/foto-tapa.jpg" media-type="image/jpeg" properties="cover-image"/>
+<item id="img-fig-mural-jpg" href="images/fig-mural.jpg" media-type="image/jpeg"/>
+<item id="tapa" href="chapters/front-tapa.xhtml" media-type="application/xhtml+xml"/>
+<item id="portada" href="chapters/front-portada.xhtml" media-type="application/xhtml+xml"/>
+<item id="creditos" href="chapters/front-creditos.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-fm-03-DEDICATORIA" href="chapters/h-fm-03-DEDICATORIA.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-fm-10-PROLOGO" href="chapters/h-fm-10-PROLOGO.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-fm-11-INTRODUCCION" href="chapters/h-fm-11-INTRODUCCION.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-a-01-CATALOGOS" href="chapters/h-a-01-CATALOGOS.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-a-02-IMPRENTAS" href="chapters/h-a-02-IMPRENTAS.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-a-03-DEPOSITO-LEGAL" href="chapters/h-a-03-DEPOSITO-LEGAL.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-a-04-TRADUCCIONES" href="chapters/h-a-04-TRADUCCIONES.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-bm-10-APENDICE" href="chapters/h-bm-10-APENDICE.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-bm-20-SOBRE-AUTORES" href="chapters/h-bm-20-SOBRE-AUTORES.xhtml" media-type="application/xhtml+xml"/>
+<item id="colofon" href="chapters/bm-99-colofon.xhtml" media-type="application/xhtml+xml"/>
+</manifest>
+<spine>
+<itemref idref="tapa"/>
+<itemref idref="portada"/>
+<itemref idref="creditos"/>
+<itemref idref="cap-fm-03-DEDICATORIA"/>
+<itemref idref="cap-fm-10-PROLOGO"/>
+<itemref idref="cap-fm-11-INTRODUCCION"/>
+<itemref idref="cap-a-01-CATALOGOS"/>
+<itemref idref="cap-a-02-IMPRENTAS"/>
+<itemref idref="cap-a-03-DEPOSITO-LEGAL"/>
+<itemref idref="cap-a-04-TRADUCCIONES"/>
+<itemref idref="cap-bm-10-APENDICE"/>
+<itemref idref="cap-bm-20-SOBRE-AUTORES"/>
+<itemref idref="colofon"/>
+</spine>
+</package>

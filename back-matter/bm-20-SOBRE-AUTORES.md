@@ -1,5 +1,3 @@
-# Sobre los autores
-
 **Lucía Ferreyra Ibarra.** Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina.
 
 **Martín Ocampo.** Historiador, investigador del CONICET. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur.

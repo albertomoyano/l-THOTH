@@ -1,5 +1,3 @@
-# Traducir para circular
-
 ## Los programas de traducción
 
 Entre 1990 y 2020, distintos programas públicos financiaron la traducción de libros académicos brasileños al español. Este capítulo analiza qué títulos se tradujeron y quién decidió hacerlo.

@@ -1,0 +1,42 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>El depósito legal como archivo involuntario</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.03</biblioid>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">03</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <orgname>
+Colectivo de Estudios del Libro</orgname>
+  </author>
+  <abstract xml:lang="es">
+    <para>El capítulo examina los registros de depósito legal como un archivo que nadie se propuso armar y discute sus límites como fuente para la historia de la edición.</para>
+  </abstract>
+  <abstract xml:lang="en">
+    <para>The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+depósito legal</keyword>
+    <keyword>bibliotecas nacionales</keyword>
+  </keywordset>
+  <keywordset xml:lang="en">
+    <keyword>
+legal deposit</keyword>
+    <keyword>national libraries</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">9-9</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Colectivo de Estudios del Libro</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

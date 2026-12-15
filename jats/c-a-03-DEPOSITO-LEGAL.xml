@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="8737972cb3f80a8a66cf8de8095ceb2e9ebce5473ea2a3978cc81882cc8a7be4"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-113"><info>
+  <title>El depósito legal como archivo involuntario</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.03</biblioid>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">03</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <orgname>
+Colectivo de Estudios del Libro</orgname>
+  </author>
+  <abstract xml:lang="es">
+    <para>El capítulo examina los registros de depósito legal como un archivo que nadie se propuso armar y discute sus límites como fuente para la historia de la edición.</para>
+  </abstract>
+  <abstract xml:lang="en">
+    <para>The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+depósito legal</keyword>
+    <keyword>bibliotecas nacionales</keyword>
+  </keywordset>
+  <keywordset xml:lang="en">
+    <keyword>
+legal deposit</keyword>
+    <keyword>national libraries</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">9-9</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Colectivo de Estudios del Libro</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>
+<section xml:id="cap-113.un-archivo-que-nadie-quiso-armar">
+  <title>Un archivo que nadie quiso armar</title>
+  <para>
+    El depósito legal obliga a los editores a entregar ejemplares a la biblioteca nacional. Su propósito es conservar la producción del país, no documentar a las editoriales. Sin embargo, sus registros terminan siendo uno de los pocos rastros sistemáticos de su actividad.
+  </para>
+</section>
+<section xml:id="cap-113.limites-de-la-fuente">
+  <title>Límites de la fuente</title>
+  <para>
+    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año.
+  </para>
+</section>
+<section xml:id="cap-113.usos-posibles">
+  <title>Usos posibles</title>
+  <para>
+    Aun con esos límites, los registros permiten fechar ediciones, distinguir reimpresiones de nuevas ediciones y detectar títulos que no figuran en ninguna otra fuente.
+  </para>
+</section>
+</chapter>

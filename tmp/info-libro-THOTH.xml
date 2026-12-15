@@ -1,0 +1,195 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Territorios del archivo</title>
+  <subtitle>Prácticas editoriales y memoria del libro en América Latina</subtitle>
+  <titleabbrev>Territorios del archivo</titleabbrev>
+  <biblioid class="isbn" role="print">978-987-00-0081-5</biblioid>
+  <biblioid class="isbn" role="epub">978-987-00-0082-2</biblioid>
+  <biblioid class="doi">10.5555/lthoth.2027</biblioid>
+  <bibliomisc role="url-descarga-pdf">https://example.org/l-thoth/l-thoth.pdf</bibliomisc>
+  <bibliomisc role="url-descarga-epub">https://example.org/l-thoth/l-thoth.epub</bibliomisc>
+  <editor role="compiler">
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </editor>
+  <editor role="compiler">
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </editor>
+  <editor>
+    <personname>
+      <firstname>Julián</firstname>
+      <surname>Paredes</surname>
+    </personname>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <address>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+  </editor>
+  <othercredit class="other" otherclass="prologuista-externo">
+    <personname>
+      <firstname>Elena</firstname>
+      <surname>Rivas Montes</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1055</uri>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <city>La Plata</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial</para></personblurb>
+  </othercredit>
+  <othercredit class="translator">
+    <personname>
+      <firstname>Diego</firstname>
+      <surname>Herrera Paz</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1047</uri>
+    <affiliation>
+      <orgname>Universidad Nacional Autónoma de México</orgname>
+      <address>
+        <city>Ciudad de México</city>
+        <country>México</country>
+        <otheraddr role="ror">https://ror.org/01tmp8f25</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Traductor e investigador en estudios de traducción académica</para></personblurb>
+  </othercredit>
+  <othercredit class="graphicdesigner">
+    <personname>
+      <firstname>Tomás</firstname>
+      <surname>Aguirre</surname>
+    </personname>
+  </othercredit>
+  <othercredit class="other" otherclass="director-coleccion">
+    <personname>
+      <firstname>Carla</firstname>
+      <surname>Benítez</surname>
+    </personname>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+  </othercredit>
+  <publisher>
+    <publishername>Editorial Universitaria de Prueba</publishername>
+    <address>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <street>Av. Ficticia 1234</street>
+      <city>Ciudad Autónoma de Buenos Aires</city>
+      <country>Argentina</country>
+      <email>depositos@example.org</email>
+      <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+    </address>
+  </publisher>
+  <publisher>
+    <publishername>Ediciones del Litoral Imaginario</publishername>
+    <address>
+      <street>Calle Inventada 567</street>
+      <city>Rosario</city>
+      <country>Argentina</country>
+    </address>
+  </publisher>
+  <biblioset relation="series">
+    <title>Estudios del Libro y la Edición</title>
+    <titleabbrev>ELE</titleabbrev>
+    <biblioid class="issn">0000-0094</biblioid>
+    <volumenum>IV</volumenum>
+  </biblioset>
+  <biblioset relation="subseries">
+    <title>Archivos</title>
+    <titleabbrev>ARC</titleabbrev>
+    <volumenum>2</volumenum>
+  </biblioset>
+  <edition>Primera edición</edition>
+  <edition role="numeric">1</edition>
+  <bibliomisc role="numero-paginas">30</bibliomisc>
+  <bibliomisc role="encuadernacion">rustica</bibliomisc>
+  <pubdate role="completa">2027-03-15</pubdate>
+  <pubdate>2027</pubdate>
+  <bibliomisc role="mes-publicacion">Marzo</bibliomisc>
+  <bibliomisc role="idiomas-publicacion">es</bibliomisc>
+  <bibliomisc role="tipo-libro">obra_colectiva</bibliomisc>
+  <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
+  <subjectset scheme="area-conocimiento">
+    <subject><subjectterm>Humanidades</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="disciplina">
+    <subject><subjectterm>Estudios del libro</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="subdisciplina">
+    <subject><subjectterm>Historia de la edición</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="OECD">
+    <subject><subjectterm>5.8</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="thema">
+    <subject><subjectterm>KNTP</subjectterm></subject>
+    <subject><subjectterm>GLC</subjectterm></subject>
+    <subject><subjectterm>1KLSA</subjectterm></subject>
+  </subjectset>
+  <subjectset scheme="bisac">
+    <subject><subjectterm>LAN025000</subjectterm></subject>
+  </subjectset>
+  <keywordset>
+    <keyword>archivos editoriales; historia del libro; edición universitaria; América Latina; metadatos</keyword>
+  </keywordset>
+  <abstract xml:lang="es">
+    <para>Este volumen reúne investigaciones sobre los archivos de la edición en América Latina. Los capítulos analizan catálogos, correspondencia, libros de imprenta y registros de depósito legal para reconstruir cómo se produjeron, circularon y conservaron los libros académicos durante el siglo XX. La primera parte se ocupa de la materialidad de los archivos y de los problemas de su conservación; la segunda, de la circulación de libros y traducciones entre Argentina, Brasil y México. El libro propone, además, un conjunto de criterios para describir fondos editoriales con metadatos abiertos</para>
+  </abstract>
+  <abstract role="traducido" xml:lang="en">
+    <para>This volume brings together research on publishing archives in Latin America. The chapters examine catalogues, correspondence, printing ledgers and legal deposit records to reconstruct how academic books were produced, circulated and preserved during the twentieth century. The first part deals with the materiality of archives and the problems of their preservation; the second, with the circulation of books and translations between Argentina, Brazil and Mexico</para>
+  </abstract>
+  <bibliomisc role="descripcion">Investigadoras e investigadores de Argentina, Brasil y México recorren archivos de editoriales, imprentas y bibliotecas para preguntarse qué queda de un libro cuando su catálogo desaparece y cómo se reconstruye su historia</bibliomisc>
+  <bibliomisc role="objetivos-alcance">Ofrecer un estado de la cuestión sobre los archivos de la edición académica latinoamericana y proponer criterios comunes para describirlos</bibliomisc>
+  <bibliomisc role="tipo-acceso">abierto</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <legalnotice role="acceso-abierto">
+    <para>Acceso abierto inmediato, sin cargos para autores ni lectores.</para>
+  </legalnotice>
+  <bibliomisc role="url-libro">https://example.org/l-thoth/</bibliomisc>
+  <bibliomisc role="url-oai-pmh">https://example.org/l-thoth/</bibliomisc>
+  <bibliomisc role="repo-produccion-url">https://github.com/albertomoyano/l-THOTH</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <mediaobject role="tapa">
+    <imageobject>
+      <imagedata fileref="../media/foto-tapa.jpg"/>
+    </imageobject>
+    <textobject>
+      <phrase>Cubierta de Territorios del archivo</phrase>
+    </textobject>
+  </mediaobject>
+</info>

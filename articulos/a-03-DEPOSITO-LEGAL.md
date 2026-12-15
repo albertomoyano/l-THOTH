@@ -1,5 +1,3 @@
-# El depósito legal como archivo involuntario
-
 ## Un archivo que nadie quiso armar
 
 El depósito legal obliga a los editores a entregar ejemplares a la biblioteca nacional. Su propósito es conservar la producción del país, no documentar a las editoriales. Sin embargo, sus registros terminan siendo uno de los pocos rastros sistemáticos de su actividad.

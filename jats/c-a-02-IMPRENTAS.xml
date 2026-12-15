@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="c56dc0eea1594e5e73ddaa02142273502f1f1989836be54b866411ccfd98a1de"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-112"><info>
+  <title>Libros de imprenta como fuente</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.02</biblioid>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">02</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Valeria</firstname>
+      <surname>Sosa Quiroga</surname>
+    </personname>
+    <affiliation>
+      <orgname>Archivo Regional de Villa Ficticia</orgname>
+      <address>
+        <country>Argentina</country>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Archivista. Coordina la digitalización de fondos documentales de imprentas locales</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+imprentas</keyword>
+    <keyword>libros de trabajo</keyword>
+    <keyword>tiradas</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">5-5</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Valeria Sosa Quiroga</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>
+<section xml:id="cap-112.que-registra-una-imprenta">
+  <title>Qué registra una imprenta</title>
+  <para>
+    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.
+  </para>
+</section>
+<section xml:id="cap-112.tres-imprentas-locales">
+  <title>Tres imprentas locales</title>
+  <para>
+    Revisamos los libros de trabajo de tres imprentas que trabajaron para editoriales universitarias entre 1950 y 1980. En los tres casos, los registros permiten identificar el libro solo cuando se los cruza con otras fuentes.<footnote><para>
+      Los fondos de dos de las imprentas están en proceso de digitalización.
+    </para></footnote>
+  </para>
+</section>
+<section xml:id="cap-112.lo-que-se-puede-recuperar">
+  <title>Lo que se puede recuperar</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        tiradas reales, que a veces difieren de las declaradas en el colofón;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        el papel utilizado y su gramaje;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        los tiempos de producción, desde la entrega de originales hasta la salida.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería.
+  </para>
+</section>
+</chapter>

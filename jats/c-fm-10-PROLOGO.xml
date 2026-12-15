@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-PROLOGO.md" sha256="e5dff0c2cbea3e594b8ad5bb69a5c8d621e15e32893b4048f73f8eb91ecaf021"?><preface xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-109" role="prologo"><info>
+  <title>Prólogo</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">fm</bibliomisc>
+  <bibliomisc role="orden-seccion">10</bibliomisc>
+  <bibliomisc role="tipo-capitulo">prologo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Elena</firstname>
+      <surname>Rivas Montes</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1055</uri>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <city>La Plata</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial</para></personblurb>
+  </author>
+  <bibliomisc role="paginas">XI-XI</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Elena Rivas Montes</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>
+<para>
+  Durante mucho tiempo, la historia de la edición académica en nuestra región se escribió con lo que había a mano: los libros mismos, algunas memorias de editores y, con suerte, un catálogo impreso. Los archivos de las editoriales casi nunca formaban parte del relato, porque casi nunca sobrevivían.
+</para>
+<para>
+  Este libro parte de esa ausencia y la convierte en método. Sus autores no se lamentan por los papeles perdidos: se preguntan qué otras huellas dejó cada libro y cómo leerlas. Imprentas, bibliotecas, registros oficiales y programas de traducción aparecen aquí como archivos involuntarios, armados por otros y con otros fines.<footnote><para>
+    La expresión <quote>archivo involuntario</quote> se discute en el
+    capítulo dedicado al depósito legal.
+  </para></footnote>
+</para>
+<para>
+  Quien edite libros hoy encontrará en estas páginas algo más que historia. Encontrará una advertencia: los metadatos que cargamos al publicar son el archivo que otros van a leer dentro de cincuenta años.
+</para>
+</preface>

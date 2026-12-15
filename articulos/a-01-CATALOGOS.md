@@ -13,6 +13,12 @@ Para reconstruir el fondo trabajamos con cuatro tipos de fuentes:
 
 Ninguna es completa. Cada una, sin embargo, cubre períodos y temas distintos, y su cruce permite estimar cuántos títulos faltan.
 
+::: {.fig #fig-mural ancho=100 alt="Mural"}
+![Pie de la figura](media/fig-mural.jpg)
+
+[/fig]: # ()
+:::
+
 ### Confiabilidad de cada fuente
 
 Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.

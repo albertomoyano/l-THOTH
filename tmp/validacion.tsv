@@ -1,0 +1,7 @@
+jats/c-libro-THOTH.xml	bien_formado	ok	bien formado
+jats/c-libro-THOTH.xml	vigencia	ok	vigente respecto de sus archivos fuente (10 archivo(s) fuente sin cambios)
+jats/c-libro-THOTH.xml	recursos	ok	2 imagen(es) en media/
+jats/c-libro-THOTH.xml	docbook	ok	válido contra el RNG
+jats/c-libro-THOTH.xml	docbook	ok	cumple las reglas Schematron de DocBook
+jats/c-libro-THOTH.xml	proyecto	ok	cumple las reglas de gbpublisher
+jats/c-libro-THOTH.xml	proyecto	tenue	1 observación(es) de las reglas de gbpublisher:

@@ -1,0 +1,90 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Catálogos que ya no existen</title>
+  <subtitle>Reconstruir el fondo de una editorial universitaria</subtitle>
+  <titleabbrev>Catálogos que ya no existen</titleabbrev>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <biblioid class="doi">10.5555/lthoth.2027.01</biblioid>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">01</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Lucía</firstname>
+      <surname>Ferreyra Ibarra</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
+    <affiliation>
+      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/0081fs513</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX</para></personblurb>
+  </author>
+  <author>
+    <personname>
+      <firstname>Martín</firstname>
+      <surname>Ocampo</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1020</uri>
+    <affiliation>
+      <orgname>Consejo Nacional de Investigaciones Científicas y Técnicas</orgname>
+      <address>
+        <city>Buenos Aires</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/03cqe8w59</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
+  </author>
+  <abstract xml:lang="es">
+    <para>El capítulo reconstruye el catálogo de una editorial universitaria cerrada en 1976 a partir de fuentes indirectas: reseñas, avisos de prensa, fichas de bibliotecas y registros de depósito legal. Propone un método para estimar cuántos títulos faltan y evaluar la confiabilidad de cada fuente.</para>
+  </abstract>
+  <abstract xml:lang="en">
+    <para>This chapter reconstructs the catalogue of a university press closed in 1976 from indirect sources: reviews, press advertisements, library records and legal deposit registers. It proposes a method to estimate missing titles and to assess the reliability of each source.</para>
+  </abstract>
+  <abstract xml:lang="pt">
+    <para>O capítulo reconstrói o catálogo de uma editora universitária fechada em 1976 a partir de fontes indiretas: resenhas, anúncios de imprensa, fichas de bibliotecas e registros de depósito legal.</para>
+  </abstract>
+  <keywordset xml:lang="es">
+    <keyword>
+catálogos editoriales</keyword>
+    <keyword>edición universitaria</keyword>
+    <keyword>fuentes indirectas</keyword>
+  </keywordset>
+  <keywordset xml:lang="en">
+    <keyword>
+publishers catalogues</keyword>
+    <keyword>university presses</keyword>
+    <keyword>indirect sources</keyword>
+  </keywordset>
+  <keywordset xml:lang="pt">
+    <keyword>
+catálogos editoriais</keyword>
+    <keyword>edição universitária</keyword>
+    <keyword>fontes indiretas</keyword>
+  </keywordset>
+  <bibliomisc role="paginas">3-4</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <biblioset role="financiamiento">
+    <orgname>Agencia Nacional de Promoción Científica y Tecnológica</orgname>
+    <biblioid class="other" otherclass="ror">https://ror.org/03stxzb56</biblioid>
+    <biblioid class="other" otherclass="numero-proyecto">PICT-2099-00001</biblioid>
+  </biblioset>
+  <bibliomisc role="funding-statement">
+Este trabajo fue financiado por la Agencia Nacional de Promoción Científica y Tecnológica, proyecto PICT-2099-00001.</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Lucía Ferreyra Ibarra, Martín Ocampo</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

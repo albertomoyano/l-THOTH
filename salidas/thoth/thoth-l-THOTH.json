@@ -1,0 +1,1177 @@
+{
+  "jsonGeneratedAt": "2026-12-15T03:45:50Z",
+  "workStatus": "FORTHCOMING",
+  "workType": "EDITED_BOOK",
+  "reference": null,
+  "edition": 1,
+  "doi": "https://doi.org/10.5555/lthoth.2027",
+  "publicationDate": "2027-03-15",
+  "withdrawnDate": null,
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "copyrightHolder": null,
+  "place": "Ciudad Autónoma de Buenos Aires, Argentina",
+  "pageCount": 30,
+  "imageCount": 1,
+  "tableCount": 1,
+  "landingPage": "https://example.org/l-thoth/",
+  "coverUrl": "https://example.org/l-thoth/assets/media/foto-tapa.jpg",
+  "coverCaption": "Cubierta de Territorios del archivo",
+  "titles": [
+    {
+      "localeCode": "ES",
+      "fullTitle": "Territorios del archivo: Prácticas editoriales y memoria del libro en América Latina",
+      "title": "Territorios del archivo",
+      "subtitle": "Prácticas editoriales y memoria del libro en América Latina",
+      "canonical": true
+    }
+  ],
+  "abstracts": [
+    {
+      "content": "Investigadoras e investigadores de Argentina, Brasil y México recorren archivos de editoriales, imprentas y bibliotecas para preguntarse qué queda de un libro cuando su catálogo desaparece y cómo se reconstruye su historia",
+      "localeCode": "ES",
+      "abstractType": "SHORT",
+      "canonical": true
+    },
+    {
+      "content": "Este volumen reúne investigaciones sobre los archivos de la edición en América Latina. Los capítulos analizan catálogos, correspondencia, libros de imprenta y registros de depósito legal para reconstruir cómo se produjeron, circularon y conservaron los libros académicos durante el siglo XX. La primera parte se ocupa de la materialidad de los archivos y de los problemas de su conservación; la segunda, de la circulación de libros y traducciones entre Argentina, Brasil y México. El libro propone, además, un conjunto de criterios para describir fondos editoriales con metadatos abiertos",
+      "localeCode": "ES",
+      "abstractType": "LONG",
+      "canonical": true
+    },
+    {
+      "content": "This volume brings together research on publishing archives in Latin America. The chapters examine catalogues, correspondence, printing ledgers and legal deposit records to reconstruct how academic books were produced, circulated and preserved during the twentieth century. The first part deals with the materiality of archives and the problems of their preservation; the second, with the circulation of books and translations between Argentina, Brazil and Mexico",
+      "localeCode": "EN",
+      "abstractType": "LONG",
+      "canonical": false
+    }
+  ],
+  "imprint": {
+    "imprintName": "Editorial Universitaria de Prueba",
+    "publisher": {
+      "publisherName": "Universidad de Buenos Aires"
+    }
+  },
+  "issues": [
+    {
+      "issueOrdinal": 4,
+      "issueNumber": 4,
+      "series": {
+        "seriesType": "BOOK_SERIES",
+        "seriesName": "Estudios del Libro y la Edición",
+        "issnPrint": "0000-0094",
+        "issnDigital": null,
+        "seriesUrl": null
+      }
+    },
+    {
+      "issueOrdinal": 2,
+      "issueNumber": 2,
+      "series": {
+        "seriesType": "BOOK_SERIES",
+        "seriesName": "Archivos",
+        "issnPrint": null,
+        "issnDigital": null,
+        "seriesUrl": null
+      }
+    }
+  ],
+  "contributions": [
+    {
+      "contributionType": "EDITOR",
+      "firstName": "Lucía",
+      "lastName": "Ferreyra Ibarra",
+      "fullName": "Lucía Ferreyra Ibarra",
+      "mainContribution": true,
+      "biographies": [
+        {
+          "content": "Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX",
+          "canonical": true,
+          "localeCode": "ES"
+        }
+      ],
+      "contributionOrdinal": 1,
+      "contributor": {
+        "orcid": "https://orcid.org/0000-0000-0000-1012",
+        "website": null
+      },
+      "affiliations": [
+        {
+          "position": null,
+          "affiliationOrdinal": 1,
+          "institution": {
+            "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+            "institutionDoi": null,
+            "ror": "https://ror.org/0081fs513",
+            "countryCode": null
+          }
+        }
+      ]
+    },
+    {
+      "contributionType": "EDITOR",
+      "firstName": "Martín",
+      "lastName": "Ocampo",
+      "fullName": "Martín Ocampo",
+      "mainContribution": true,
+      "biographies": [
+        {
+          "content": "Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur",
+          "canonical": true,
+          "localeCode": "ES"
+        }
+      ],
+      "contributionOrdinal": 2,
+      "contributor": {
+        "orcid": "https://orcid.org/0000-0000-0000-1020",
+        "website": null
+      },
+      "affiliations": [
+        {
+          "position": null,
+          "affiliationOrdinal": 1,
+          "institution": {
+            "institutionName": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+            "institutionDoi": null,
+            "ror": "https://ror.org/03cqe8w59",
+            "countryCode": null
+          }
+        }
+      ]
+    },
+    {
+      "contributionType": "EDITOR",
+      "firstName": "Julián",
+      "lastName": "Paredes",
+      "fullName": "Julián Paredes",
+      "mainContribution": true,
+      "biographies": [],
+      "contributionOrdinal": 3,
+      "contributor": {
+        "orcid": null,
+        "website": null
+      },
+      "affiliations": [
+        {
+          "position": null,
+          "affiliationOrdinal": 1,
+          "institution": {
+            "institutionName": "Universidad de Buenos Aires",
+            "institutionDoi": null,
+            "ror": "https://ror.org/0081fs513",
+            "countryCode": null
+          }
+        }
+      ]
+    },
+    {
+      "contributionType": "FOREWORD_BY",
+      "firstName": "Elena",
+      "lastName": "Rivas Montes",
+      "fullName": "Elena Rivas Montes",
+      "mainContribution": false,
+      "biographies": [
+        {
+          "content": "Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial",
+          "canonical": true,
+          "localeCode": "ES"
+        }
+      ],
+      "contributionOrdinal": 4,
+      "contributor": {
+        "orcid": "https://orcid.org/0000-0000-0000-1055",
+        "website": null
+      },
+      "affiliations": [
+        {
+          "position": null,
+          "affiliationOrdinal": 1,
+          "institution": {
+            "institutionName": "Universidad Nacional de La Plata",
+            "institutionDoi": null,
+            "ror": "https://ror.org/01tjs6929",
+            "countryCode": null
+          }
+        }
+      ]
+    },
+    {
+      "contributionType": "TRANSLATOR",
+      "firstName": "Diego",
+      "lastName": "Herrera Paz",
+      "fullName": "Diego Herrera Paz",
+      "mainContribution": false,
+      "biographies": [
+        {
+          "content": "Traductor e investigador en estudios de traducción académica",
+          "canonical": true,
+          "localeCode": "ES"
+        }
+      ],
+      "contributionOrdinal": 5,
+      "contributor": {
+        "orcid": "https://orcid.org/0000-0000-0000-1047",
+        "website": null
+      },
+      "affiliations": [
+        {
+          "position": null,
+          "affiliationOrdinal": 1,
+          "institution": {
+            "institutionName": "Universidad Nacional Autónoma de México",
+            "institutionDoi": null,
+            "ror": "https://ror.org/01tmp8f25",
+            "countryCode": null
+          }
+        }
+      ]
+    },
+    {
+      "contributionType": "ILLUSTRATOR",
+      "firstName": "Tomás",
+      "lastName": "Aguirre",
+      "fullName": "Tomás Aguirre",
+      "mainContribution": false,
+      "biographies": [],
+      "contributionOrdinal": 6,
+      "contributor": {
+        "orcid": null,
+        "website": null
+      },
+      "affiliations": []
+    }
+  ],
+  "languages": [
+    {
+      "languageCode": "SPA",
+      "languageRelation": "ORIGINAL"
+    }
+  ],
+  "publications": [
+    {
+      "publicationType": "PAPERBACK",
+      "isbn": "978-987-00-0081-5",
+      "prices": [],
+      "locations": []
+    },
+    {
+      "publicationType": "PDF",
+      "isbn": "978-987-00-0081-5",
+      "prices": [],
+      "locations": [
+        {
+          "landingPage": "https://example.org/l-thoth/",
+          "fullTextUrl": "https://example.org/l-thoth/l-thoth.pdf",
+          "locationPlatform": "PUBLISHER_WEBSITE",
+          "canonical": true
+        }
+      ]
+    },
+    {
+      "publicationType": "EPUB",
+      "isbn": "978-987-00-0082-2",
+      "prices": [],
+      "locations": [
+        {
+          "landingPage": "https://example.org/l-thoth/",
+          "fullTextUrl": "https://example.org/l-thoth/l-thoth.epub",
+          "locationPlatform": "PUBLISHER_WEBSITE",
+          "canonical": true
+        }
+      ]
+    },
+    {
+      "publicationType": "HTML",
+      "isbn": null,
+      "prices": [],
+      "locations": [
+        {
+          "landingPage": "https://example.org/l-thoth/",
+          "fullTextUrl": "https://example.org/l-thoth/",
+          "locationPlatform": "PUBLISHER_WEBSITE",
+          "canonical": true
+        }
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "subjectCode": "KNTP",
+      "subjectType": "THEMA",
+      "subjectOrdinal": 1
+    },
+    {
+      "subjectCode": "GLC",
+      "subjectType": "THEMA",
+      "subjectOrdinal": 2
+    },
+    {
+      "subjectCode": "1KLSA",
+      "subjectType": "THEMA",
+      "subjectOrdinal": 3
+    },
+    {
+      "subjectCode": "LAN025000",
+      "subjectType": "BISAC",
+      "subjectOrdinal": 1
+    },
+    {
+      "subjectCode": "Humanidades",
+      "subjectType": "CUSTOM",
+      "subjectOrdinal": 1
+    },
+    {
+      "subjectCode": "Estudios del libro",
+      "subjectType": "CUSTOM",
+      "subjectOrdinal": 2
+    },
+    {
+      "subjectCode": "Historia de la edición",
+      "subjectType": "CUSTOM",
+      "subjectOrdinal": 3
+    },
+    {
+      "subjectCode": "archivos editoriales",
+      "subjectType": "KEYWORD",
+      "subjectOrdinal": 1
+    },
+    {
+      "subjectCode": "historia del libro",
+      "subjectType": "KEYWORD",
+      "subjectOrdinal": 2
+    },
+    {
+      "subjectCode": "edición universitaria",
+      "subjectType": "KEYWORD",
+      "subjectOrdinal": 3
+    },
+    {
+      "subjectCode": "América Latina",
+      "subjectType": "KEYWORD",
+      "subjectOrdinal": 4
+    },
+    {
+      "subjectCode": "metadatos",
+      "subjectType": "KEYWORD",
+      "subjectOrdinal": 5
+    }
+  ],
+  "fundings": [],
+  "relations": [
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 1,
+      "gbpPieza": "cap-109",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": null,
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Elena Rivas Montes",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "XI",
+        "lastPage": "XI",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 0,
+        "pageInterval": "XI–XI",
+        "landingPage": "https://example.org/l-thoth/h-fm-10-PROLOGO.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Prólogo",
+            "title": "Prólogo",
+            "subtitle": null,
+            "canonical": true
+          }
+        ],
+        "abstracts": [],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Elena",
+            "lastName": "Rivas Montes",
+            "fullName": "Elena Rivas Montes",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1055",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Universidad Nacional de La Plata",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/01tjs6929",
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [],
+        "fundings": [],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 2,
+      "gbpPieza": "cap-110",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": "https://doi.org/10.5555/lthoth.2027.00",
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Martín Ocampo",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "XIII",
+        "lastPage": "XIII",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 0,
+        "pageInterval": "XIII–XIII",
+        "landingPage": "https://example.org/l-thoth/h-fm-11-INTRODUCCION.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Introducción: Leer los archivos de la edición",
+            "title": "Introducción",
+            "subtitle": "Leer los archivos de la edición",
+            "canonical": true
+          }
+        ],
+        "abstracts": [
+          {
+            "content": "La introducción presenta el problema común del volumen —la dispersión de los archivos editoriales— y explica cómo se organizan los capítulos.",
+            "localeCode": "ES",
+            "abstractType": "LONG",
+            "canonical": true
+          }
+        ],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Martín",
+            "lastName": "Ocampo",
+            "fullName": "Martín Ocampo",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1020",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/03cqe8w59",
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [
+          {
+            "subjectCode": "archivos editoriales",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 1
+          },
+          {
+            "subjectCode": "historia del libro",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 2
+          }
+        ],
+        "fundings": [],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 3,
+      "gbpPieza": "cap-111",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": "https://doi.org/10.5555/lthoth.2027.01",
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Lucía Ferreyra Ibarra, Martín Ocampo",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "3",
+        "lastPage": "4",
+        "pageCount": 2,
+        "imageCount": 1,
+        "tableCount": 0,
+        "pageInterval": "3–4",
+        "landingPage": "https://example.org/l-thoth/h-a-01-CATALOGOS.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Catálogos que ya no existen: Reconstruir el fondo de una editorial universitaria",
+            "title": "Catálogos que ya no existen",
+            "subtitle": "Reconstruir el fondo de una editorial universitaria",
+            "canonical": true
+          }
+        ],
+        "abstracts": [
+          {
+            "content": "El capítulo reconstruye el catálogo de una editorial universitaria cerrada en 1976 a partir de fuentes indirectas: reseñas, avisos de prensa, fichas de bibliotecas y registros de depósito legal. Propone un método para estimar cuántos títulos faltan y evaluar la confiabilidad de cada fuente.",
+            "localeCode": "ES",
+            "abstractType": "LONG",
+            "canonical": true
+          },
+          {
+            "content": "This chapter reconstructs the catalogue of a university press closed in 1976 from indirect sources: reviews, press advertisements, library records and legal deposit registers. It proposes a method to estimate missing titles and to assess the reliability of each source.",
+            "localeCode": "EN",
+            "abstractType": "LONG",
+            "canonical": false
+          },
+          {
+            "content": "O capítulo reconstrói o catálogo de uma editora universitária fechada em 1976 a partir de fontes indiretas: resenhas, anúncios de imprensa, fichas de bibliotecas e registros de depósito legal.",
+            "localeCode": "PT",
+            "abstractType": "LONG",
+            "canonical": false
+          }
+        ],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Lucía",
+            "lastName": "Ferreyra Ibarra",
+            "fullName": "Lucía Ferreyra Ibarra",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1012",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/0081fs513",
+                  "countryCode": null
+                }
+              }
+            ]
+          },
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Martín",
+            "lastName": "Ocampo",
+            "fullName": "Martín Ocampo",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 2,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1020",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/03cqe8w59",
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [
+          {
+            "subjectCode": "catálogos editoriales",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 1
+          },
+          {
+            "subjectCode": "edición universitaria",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 2
+          },
+          {
+            "subjectCode": "fuentes indirectas",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 3
+          }
+        ],
+        "fundings": [
+          {
+            "program": null,
+            "projectName": null,
+            "projectShortname": null,
+            "grantNumber": "PICT-2099-00001",
+            "institution": {
+              "institutionName": "Agencia Nacional de Promoción Científica y Tecnológica",
+              "institutionDoi": null,
+              "ror": "https://ror.org/03stxzb56",
+              "countryCode": null
+            }
+          }
+        ],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 4,
+      "gbpPieza": "cap-112",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": "https://doi.org/10.5555/lthoth.2027.02",
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Valeria Sosa Quiroga",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "5",
+        "lastPage": "5",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 0,
+        "pageInterval": "5–5",
+        "landingPage": "https://example.org/l-thoth/h-a-02-IMPRENTAS.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Libros de imprenta como fuente",
+            "title": "Libros de imprenta como fuente",
+            "subtitle": null,
+            "canonical": true
+          }
+        ],
+        "abstracts": [
+          {
+            "content": "A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.",
+            "localeCode": "ES",
+            "abstractType": "LONG",
+            "canonical": true
+          }
+        ],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Valeria",
+            "lastName": "Sosa Quiroga",
+            "fullName": "Valeria Sosa Quiroga",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Archivista. Coordina la digitalización de fondos documentales de imprentas locales",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": null,
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Archivo Regional de Villa Ficticia",
+                  "institutionDoi": null,
+                  "ror": null,
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [
+          {
+            "subjectCode": "imprentas",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 1
+          },
+          {
+            "subjectCode": "libros de trabajo",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 2
+          },
+          {
+            "subjectCode": "tiradas",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 3
+          }
+        ],
+        "fundings": [],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 5,
+      "gbpPieza": "cap-113",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": "https://doi.org/10.5555/lthoth.2027.03",
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Colectivo de Estudios del Libro",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "9",
+        "lastPage": "9",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 0,
+        "pageInterval": "9–9",
+        "landingPage": "https://example.org/l-thoth/h-a-03-DEPOSITO-LEGAL.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "El depósito legal como archivo involuntario",
+            "title": "El depósito legal como archivo involuntario",
+            "subtitle": null,
+            "canonical": true
+          }
+        ],
+        "abstracts": [
+          {
+            "content": "El capítulo examina los registros de depósito legal como un archivo que nadie se propuso armar y discute sus límites como fuente para la historia de la edición.",
+            "localeCode": "ES",
+            "abstractType": "LONG",
+            "canonical": true
+          },
+          {
+            "content": "The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.",
+            "localeCode": "EN",
+            "abstractType": "LONG",
+            "canonical": false
+          }
+        ],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": null,
+            "lastName": "Colectivo de Estudios del Libro",
+            "fullName": "Colectivo de Estudios del Libro",
+            "mainContribution": true,
+            "biographies": [],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": null,
+              "website": null
+            },
+            "affiliations": []
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [
+          {
+            "subjectCode": "depósito legal",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 1
+          },
+          {
+            "subjectCode": "bibliotecas nacionales",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 2
+          }
+        ],
+        "fundings": [],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 6,
+      "gbpPieza": "cap-114",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": "https://doi.org/10.5555/lthoth.2027.04",
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Ana Beatriz Moreira",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "11",
+        "lastPage": "11",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 0,
+        "pageInterval": "11–11",
+        "landingPage": "https://example.org/l-thoth/h-a-04-TRADUCCIONES.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Traducir para circular: Libros académicos entre Brasil y la Argentina",
+            "title": "Traducir para circular",
+            "subtitle": "Libros académicos entre Brasil y la Argentina",
+            "canonical": true
+          },
+          {
+            "localeCode": "PT",
+            "fullTitle": "Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina",
+            "title": "Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina",
+            "subtitle": null,
+            "canonical": false
+          }
+        ],
+        "abstracts": [
+          {
+            "content": "La autora analiza los programas de traducción que hicieron circular libros académicos brasileños en la Argentina entre 1990 y 2020, y los criterios con que las editoriales eligieron qué traducir.",
+            "localeCode": "ES",
+            "abstractType": "LONG",
+            "canonical": true
+          },
+          {
+            "content": "A autora analisa os programas de tradução que fizeram circular livros acadêmicos brasileiros na Argentina entre 1990 e 2020.",
+            "localeCode": "PT",
+            "abstractType": "LONG",
+            "canonical": false
+          }
+        ],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Ana Beatriz",
+            "lastName": "Moreira",
+            "fullName": "Ana Beatriz Moreira",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Professora de Ciência da Informação. Pesquisa a edição acadêmica em acesso aberto no Brasil",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1039",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Universidade de São Paulo",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/036rp1748",
+                  "countryCode": null
+                }
+              }
+            ]
+          },
+          {
+            "contributionType": "TRANSLATOR",
+            "firstName": "Diego",
+            "lastName": "Herrera Paz",
+            "fullName": "Diego Herrera Paz",
+            "mainContribution": false,
+            "biographies": [
+              {
+                "content": "Traductor e investigador en estudios de traducción académica",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 2,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1047",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Universidad Nacional Autónoma de México",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/01tmp8f25",
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "TRANSLATED_INTO"
+          },
+          {
+            "languageCode": "POR",
+            "languageRelation": "TRANSLATED_FROM"
+          }
+        ],
+        "publications": [],
+        "subjects": [
+          {
+            "subjectCode": "traducción",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 1
+          },
+          {
+            "subjectCode": "circulación del libro",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 2
+          },
+          {
+            "subjectCode": "Brasil",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 3
+          },
+          {
+            "subjectCode": "Argentina",
+            "subjectType": "KEYWORD",
+            "subjectOrdinal": 4
+          }
+        ],
+        "fundings": [],
+        "references": []
+      }
+    },
+    {
+      "relationType": "HAS_CHILD",
+      "relationOrdinal": 7,
+      "gbpPieza": "cap-115",
+      "relatedWork": {
+        "workType": "BOOK_CHAPTER",
+        "edition": null,
+        "doi": null,
+        "publicationDate": "2027-03-15",
+        "withdrawnDate": null,
+        "workStatus": "FORTHCOMING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "copyrightHolder": "Lucía Ferreyra Ibarra, Martín Ocampo",
+        "generalNote": null,
+        "place": null,
+        "firstPage": "13",
+        "lastPage": "13",
+        "pageCount": 1,
+        "imageCount": 0,
+        "tableCount": 1,
+        "pageInterval": "13–13",
+        "landingPage": "https://example.org/l-thoth/h-bm-10-APENDICE.html",
+        "titles": [
+          {
+            "localeCode": "ES",
+            "fullTitle": "Apéndice: Guía para describir un fondo editorial",
+            "title": "Apéndice",
+            "subtitle": "Guía para describir un fondo editorial",
+            "canonical": true
+          }
+        ],
+        "abstracts": [],
+        "imprint": {
+          "crossmarkDoi": null,
+          "publisher": {
+            "publisherName": "Universidad de Buenos Aires"
+          }
+        },
+        "contributions": [
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Lucía",
+            "lastName": "Ferreyra Ibarra",
+            "fullName": "Lucía Ferreyra Ibarra",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Doctora en Letras por la Universidad de Buenos Aires. Investiga la historia de la edición universitaria argentina y dirige un proyecto sobre catálogos editoriales del siglo XX",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 1,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1012",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/0081fs513",
+                  "countryCode": null
+                }
+              }
+            ]
+          },
+          {
+            "contributionType": "AUTHOR",
+            "firstName": "Martín",
+            "lastName": "Ocampo",
+            "fullName": "Martín Ocampo",
+            "mainContribution": true,
+            "biographies": [
+              {
+                "content": "Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur",
+                "canonical": true,
+                "localeCode": "ES"
+              }
+            ],
+            "contributionOrdinal": 2,
+            "contributor": {
+              "orcid": "https://orcid.org/0000-0000-0000-1020",
+              "website": null
+            },
+            "affiliations": [
+              {
+                "position": null,
+                "affiliationOrdinal": 1,
+                "institution": {
+                  "institutionName": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+                  "institutionDoi": null,
+                  "ror": "https://ror.org/03cqe8w59",
+                  "countryCode": null
+                }
+              }
+            ]
+          }
+        ],
+        "languages": [
+          {
+            "languageCode": "SPA",
+            "languageRelation": "ORIGINAL"
+          }
+        ],
+        "publications": [],
+        "subjects": [],
+        "fundings": [],
+        "references": []
+      }
+    }
+  ],
+  "references": []
+}

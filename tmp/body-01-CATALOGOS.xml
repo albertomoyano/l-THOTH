@@ -1,0 +1,66 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="el-problema">
+  <title>El problema</title>
+  <para>
+    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.<footnote><para>
+      La lista se conserva en una colección particular y fue consultada con
+      autorización.
+    </para></footnote>
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="las-fuentes-indirectas">
+  <title>Las fuentes indirectas</title>
+  <para>
+    Para reconstruir el fondo trabajamos con cuatro tipos de fuentes:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        reseñas publicadas en revistas académicas;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        avisos de novedades en la prensa;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        fichas de catálogo de bibliotecas universitarias;
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        registros de depósito legal.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    Ninguna es completa. Cada una, sin embargo, cubre períodos y temas distintos, y su cruce permite estimar cuántos títulos faltan.
+  </para>
+  <figure xml:id="fig-mural">
+    <title>Pie de la figura</title>
+    <mediaobject>
+      <imageobject><imagedata fileref="media/fig-mural.jpg" width="100%"/></imageobject>
+      <textobject><phrase>Mural</phrase></textobject>
+    </mediaobject>
+  </figure>
+  <section xml:id="confiabilidad-de-cada-fuente">
+    <title>Confiabilidad de cada fuente</title>
+    <para>
+      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+    </para>
+    <blockquote>
+      <para>
+        Un catálogo reconstruido no es el catálogo perdido: es una hipótesis sobre él, con su margen de error declarado.
+      </para>
+    </blockquote>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="resultados">
+  <title>Resultados</title>
+  <para>
+    El cruce de las cuatro fuentes identificó 214 títulos, de los cuales 37 aparecen en una sola fuente. Proponemos tratarlos como dudosos hasta encontrar un ejemplar.
+  </para>
+</section>
+</section>

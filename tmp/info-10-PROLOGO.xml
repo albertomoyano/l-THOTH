@@ -1,0 +1,37 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Prólogo</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">fm</bibliomisc>
+  <bibliomisc role="orden-seccion">10</bibliomisc>
+  <bibliomisc role="tipo-capitulo">prologo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <author>
+    <personname>
+      <firstname>Elena</firstname>
+      <surname>Rivas Montes</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0000-0000-1055</uri>
+    <affiliation>
+      <orgname>Universidad Nacional de La Plata</orgname>
+      <address>
+        <city>La Plata</city>
+        <country>Argentina</country>
+        <otheraddr role="ror">https://ror.org/01tjs6929</otheraddr>
+      </address>
+    </affiliation>
+    <personblurb role="biografia"><para>Profesora emérita de Edición. Autora de varios libros sobre la profesión editorial</para></personblurb>
+  </author>
+  <bibliomisc role="paginas">XI-XI</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
+  </legalnotice>
+  <copyright>
+    <year>2027</year>
+    <holder>
+Elena Rivas Montes</holder>
+  </copyright>
+  <bibliomisc role="url-capitulo">https://example.org/l-thoth/h-{nombre_archivo}.html</bibliomisc>
+  <bibliomisc role="url-pdf">https://example.org/l-thoth/{nombre_archivo}.pdf</bibliomisc>
+</info>

@@ -1,5 +1,3 @@
-# Libros de imprenta como fuente
-
 ## Qué registra una imprenta
 
 Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.

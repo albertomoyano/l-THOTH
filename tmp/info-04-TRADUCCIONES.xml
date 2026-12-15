@@ -1,7 +1,8 @@
 <info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
   <title>Traducir para circular</title>
   <subtitle>Libros académicos entre Brasil y la Argentina</subtitle>
-  <bibliomisc role="titulo-original" xml:lang="pt">Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina</bibliomisc>
+  <bibliomisc role="titulo-original" xml:lang="pt">Traduzir para circular</bibliomisc>
+  <bibliomisc role="subtitulo-original" xml:lang="pt">Livros acadêmicos entre o Brasil e a Argentina</bibliomisc>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="idioma-original">pt</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.04</biblioid>
@@ -62,8 +63,8 @@ traducción</keyword>
     <keyword>Brasil</keyword>
     <keyword>Argentina</keyword>
   </keywordset>
-  <bibliomisc role="paginas">11-11</bibliomisc>
-  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <bibliomisc role="paginas">13-14</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>

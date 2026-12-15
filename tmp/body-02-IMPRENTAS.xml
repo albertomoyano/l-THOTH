@@ -2,7 +2,7 @@
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="qué-registra-una-imprenta">
   <title>Qué registra una imprenta</title>
   <para>
-    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.
+    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra <biblioref linkend="bib-5253-EISENSTEIN1980"/>, <biblioref linkend="bib-5252-JOHNS1998"/>.
   </para>
 </section>
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="tres-imprentas-locales">
@@ -33,7 +33,7 @@
     </listitem>
   </itemizedlist>
   <para>
-    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería.
+    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería <biblioref linkend="bib-5251-CHARTIER1994"/>.
   </para>
 </section>
 </section>

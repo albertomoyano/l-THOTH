@@ -1,5 +1,5 @@
 {
-  "jsonGeneratedAt": "2026-12-15T03:45:50Z",
+  "jsonGeneratedAt": "2026-12-15T21:51:50Z",
   "workStatus": "FORTHCOMING",
   "workType": "EDITED_BOOK",
   "reference": null,
@@ -10,12 +10,13 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "copyrightHolder": null,
   "place": "Ciudad Autónoma de Buenos Aires, Argentina",
-  "pageCount": 30,
+  "pageCount": 34,
   "imageCount": 1,
   "tableCount": 1,
   "landingPage": "https://example.org/l-thoth/",
   "coverUrl": "https://example.org/l-thoth/assets/media/foto-tapa.jpg",
   "coverCaption": "Cubierta de Territorios del archivo",
+  "gbpTapa": "media/foto-tapa.jpg",
   "titles": [
     {
       "localeCode": "ES",
@@ -99,7 +100,7 @@
           "position": null,
           "affiliationOrdinal": 1,
           "institution": {
-            "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+            "institutionName": "Universidad de Buenos Aires",
             "institutionDoi": null,
             "ror": "https://ror.org/0081fs513",
             "countryCode": null
@@ -557,11 +558,11 @@
         "generalNote": null,
         "place": null,
         "firstPage": "3",
-        "lastPage": "4",
-        "pageCount": 2,
+        "lastPage": "5",
+        "pageCount": 3,
         "imageCount": 1,
         "tableCount": 0,
-        "pageInterval": "3–4",
+        "pageInterval": "3–5",
         "landingPage": "https://example.org/l-thoth/h-a-01-CATALOGOS.html",
         "titles": [
           {
@@ -622,7 +623,7 @@
                 "position": null,
                 "affiliationOrdinal": 1,
                 "institution": {
-                  "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+                  "institutionName": "Universidad de Buenos Aires",
                   "institutionDoi": null,
                   "ror": "https://ror.org/0081fs513",
                   "countryCode": null
@@ -700,7 +701,74 @@
             }
           }
         ],
-        "references": []
+        "references": [
+          {
+            "referenceOrdinal": 1,
+            "doi": "https://doi.org/10.1017/S1479244307001370",
+            "unstructuredCitation": "Darnton, Robert (2007), «What is the history of books? revisited», en Modern Intellectual History, vol. 4, n.º 3, págs. 495-508, ISSN: 1479-2443, DOI: 10.1017/S1479244307001370.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          },
+          {
+            "referenceOrdinal": 2,
+            "doi": null,
+            "unstructuredCitation": "De Diego, José Luis (ed.) (2006), Editores y políticas editoriales en Argentina, 1880-2000, Buenos Aires: Fondo de Cultura Económica.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          },
+          {
+            "referenceOrdinal": 3,
+            "doi": null,
+            "unstructuredCitation": "McKenzie, Donald F. (1999), Bibliography and the sociology of texts, Cambridge: Cambridge University Press.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          }
+        ]
       }
     },
     {
@@ -718,12 +786,12 @@
         "copyrightHolder": "Valeria Sosa Quiroga",
         "generalNote": null,
         "place": null,
-        "firstPage": "5",
-        "lastPage": "5",
-        "pageCount": 1,
+        "firstPage": "7",
+        "lastPage": "8",
+        "pageCount": 2,
         "imageCount": 0,
         "tableCount": 0,
-        "pageInterval": "5–5",
+        "pageInterval": "7–8",
         "landingPage": "https://example.org/l-thoth/h-a-02-IMPRENTAS.html",
         "titles": [
           {
@@ -806,7 +874,74 @@
           }
         ],
         "fundings": [],
-        "references": []
+        "references": [
+          {
+            "referenceOrdinal": 1,
+            "doi": null,
+            "unstructuredCitation": "Chartier, Roger (1994), El orden de los libros. Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII, Barcelona: Gedisa.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          },
+          {
+            "referenceOrdinal": 2,
+            "doi": "https://doi.org/10.1017/CBO9781107049963",
+            "unstructuredCitation": "Eisenstein, Elizabeth L. (1980), The printing press as an agent of change, Cambridge: Cambridge University Press, DOI: 10.1017/CBO9781107049963.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          },
+          {
+            "referenceOrdinal": 3,
+            "doi": null,
+            "unstructuredCitation": "Johns, Adrian (1998), The nature of the book. Print and knowledge in the making, Chicago: University of Chicago Press.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          }
+        ]
       }
     },
     {
@@ -824,12 +959,12 @@
         "copyrightHolder": "Colectivo de Estudios del Libro",
         "generalNote": null,
         "place": null,
-        "firstPage": "9",
-        "lastPage": "9",
+        "firstPage": "11",
+        "lastPage": "11",
         "pageCount": 1,
         "imageCount": 0,
         "tableCount": 0,
-        "pageInterval": "9–9",
+        "pageInterval": "11–11",
         "landingPage": "https://example.org/l-thoth/h-a-03-DEPOSITO-LEGAL.html",
         "titles": [
           {
@@ -896,7 +1031,30 @@
           }
         ],
         "fundings": [],
-        "references": []
+        "references": [
+          {
+            "referenceOrdinal": 1,
+            "doi": null,
+            "unstructuredCitation": "De Diego, José Luis (ed.) (2006), Editores y políticas editoriales en Argentina, 1880-2000, Buenos Aires: Fondo de Cultura Económica.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          }
+        ]
       }
     },
     {
@@ -914,12 +1072,12 @@
         "copyrightHolder": "Ana Beatriz Moreira",
         "generalNote": null,
         "place": null,
-        "firstPage": "11",
-        "lastPage": "11",
-        "pageCount": 1,
+        "firstPage": "13",
+        "lastPage": "14",
+        "pageCount": 2,
         "imageCount": 0,
         "tableCount": 0,
-        "pageInterval": "11–11",
+        "pageInterval": "13–14",
         "landingPage": "https://example.org/l-thoth/h-a-04-TRADUCCIONES.html",
         "titles": [
           {
@@ -931,9 +1089,9 @@
           },
           {
             "localeCode": "PT",
-            "fullTitle": "Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina",
-            "title": "Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina",
-            "subtitle": null,
+            "fullTitle": "Traduzir para circular: Livros acadêmicos entre o Brasil e a Argentina",
+            "title": "Traduzir para circular",
+            "subtitle": "Livros acadêmicos entre o Brasil e a Argentina",
             "canonical": false
           }
         ],
@@ -1055,7 +1213,52 @@
           }
         ],
         "fundings": [],
-        "references": []
+        "references": [
+          {
+            "referenceOrdinal": 1,
+            "doi": "https://doi.org/10.1080/14781700802113473",
+            "unstructuredCitation": "Sapiro, Gisèle (2008), «Translation and the field of publishing», en Translation Studies, vol. 1, n.º 2, págs. 154-166, DOI: 10.1080/14781700802113473.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          },
+          {
+            "referenceOrdinal": 2,
+            "doi": "https://doi.org/10.4324/9781315098746",
+            "unstructuredCitation": "Venuti, Lawrence (2017), The translator’s invisibility. A history of translation, Londres: Routledge, DOI: 10.4324/9781315098746.",
+            "issn": null,
+            "isbn": null,
+            "journalTitle": null,
+            "articleTitle": null,
+            "seriesTitle": null,
+            "volumeTitle": null,
+            "edition": null,
+            "author": null,
+            "volume": null,
+            "issue": null,
+            "firstPage": null,
+            "componentNumber": null,
+            "standardDesignator": null,
+            "standardsBodyName": null,
+            "standardsBodyAcronym": null,
+            "publicationDate": null,
+            "retrievalDate": null
+          }
+        ]
       }
     },
     {
@@ -1073,12 +1276,12 @@
         "copyrightHolder": "Lucía Ferreyra Ibarra, Martín Ocampo",
         "generalNote": null,
         "place": null,
-        "firstPage": "13",
-        "lastPage": "13",
+        "firstPage": "15",
+        "lastPage": "15",
         "pageCount": 1,
         "imageCount": 0,
         "tableCount": 1,
-        "pageInterval": "13–13",
+        "pageInterval": "15–15",
         "landingPage": "https://example.org/l-thoth/h-bm-10-APENDICE.html",
         "titles": [
           {
@@ -1120,7 +1323,7 @@
                 "position": null,
                 "affiliationOrdinal": 1,
                 "institution": {
-                  "institutionName": "Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas",
+                  "institutionName": "Universidad de Buenos Aires",
                   "institutionDoi": null,
                   "ror": "https://ror.org/0081fs513",
                   "countryCode": null

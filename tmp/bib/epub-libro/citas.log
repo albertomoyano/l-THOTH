@@ -1,4 +1,4 @@
-This is LuaTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=dvilualatex 2025.1.29)  15 DEC 2026 00:56
+This is LuaTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=dvilualatex 2025.1.29)  15 DEC 2026 18:50
  restricted system commands enabled.
 **\makeatletter\def\HCode{\futurelet\HCode\HChar}\def\HChar{\ifx"\HCode\def\HCo
 de"##1"{\Link##1}\expandafter\HCode\else\expandafter\Link\fi}\def\Link#1.a.b.c.
@@ -1174,15 +1174,43 @@ LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 1
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )) (./c-fm-11-INTRODUCCION.tex [3] [4
 
-]) (./c-a-01-CATALOGOS.tex [5] [6
+]) (./c-a-01-CATALOGOS.tex
+\blx@maxsegment@1=\count423
+\blx@sectionciteorder@1=\count424
+Package biblatex Info: Reference section=1 on input line 2.
+Package biblatex Info: Setting label 'refsection:1' on input line 2.
+[5] [6
 
-]) (./c-a-02-IMPRENTAS.tex [7] [8
+]
+Package biblatex Info: Reference section=0 on input line 8.
+) (./c-a-02-IMPRENTAS.tex
+\blx@maxsegment@2=\count425
+\blx@sectionciteorder@2=\count426
+Package biblatex Info: Reference section=2 on input line 2.
+Package biblatex Info: Setting label 'refsection:2' on input line 2.
+[7] [8
 
-]) (./c-a-03-DEPOSITO-LEGAL.tex [9] [10
+]
+Package biblatex Info: Reference section=0 on input line 8.
+) (./c-a-03-DEPOSITO-LEGAL.tex
+\blx@maxsegment@3=\count427
+\blx@sectionciteorder@3=\count428
+Package biblatex Info: Reference section=3 on input line 2.
+Package biblatex Info: Setting label 'refsection:3' on input line 2.
+[9] [10
 
-]) (./c-a-04-TRADUCCIONES.tex [11] [12
+]
+Package biblatex Info: Reference section=0 on input line 7.
+) (./c-a-04-TRADUCCIONES.tex
+\blx@maxsegment@4=\count429
+\blx@sectionciteorder@4=\count430
+Package biblatex Info: Reference section=4 on input line 2.
+Package biblatex Info: Setting label 'refsection:4' on input line 2.
+[11] [12
 
-]) (./c-bm-10-APENDICE.tex [13] [14
+]
+Package biblatex Info: Reference section=0 on input line 7.
+) (./c-bm-10-APENDICE.tex [13] [14
 
 ]) (./c-bm-20-SOBRE-AUTORES.tex [15] [16
 
@@ -1195,19 +1223,23 @@ LaTeX Info: Redefining \% on input line 11.
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
+
+Package biblatex Warning: Please rerun LaTeX.
+(biblatex)                Page breaks have changed.
+
 Package logreq Info: Writing requests to 'citas.run.xml'.
 
 \openout1 = citas.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 24885 strings out of 476548
+ 25259 strings out of 476548
  100000,1977958 words of node,token memory allocated
  533 words of node memory still in use:
    4 hlist, 1 vlist, 1 rule, 4 glue, 3 kern, 1 glyph, 9 attribute, 66 glue_spec,
  6 attribute_list, 1 write nodes
-   avail lists: 1:2,2:403,3:586,4:3,5:29,6:12,7:79,9:51,10:1,11:2
- 45866 multiletter control sequences out of 65536+600000
- 22 fonts using 1447919 bytes
+   avail lists: 1:2,2:633,3:589,4:21,5:98,6:25,7:1248,9:90,10:20,11:104
+ 46240 multiletter control sequences out of 65536+600000
+ 25 fonts using 1695223 bytes
  83i,5n,105p,1144b,2691s stack positions out of 10000i,1000n,20000p,200000b,200000s
-Output written on citas.dvi (17 pages, 15108 bytes).
+Output written on citas.dvi (17 pages, 25124 bytes).

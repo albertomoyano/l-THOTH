@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="8737972cb3f80a8a66cf8de8095ceb2e9ebce5473ea2a3978cc81882cc8a7be4"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-113"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="f72beb4a726450d5ecd2ec825c82e523757da83ef72618aca4877b514b2d37f8"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-113"><info>
   <title>El depósito legal como archivo involuntario</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.03</biblioid>
@@ -26,7 +26,7 @@ depósito legal</keyword>
 legal deposit</keyword>
     <keyword>national libraries</keyword>
   </keywordset>
-  <bibliomisc role="paginas">9-9</bibliomisc>
+  <bibliomisc role="paginas">11-11</bibliomisc>
   <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
@@ -49,7 +49,7 @@ Colectivo de Estudios del Libro</holder>
 <section xml:id="cap-113.limites-de-la-fuente">
   <title>Límites de la fuente</title>
   <para>
-    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año.
+    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año <biblioref linkend="bib-5250-DEDIEGO2006"/>.
   </para>
 </section>
 <section xml:id="cap-113.usos-posibles">
@@ -58,4 +58,20 @@ Colectivo de Estudios del Libro</holder>
     Aun con esos límites, los registros permiten fechar ediciones, distinguir reimpresiones de nuevas ediciones y detectar títulos que no figuran en ninguna otra fuente.
   </para>
 </section>
-</chapter>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="bib-5250-DEDIEGO2006" pubwork="book">
+      <editor>
+        <personname>
+          <surname>de Diego</surname>
+          <firstname>José Luis</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
+      <publisher>
+        <publishername>Fondo de Cultura Económica</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2006</pubdate>
+    </biblioentry>
+</bibliography></chapter>

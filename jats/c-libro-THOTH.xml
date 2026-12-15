@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-03-DEDICATORIA.md" sha256="bbbf5da855b7480d1306eed312aac0288f785af9928105d065c631343ad47d99"?><?gb-fuente archivo="front-matter/fm-10-PROLOGO.md" sha256="e5dff0c2cbea3e594b8ad5bb69a5c8d621e15e32893b4048f73f8eb91ecaf021"?><?gb-fuente archivo="front-matter/fm-11-INTRODUCCION.md" sha256="18c5008464d91cde6dc0bffa324f1d61dc740e5ba88ee4880918ee61b9ceea7f"?><?gb-fuente archivo="articulos/a-01-CATALOGOS.md" sha256="496f4806325aefa8fd616e639e595316d2bbaec64ac9ce168cd2a9dee919e83c"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="c56dc0eea1594e5e73ddaa02142273502f1f1989836be54b866411ccfd98a1de"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="8737972cb3f80a8a66cf8de8095ceb2e9ebce5473ea2a3978cc81882cc8a7be4"?><?gb-fuente archivo="articulos/a-04-TRADUCCIONES.md" sha256="4b10e7c6c99898da5e5c85755266f5402178f3fd8e9bc517102a1f9b208537b1"?><?gb-fuente archivo="back-matter/bm-10-APENDICE.md" sha256="986eb37813b16ee47c860a78f8a05bbc24be35b05cbaefeb042666fcf155748a"?><?gb-fuente archivo="cuadros/tbl-01-apendice.md" sha256="55d86272f4f13efa58f7dc8e75b25431285d7962f69d298c02ef8c029d949db9"?><?gb-fuente archivo="back-matter/bm-20-SOBRE-AUTORES.md" sha256="44fe2d3855e330956042cb865e4f9924f79234098e358928d9771503305b3e69"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-03-DEDICATORIA.md" sha256="bbbf5da855b7480d1306eed312aac0288f785af9928105d065c631343ad47d99"?><?gb-fuente archivo="front-matter/fm-10-PROLOGO.md" sha256="e5dff0c2cbea3e594b8ad5bb69a5c8d621e15e32893b4048f73f8eb91ecaf021"?><?gb-fuente archivo="front-matter/fm-11-INTRODUCCION.md" sha256="18c5008464d91cde6dc0bffa324f1d61dc740e5ba88ee4880918ee61b9ceea7f"?><?gb-fuente archivo="articulos/a-01-CATALOGOS.md" sha256="dd147f5a1230babb9229ffdd61eb1c211f4362f3dcf05a4a91493fcd8681667c"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="251a863b50a9a8f9d6b9d0f3ea799aae283fbcccc71e13c441347286386f8bf3"?><?gb-fuente archivo="articulos/a-03-DEPOSITO-LEGAL.md" sha256="f72beb4a726450d5ecd2ec825c82e523757da83ef72618aca4877b514b2d37f8"?><?gb-fuente archivo="articulos/a-04-TRADUCCIONES.md" sha256="b92edaacf8b280137165a1cb49214beebf93f7c94142cb7a04dae57fbc721e90"?><?gb-fuente archivo="back-matter/bm-10-APENDICE.md" sha256="986eb37813b16ee47c860a78f8a05bbc24be35b05cbaefeb042666fcf155748a"?><?gb-fuente archivo="cuadros/tbl-01-apendice.md" sha256="55d86272f4f13efa58f7dc8e75b25431285d7962f69d298c02ef8c029d949db9"?><?gb-fuente archivo="back-matter/bm-20-SOBRE-AUTORES.md" sha256="44fe2d3855e330956042cb865e4f9924f79234098e358928d9771503305b3e69"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
   <title>Territorios del archivo</title>
   <subtitle>Prácticas editoriales y memoria del libro en América Latina</subtitle>
   <titleabbrev>Territorios del archivo</titleabbrev>
@@ -14,7 +14,8 @@
     </personname>
     <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
     <affiliation>
-      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <orgdiv>Instituto de Investigaciones Bibliotecológicas</orgdiv>
       <address>
         <city>Buenos Aires</city>
         <country>Argentina</country>
@@ -133,7 +134,7 @@
   </biblioset>
   <edition>Primera edición</edition>
   <edition role="numeric">1</edition>
-  <bibliomisc role="numero-paginas">30</bibliomisc>
+  <bibliomisc role="numero-paginas">34</bibliomisc>
   <bibliomisc role="encuadernacion">rustica</bibliomisc>
   <pubdate role="completa">2027-03-15</pubdate>
   <pubdate>2027</pubdate>
@@ -346,7 +347,8 @@ Martín Ocampo</holder>
     </personname>
     <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
     <affiliation>
-      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <orgdiv>Instituto de Investigaciones Bibliotecológicas</orgdiv>
       <address>
         <city>Buenos Aires</city>
         <country>Argentina</country>
@@ -398,8 +400,8 @@ catálogos editoriais</keyword>
     <keyword>edição universitária</keyword>
     <keyword>fontes indiretas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">3-4</bibliomisc>
-  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <bibliomisc role="paginas">3-5</bibliomisc>
+  <bibliomisc role="numero-paginas">3</bibliomisc>
   <biblioset role="financiamiento">
     <orgname>Agencia Nacional de Promoción Científica y Tecnológica</orgname>
     <biblioid class="other" otherclass="ror">https://ror.org/03stxzb56</biblioid>
@@ -422,7 +424,7 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
 <section xml:id="cap-111.el-problema">
   <title>El problema</title>
   <para>
-    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.<footnote><para>
+    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha <biblioref linkend="cap-111-bib-5255-DARNTON2007"/>, <biblioref linkend="cap-111-bib-5250-DEDIEGO2006"/>.<footnote><para>
       La lista se conserva en una colección particular y fue consultada con
       autorización.
     </para></footnote>
@@ -468,7 +470,7 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
   <section xml:id="cap-111.confiabilidad-de-cada-fuente">
     <title>Confiabilidad de cada fuente</title>
     <para>
-      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra <biblioref linkend="cap-111-bib-5254-MCKENZIE1999"/> <phrase role="cite-suffix">p. 15</phrase>. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
     </para>
     <blockquote>
       <para>
@@ -483,7 +485,53 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
     El cruce de las cuatro fuentes identificó 214 títulos, de los cuales 37 aparecen en una sola fuente. Proponemos tratarlos como dudosos hasta encontrar un ejemplar.
   </para>
 </section>
-</chapter><chapter xml:lang="es" xml:id="cap-112"><info>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="cap-111-bib-5255-DARNTON2007" pubwork="article">
+      <author>
+        <personname>
+          <surname>Darnton</surname>
+          <firstname>Robert</firstname>
+        </personname>
+      </author>
+      <title>What is the history of books? revisited</title>
+      <citetitle pubwork="journal">Modern Intellectual History</citetitle>
+      <pubdate>2007</pubdate>
+      <volumenum>4</volumenum>
+      <issuenum>3</issuenum>
+      <artpagenums>495-508</artpagenums>
+      <biblioid class="issn">1479-2443</biblioid>
+      <biblioid class="doi">10.1017/S1479244307001370</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="cap-111-bib-5250-DEDIEGO2006" pubwork="book">
+      <editor>
+        <personname>
+          <surname>de Diego</surname>
+          <firstname>José Luis</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
+      <publisher>
+        <publishername>Fondo de Cultura Económica</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2006</pubdate>
+    </biblioentry>
+    <biblioentry xml:id="cap-111-bib-5254-MCKENZIE1999" pubwork="book">
+      <author>
+        <personname>
+          <surname>McKenzie</surname>
+          <firstname>Donald F.</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">Bibliography and the sociology of texts</citetitle>
+      <publisher>
+        <publishername>Cambridge University Press</publishername>
+        <address><city>Cambridge</city></address>
+      </publisher>
+      <pubdate>1999</pubdate>
+    </biblioentry>
+</bibliography></chapter><chapter xml:lang="es" xml:id="cap-112"><info>
   <title>Libros de imprenta como fuente</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.02</biblioid>
@@ -513,8 +561,8 @@ imprentas</keyword>
     <keyword>libros de trabajo</keyword>
     <keyword>tiradas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">5-5</bibliomisc>
-  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <bibliomisc role="paginas">7-8</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
@@ -530,7 +578,7 @@ Valeria Sosa Quiroga</holder>
 <section xml:id="cap-112.que-registra-una-imprenta">
   <title>Qué registra una imprenta</title>
   <para>
-    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.
+    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra <biblioref linkend="cap-112-bib-5253-EISENSTEIN1980"/>, <biblioref linkend="cap-112-bib-5252-JOHNS1998"/>.
   </para>
 </section>
 <section xml:id="cap-112.tres-imprentas-locales">
@@ -561,10 +609,55 @@ Valeria Sosa Quiroga</holder>
     </listitem>
   </itemizedlist>
   <para>
-    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería.
+    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería <biblioref linkend="cap-112-bib-5251-CHARTIER1994"/>.
   </para>
 </section>
-</chapter><chapter xml:lang="es" xml:id="cap-113"><info>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="cap-112-bib-5253-EISENSTEIN1980" pubwork="book">
+      <author>
+        <personname>
+          <surname>Eisenstein</surname>
+          <firstname>Elizabeth L.</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">The printing press as an agent of change</citetitle>
+      <publisher>
+        <publishername>Cambridge University Press</publishername>
+        <address><city>Cambridge</city></address>
+      </publisher>
+      <pubdate>1980</pubdate>
+      <biblioid class="doi">10.1017/CBO9781107049963</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="cap-112-bib-5252-JOHNS1998" pubwork="book">
+      <author>
+        <personname>
+          <surname>Johns</surname>
+          <firstname>Adrian</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">The nature of the book: Print and knowledge in the making</citetitle>
+      <publisher>
+        <publishername>University of Chicago Press</publishername>
+        <address><city>Chicago</city></address>
+      </publisher>
+      <pubdate>1998</pubdate>
+    </biblioentry>
+    <biblioentry xml:id="cap-112-bib-5251-CHARTIER1994" pubwork="book">
+      <author>
+        <personname>
+          <surname>Chartier</surname>
+          <firstname>Roger</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">El orden de los libros: Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII</citetitle>
+      <publisher>
+        <publishername>Gedisa</publishername>
+        <address><city>Barcelona</city></address>
+      </publisher>
+      <pubdate>1994</pubdate>
+    </biblioentry>
+</bibliography></chapter><chapter xml:lang="es" xml:id="cap-113"><info>
   <title>El depósito legal como archivo involuntario</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.03</biblioid>
@@ -592,7 +685,7 @@ depósito legal</keyword>
 legal deposit</keyword>
     <keyword>national libraries</keyword>
   </keywordset>
-  <bibliomisc role="paginas">9-9</bibliomisc>
+  <bibliomisc role="paginas">11-11</bibliomisc>
   <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
@@ -615,7 +708,7 @@ Colectivo de Estudios del Libro</holder>
 <section xml:id="cap-113.limites-de-la-fuente">
   <title>Límites de la fuente</title>
   <para>
-    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año.
+    El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año <biblioref linkend="cap-113-bib-5250-DEDIEGO2006"/>.
   </para>
 </section>
 <section xml:id="cap-113.usos-posibles">
@@ -624,10 +717,27 @@ Colectivo de Estudios del Libro</holder>
     Aun con esos límites, los registros permiten fechar ediciones, distinguir reimpresiones de nuevas ediciones y detectar títulos que no figuran en ninguna otra fuente.
   </para>
 </section>
-</chapter><chapter xml:lang="es" xml:id="cap-114"><info>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="cap-113-bib-5250-DEDIEGO2006" pubwork="book">
+      <editor>
+        <personname>
+          <surname>de Diego</surname>
+          <firstname>José Luis</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
+      <publisher>
+        <publishername>Fondo de Cultura Económica</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2006</pubdate>
+    </biblioentry>
+</bibliography></chapter><chapter xml:lang="es" xml:id="cap-114"><info>
   <title>Traducir para circular</title>
   <subtitle>Libros académicos entre Brasil y la Argentina</subtitle>
-  <bibliomisc role="titulo-original" xml:lang="pt">Traduzir para circular: livros acadêmicos entre o Brasil e a Argentina</bibliomisc>
+  <bibliomisc role="titulo-original" xml:lang="pt">Traduzir para circular</bibliomisc>
+  <bibliomisc role="subtitulo-original" xml:lang="pt">Livros acadêmicos entre o Brasil e a Argentina</bibliomisc>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="idioma-original">pt</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.04</biblioid>
@@ -688,8 +798,8 @@ traducción</keyword>
     <keyword>Brasil</keyword>
     <keyword>Argentina</keyword>
   </keywordset>
-  <bibliomisc role="paginas">11-11</bibliomisc>
-  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <bibliomisc role="paginas">13-14</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
@@ -711,7 +821,7 @@ Ana Beatriz Moreira</holder>
 <section xml:id="cap-114.criterios-de-seleccion">
   <title>Criterios de selección</title>
   <para>
-    Las editoriales argentinas eligieron, sobre todo, libros que ya tenían lectores en el país: autores citados en los programas de las materias y obras de referencia en ciencias sociales.<footnote><para>
+    Las editoriales argentinas eligieron, sobre todo, libros que ya tenían lectores en el país: autores citados en los programas de las materias y obras de referencia en ciencias sociales <biblioref linkend="cap-114-bib-5249-SAPIRO2008"/>, <biblioref linkend="cap-114-bib-5248-VENUTI2017"/>.<footnote><para>
       Los datos provienen de las convocatorias publicadas y de entrevistas
       con editores.
     </para></footnote>
@@ -723,7 +833,39 @@ Ana Beatriz Moreira</holder>
     Las traducciones ocuparon un lugar pequeño en los catálogos, pero duradero: varias siguen en circulación y algunas son hoy más leídas en español que en portugués.
   </para>
 </section>
-</chapter><appendix xml:lang="es" xml:id="cap-115"><info>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="cap-114-bib-5249-SAPIRO2008" pubwork="article">
+      <author>
+        <personname>
+          <surname>Sapiro</surname>
+          <firstname>Gisèle</firstname>
+        </personname>
+      </author>
+      <title>Translation and the field of publishing</title>
+      <citetitle pubwork="journal">Translation Studies</citetitle>
+      <pubdate>2008</pubdate>
+      <volumenum>1</volumenum>
+      <issuenum>2</issuenum>
+      <artpagenums>154-166</artpagenums>
+      <biblioid class="doi">10.1080/14781700802113473</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="cap-114-bib-5248-VENUTI2017" pubwork="book">
+      <author>
+        <personname>
+          <surname>Venuti</surname>
+          <firstname>Lawrence</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">The translator's invisibility: A history of translation</citetitle>
+      <publisher>
+        <publishername>Routledge</publishername>
+        <address><city>Londres</city></address>
+      </publisher>
+      <pubdate>2017</pubdate>
+      <biblioid class="doi">10.4324/9781315098746</biblioid>
+    </biblioentry>
+</bibliography></chapter><appendix xml:lang="es" xml:id="cap-115"><info>
   <title>Apéndice</title>
   <subtitle>Guía para describir un fondo editorial</subtitle>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
@@ -738,7 +880,8 @@ Ana Beatriz Moreira</holder>
     </personname>
     <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
     <affiliation>
-      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <orgdiv>Instituto de Investigaciones Bibliotecológicas</orgdiv>
       <address>
         <city>Buenos Aires</city>
         <country>Argentina</country>
@@ -763,7 +906,7 @@ Ana Beatriz Moreira</holder>
     </affiliation>
     <personblurb role="biografia"><para>Historiador. Trabaja sobre archivos de editoriales y circulación de libros científicos en el Cono Sur</para></personblurb>
   </author>
-  <bibliomisc role="paginas">13-13</bibliomisc>
+  <bibliomisc role="paginas">15-15</bibliomisc>
   <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
@@ -829,7 +972,7 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
   
   
   
-  <bibliomisc role="paginas">15-15</bibliomisc>
+  <bibliomisc role="paginas">17-17</bibliomisc>
   <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>

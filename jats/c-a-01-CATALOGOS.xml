@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-01-CATALOGOS.md" sha256="496f4806325aefa8fd616e639e595316d2bbaec64ac9ce168cd2a9dee919e83c"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-111"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-01-CATALOGOS.md" sha256="dd147f5a1230babb9229ffdd61eb1c211f4362f3dcf05a4a91493fcd8681667c"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-111"><info>
   <title>Catálogos que ya no existen</title>
   <subtitle>Reconstruir el fondo de una editorial universitaria</subtitle>
   <titleabbrev>Catálogos que ya no existen</titleabbrev>
@@ -15,7 +15,8 @@
     </personname>
     <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
     <affiliation>
-      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <orgdiv>Instituto de Investigaciones Bibliotecológicas</orgdiv>
       <address>
         <city>Buenos Aires</city>
         <country>Argentina</country>
@@ -67,8 +68,8 @@ catálogos editoriais</keyword>
     <keyword>edição universitária</keyword>
     <keyword>fontes indiretas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">3-4</bibliomisc>
-  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <bibliomisc role="paginas">3-5</bibliomisc>
+  <bibliomisc role="numero-paginas">3</bibliomisc>
   <biblioset role="financiamiento">
     <orgname>Agencia Nacional de Promoción Científica y Tecnológica</orgname>
     <biblioid class="other" otherclass="ror">https://ror.org/03stxzb56</biblioid>
@@ -91,7 +92,7 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
 <section xml:id="cap-111.el-problema">
   <title>El problema</title>
   <para>
-    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.<footnote><para>
+    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha <biblioref linkend="bib-5255-DARNTON2007"/>, <biblioref linkend="bib-5250-DEDIEGO2006"/>.<footnote><para>
       La lista se conserva en una colección particular y fue consultada con
       autorización.
     </para></footnote>
@@ -137,7 +138,7 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
   <section xml:id="cap-111.confiabilidad-de-cada-fuente">
     <title>Confiabilidad de cada fuente</title>
     <para>
-      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra <biblioref linkend="bib-5254-MCKENZIE1999"/> <phrase role="cite-suffix">p. 15</phrase>. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
     </para>
     <blockquote>
       <para>
@@ -152,4 +153,50 @@ Lucía Ferreyra Ibarra, Martín Ocampo</holder>
     El cruce de las cuatro fuentes identificó 214 títulos, de los cuales 37 aparecen en una sola fuente. Proponemos tratarlos como dudosos hasta encontrar un ejemplar.
   </para>
 </section>
-</chapter>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="bib-5255-DARNTON2007" pubwork="article">
+      <author>
+        <personname>
+          <surname>Darnton</surname>
+          <firstname>Robert</firstname>
+        </personname>
+      </author>
+      <title>What is the history of books? revisited</title>
+      <citetitle pubwork="journal">Modern Intellectual History</citetitle>
+      <pubdate>2007</pubdate>
+      <volumenum>4</volumenum>
+      <issuenum>3</issuenum>
+      <artpagenums>495-508</artpagenums>
+      <biblioid class="issn">1479-2443</biblioid>
+      <biblioid class="doi">10.1017/S1479244307001370</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="bib-5250-DEDIEGO2006" pubwork="book">
+      <editor>
+        <personname>
+          <surname>de Diego</surname>
+          <firstname>José Luis</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
+      <publisher>
+        <publishername>Fondo de Cultura Económica</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2006</pubdate>
+    </biblioentry>
+    <biblioentry xml:id="bib-5254-MCKENZIE1999" pubwork="book">
+      <author>
+        <personname>
+          <surname>McKenzie</surname>
+          <firstname>Donald F.</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">Bibliography and the sociology of texts</citetitle>
+      <publisher>
+        <publishername>Cambridge University Press</publishername>
+        <address><city>Cambridge</city></address>
+      </publisher>
+      <pubdate>1999</pubdate>
+    </biblioentry>
+</bibliography></chapter>

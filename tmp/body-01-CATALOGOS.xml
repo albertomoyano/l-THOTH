@@ -2,7 +2,7 @@
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="el-problema">
   <title>El problema</title>
   <para>
-    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.<footnote><para>
+    Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha <biblioref linkend="bib-5255-DARNTON2007"/>, <biblioref linkend="bib-5250-DEDIEGO2006"/>.<footnote><para>
       La lista se conserva en una colección particular y fue consultada con
       autorización.
     </para></footnote>
@@ -48,7 +48,7 @@
   <section xml:id="confiabilidad-de-cada-fuente">
     <title>Confiabilidad de cada fuente</title>
     <para>
-      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+      Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra <biblioref linkend="bib-5254-MCKENZIE1999"/> <phrase role="cite-suffix">p. 15</phrase>. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
     </para>
     <blockquote>
       <para>

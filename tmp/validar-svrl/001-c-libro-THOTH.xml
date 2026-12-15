@@ -402,7 +402,25 @@
    <svrl:active-pattern document="" id="gbp-pi" name="gbp-pi"/>
    <svrl:fired-rule context="/" id="gbp-pi-documento"/>
    <svrl:active-pattern document="" id="gbp-cita" name="gbp-cita"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:active-pattern document="" id="gbp-bib" name="gbp-bib"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
+   <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
    <svrl:active-pattern document="" id="gbp-remision" name="gbp-remision"/>
    <svrl:fired-rule context="/db:book//db:figure[@xml:id] | /db:book//db:table[@xml:id]"
                     id="gbp-remision-objeto"/>

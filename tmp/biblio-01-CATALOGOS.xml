@@ -1,1 +1,47 @@
-<bibliography xmlns="http://docbook.org/ns/docbook"/>
+<bibliography xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Referencias</title>
+    <biblioentry xml:id="bib-5255-DARNTON2007" pubwork="article">
+      <author>
+        <personname>
+          <surname>Darnton</surname>
+          <firstname>Robert</firstname>
+        </personname>
+      </author>
+      <title>What is the history of books? revisited</title>
+      <citetitle pubwork="journal">Modern Intellectual History</citetitle>
+      <pubdate>2007</pubdate>
+      <volumenum>4</volumenum>
+      <issuenum>3</issuenum>
+      <artpagenums>495-508</artpagenums>
+      <biblioid class="issn">1479-2443</biblioid>
+      <biblioid class="doi">10.1017/S1479244307001370</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="bib-5250-DEDIEGO2006" pubwork="book">
+      <editor>
+        <personname>
+          <surname>de Diego</surname>
+          <firstname>José Luis</firstname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
+      <publisher>
+        <publishername>Fondo de Cultura Económica</publishername>
+        <address><city>Buenos Aires</city></address>
+      </publisher>
+      <pubdate>2006</pubdate>
+    </biblioentry>
+    <biblioentry xml:id="bib-5254-MCKENZIE1999" pubwork="book">
+      <author>
+        <personname>
+          <surname>McKenzie</surname>
+          <firstname>Donald F.</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">Bibliography and the sociology of texts</citetitle>
+      <publisher>
+        <publishername>Cambridge University Press</publishername>
+        <address><city>Cambridge</city></address>
+      </publisher>
+      <pubdate>1999</pubdate>
+    </biblioentry>
+</bibliography>

@@ -6,3 +6,12 @@ prueba	coleccion	nombre:Archivos	9f72a123-e443-4b84-ba61-61a51084486b
 prueba	contribuyente	nombre:Valeria Sosa Quiroga	cc1995e2-3ceb-4a29-b63f-88f777bbeb67
 prueba	institucion	nombre:Archivo Regional de Villa Ficticia	23cece2c-6206-4667-bfde-331f21bc9138
 prueba	contribuyente	nombre:Colectivo de Estudios del Libro	3c929bd0-df3b-49c4-9509-a62ad1e08418
+prueba	obra	libro:20	132faa34-c828-45c2-8c3e-dd894b69823a
+prueba	obra	libro:20/cap-109	79d320d9-f488-4fd2-9eec-c245013c6ade
+prueba	obra	libro:20/cap-110	a4fae44a-7e89-4ffb-9d91-f7230640db73
+prueba	obra	libro:20/cap-111	632bfcdd-b8e2-4e16-96b3-79d1832948b0
+prueba	obra	libro:20/cap-112	c8937bfe-9ff2-484e-80a6-4af4f6371e0a
+prueba	obra	libro:20/cap-113	c68f48cc-b7eb-420f-97cf-f80508f05f95
+prueba	obra	libro:20/cap-114	49db9b2c-35ee-4ac8-87cd-cf32bfa6caad
+prueba	obra	libro:20/cap-115	c37731dd-cb03-4c78-abce-b43e1c0e0995
+prueba	envio	libro:20	132faa34-c828-45c2-8c3e-dd894b69823a

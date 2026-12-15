@@ -1,6 +1,6 @@
 ## El problema
 
-Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha.[^1]
+Cuando una editorial cierra, su catálogo suele desaparecer con ella. En el caso que estudiamos, una editorial universitaria cerrada en 1976, no se conserva ningún catálogo completo: solo dos folletos parciales y una lista mecanografiada sin fecha [@5255-DARNTON2007; @5250-DEDIEGO2006].[^1]
 
 ## Las fuentes indirectas
 
@@ -21,7 +21,7 @@ Ninguna es completa. Cada una, sin embargo, cubre períodos y temas distintos, y
 
 ### Confiabilidad de cada fuente
 
-Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
+Las fichas de biblioteca son las más precisas en los datos bibliográficos, pero las menos completas: una biblioteca registra lo que compra [@5254-MCKENZIE1999, 15]. Los avisos de prensa, en cambio, anuncian libros que a veces nunca se publicaron.
 
 > Un catálogo reconstruido no es el catálogo perdido: es una hipótesis sobre él, con su margen de error declarado.
 

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="c56dc0eea1594e5e73ddaa02142273502f1f1989836be54b866411ccfd98a1de"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-112"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-IMPRENTAS.md" sha256="251a863b50a9a8f9d6b9d0f3ea799aae283fbcccc71e13c441347286386f8bf3"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-112"><info>
   <title>Libros de imprenta como fuente</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <biblioid class="doi">10.5555/lthoth.2027.02</biblioid>
@@ -28,8 +28,8 @@ imprentas</keyword>
     <keyword>libros de trabajo</keyword>
     <keyword>tiradas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">5-5</bibliomisc>
-  <bibliomisc role="numero-paginas">1</bibliomisc>
+  <bibliomisc role="paginas">7-8</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
@@ -45,7 +45,7 @@ Valeria Sosa Quiroga</holder>
 <section xml:id="cap-112.que-registra-una-imprenta">
   <title>Qué registra una imprenta</title>
   <para>
-    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra.
+    Una imprenta no guarda libros: guarda trabajos. Sus libros de trabajo anotan el cliente, el tipo de papel, la tirada, los plazos y el precio, y casi nunca el título completo de la obra <biblioref linkend="bib-5253-EISENSTEIN1980"/>, <biblioref linkend="bib-5252-JOHNS1998"/>.
   </para>
 </section>
 <section xml:id="cap-112.tres-imprentas-locales">
@@ -76,7 +76,52 @@ Valeria Sosa Quiroga</holder>
     </listitem>
   </itemizedlist>
   <para>
-    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería.
+    Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería <biblioref linkend="bib-5251-CHARTIER1994"/>.
   </para>
 </section>
-</chapter>
+<bibliography>
+  <title>Referencias</title>
+    <biblioentry xml:id="bib-5253-EISENSTEIN1980" pubwork="book">
+      <author>
+        <personname>
+          <surname>Eisenstein</surname>
+          <firstname>Elizabeth L.</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">The printing press as an agent of change</citetitle>
+      <publisher>
+        <publishername>Cambridge University Press</publishername>
+        <address><city>Cambridge</city></address>
+      </publisher>
+      <pubdate>1980</pubdate>
+      <biblioid class="doi">10.1017/CBO9781107049963</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="bib-5252-JOHNS1998" pubwork="book">
+      <author>
+        <personname>
+          <surname>Johns</surname>
+          <firstname>Adrian</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">The nature of the book: Print and knowledge in the making</citetitle>
+      <publisher>
+        <publishername>University of Chicago Press</publishername>
+        <address><city>Chicago</city></address>
+      </publisher>
+      <pubdate>1998</pubdate>
+    </biblioentry>
+    <biblioentry xml:id="bib-5251-CHARTIER1994" pubwork="book">
+      <author>
+        <personname>
+          <surname>Chartier</surname>
+          <firstname>Roger</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="book">El orden de los libros: Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII</citetitle>
+      <publisher>
+        <publishername>Gedisa</publishername>
+        <address><city>Barcelona</city></address>
+      </publisher>
+      <pubdate>1994</pubdate>
+    </biblioentry>
+</bibliography></chapter>

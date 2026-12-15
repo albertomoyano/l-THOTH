@@ -15,7 +15,8 @@
     </personname>
     <uri type="orcid">https://orcid.org/0000-0000-0000-1012</uri>
     <affiliation>
-      <orgname>Universidad de Buenos Aires · departamento: Instituto de Investigaciones Bibliotecológicas</orgname>
+      <orgname>Universidad de Buenos Aires</orgname>
+      <orgdiv>Instituto de Investigaciones Bibliotecológicas</orgdiv>
       <address>
         <city>Buenos Aires</city>
         <country>Argentina</country>
@@ -67,8 +68,8 @@ catálogos editoriais</keyword>
     <keyword>edição universitária</keyword>
     <keyword>fontes indiretas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">3-4</bibliomisc>
-  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <bibliomisc role="paginas">3-5</bibliomisc>
+  <bibliomisc role="numero-paginas">3</bibliomisc>
   <biblioset role="financiamiento">
     <orgname>Agencia Nacional de Promoción Científica y Tecnológica</orgname>
     <biblioid class="other" otherclass="ror">https://ror.org/03stxzb56</biblioid>

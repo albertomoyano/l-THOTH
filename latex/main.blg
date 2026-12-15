@@ -1,9 +1,37 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is '/home/alberto/00_Produccion/Thoth/latex/main.blg'
-[48] biber:340> INFO - === mar dic 15, 2026, 00:45:03
-[61] Biber.pm:419> INFO - Reading '/home/alberto/00_Produccion/Thoth/latex/main.bcf'
-[100] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
-[108] bbl.pm:660> INFO - Writing '/home/alberto/00_Produccion/Thoth/latex/main.bbl' with encoding 'UTF-8'
-[108] bbl.pm:763> INFO - Output to /home/alberto/00_Produccion/Thoth/latex/main.bbl
-[108] Biber.pm:131> WARN - The file '/home/alberto/00_Produccion/Thoth/latex/main.bcf' does not contain any citations!
-[108] Biber.pm:133> INFO - WARNINGS: 1
+[49] biber:340> INFO - === mar dic 15, 2026, 18:50:39
+[58] Biber.pm:419> INFO - Reading '/home/alberto/00_Produccion/Thoth/latex/main.bcf'
+[97] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[97] Biber.pm:979> INFO - Found 3 citekeys in bib section 1
+[97] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[97] Biber.pm:979> INFO - Found 3 citekeys in bib section 2
+[98] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[98] Biber.pm:979> INFO - Found 1 citekeys in bib section 3
+[98] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[98] Biber.pm:979> INFO - Found 2 citekeys in bib section 4
+[98] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[118] Biber.pm:4419> INFO - Processing section 1
+[123] Biber.pm:4610> INFO - Looking for bibtex file './referencias/ref-l-THOTH.bib' for section 1
+[124] bibtex.pm:1713> INFO - LaTeX decoding ...
+[129] bibtex.pm:1519> INFO - Found BibTeX data source './referencias/ref-l-THOTH.bib'
+[159] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[159] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[159] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[161] Biber.pm:4419> INFO - Processing section 2
+[161] Biber.pm:4610> INFO - Looking for bibtex file './referencias/ref-l-THOTH.bib' for section 2
+[174] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[174] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[174] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[175] Biber.pm:4419> INFO - Processing section 3
+[175] Biber.pm:4610> INFO - Looking for bibtex file './referencias/ref-l-THOTH.bib' for section 3
+[182] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[182] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[182] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[183] Biber.pm:4419> INFO - Processing section 4
+[183] Biber.pm:4610> INFO - Looking for bibtex file './referencias/ref-l-THOTH.bib' for section 4
+[193] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[193] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[193] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[194] bbl.pm:660> INFO - Writing '/home/alberto/00_Produccion/Thoth/latex/main.bbl' with encoding 'UTF-8'
+[196] bbl.pm:763> INFO - Output to /home/alberto/00_Produccion/Thoth/latex/main.bbl

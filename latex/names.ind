@@ -1,0 +1,42 @@
+\begin{theindex}
+  \providecommand*\lettergroupDefault[1]{}
+  \providecommand*\lettergroup[1]{%
+      \par\textbf{#1}\par
+      \nopagebreak
+  }
+
+  \lettergroup{C}
+  \item Chartier, Roger, \hyperpage{7}, \hyperpage{8}
+
+  \indexspace
+
+  \lettergroup{D}
+  \item Darnton, Robert, \hyperpage{3}, \hyperpage{4}
+  \item \MakeCapital {de} Diego, Jose Luisde Diego, José Luis\MakeCapital {de} Diego, José Luis, \hyperpage{3}, \hyperpage{5}, \hyperpage{11}
+
+  \indexspace
+
+  \lettergroup{E}
+  \item Eisenstein, Elizabeth L., \hyperpage{7}, \hyperpage{8}
+
+  \indexspace
+
+  \lettergroup{J}
+  \item Johns, Adrian, \hyperpage{7}, \hyperpage{8}
+
+  \indexspace
+
+  \lettergroup{M}
+  \item McKenzie, Donald F., \hyperpage{4}, \hyperpage{5}
+
+  \indexspace
+
+  \lettergroup{S}
+  \item Sapiro, Gisèle, \hyperpage{13}, \hyperpage{14}
+
+  \indexspace
+
+  \lettergroup{V}
+  \item Venuti, Lawrence, \hyperpage{13}, \hyperpage{14}
+
+\end{theindex}

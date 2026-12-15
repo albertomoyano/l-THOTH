@@ -4,7 +4,7 @@ El depósito legal obliga a los editores a entregar ejemplares a la biblioteca n
 
 ## Límites de la fuente
 
-El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año.
+El cumplimiento fue desigual. Las editoriales universitarias, en particular, depositaron de forma irregular, y muchos registros anotan solo el título y el año [@5250-DEDIEGO2006].
 
 ## Usos posibles
 

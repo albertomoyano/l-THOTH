@@ -4,7 +4,7 @@ Entre 1990 y 2020, distintos programas públicos financiaron la traducción de l
 
 ## Criterios de selección
 
-Las editoriales argentinas eligieron, sobre todo, libros que ya tenían lectores en el país: autores citados en los programas de las materias y obras de referencia en ciencias sociales.[^1]
+Las editoriales argentinas eligieron, sobre todo, libros que ya tenían lectores en el país: autores citados en los programas de las materias y obras de referencia en ciencias sociales [@5249-SAPIRO2008; @5248-VENUTI2017].[^1]
 
 ## Efectos en el catálogo
 

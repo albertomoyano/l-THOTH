@@ -27,7 +27,7 @@
 <dc:date>2027</dc:date>
 <dc:description>Investigadoras e investigadores de Argentina, Brasil y México recorren archivos de editoriales, imprentas y bibliotecas para preguntarse qué queda de un libro cuando su catálogo desaparece y cómo se reconstruye su historia</dc:description>
 <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-<meta property="dcterms:modified">2026-12-15T18:49:53Z</meta>
+<meta property="dcterms:modified">2026-12-16T08:06:28Z</meta>
 <meta name="cover" content="cover-image"/>
 </metadata>
 <manifest>
@@ -42,7 +42,7 @@
 <item id="tapa" href="chapters/front-tapa.xhtml" media-type="application/xhtml+xml"/>
 <item id="portada" href="chapters/front-portada.xhtml" media-type="application/xhtml+xml"/>
 <item id="creditos" href="chapters/front-creditos.xhtml" media-type="application/xhtml+xml"/>
-<item id="cap-fm-03-DEDICATORIA" href="chapters/h-fm-03-DEDICATORIA.xhtml" media-type="application/xhtml+xml"/>
+<item id="cap-fm-04-DEDICATORIA" href="chapters/h-fm-04-DEDICATORIA.xhtml" media-type="application/xhtml+xml"/>
 <item id="cap-fm-10-PROLOGO" href="chapters/h-fm-10-PROLOGO.xhtml" media-type="application/xhtml+xml"/>
 <item id="cap-fm-11-INTRODUCCION" href="chapters/h-fm-11-INTRODUCCION.xhtml" media-type="application/xhtml+xml"/>
 <item id="cap-a-01-CATALOGOS" href="chapters/h-a-01-CATALOGOS.xhtml" media-type="application/xhtml+xml"/>
@@ -57,7 +57,7 @@
 <itemref idref="tapa"/>
 <itemref idref="portada"/>
 <itemref idref="creditos"/>
-<itemref idref="cap-fm-03-DEDICATORIA"/>
+<itemref idref="cap-fm-04-DEDICATORIA"/>
 <itemref idref="cap-fm-10-PROLOGO"/>
 <itemref idref="cap-fm-11-INTRODUCCION"/>
 <itemref idref="cap-a-01-CATALOGOS"/>

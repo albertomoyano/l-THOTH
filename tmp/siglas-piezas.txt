@@ -1,4 +1,4 @@
-pieza	jats/c-fm-03-DEDICATORIA.xml
+pieza	jats/c-fm-04-DEDICATORIA.xml
 pieza	jats/c-fm-10-PROLOGO.xml
 pieza	jats/c-fm-11-INTRODUCCION.xml
 pieza	jats/c-a-01-CATALOGOS.xml

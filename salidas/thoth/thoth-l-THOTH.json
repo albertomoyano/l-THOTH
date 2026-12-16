@@ -1,5 +1,5 @@
 {
-  "jsonGeneratedAt": "2026-12-15T21:51:50Z",
+  "jsonGeneratedAt": "2026-12-16T11:07:21Z",
   "workStatus": "FORTHCOMING",
   "workType": "EDITED_BOOK",
   "reference": null,
@@ -17,6 +17,7 @@
   "coverUrl": "https://example.org/l-thoth/assets/media/foto-tapa.jpg",
   "coverCaption": "Cubierta de Territorios del archivo",
   "gbpTapa": "media/foto-tapa.jpg",
+  "toc": "Prólogo / Elena Rivas Montes\nIntroducción: Leer los archivos de la edición / Martín Ocampo\nMaterialidades del archivo\n  Catálogos que ya no existen: Reconstruir el fondo de una editorial universitaria / Lucía Ferreyra Ibarra, Martín Ocampo\n  Libros de imprenta como fuente / Valeria Sosa Quiroga\nCirculaciones\n  El depósito legal como archivo involuntario / Colectivo de Estudios del Libro\n  Traducir para circular: Libros académicos entre Brasil y la Argentina / Ana Beatriz Moreira\nApéndice: Guía para describir un fondo editorial / Lucía Ferreyra Ibarra, Martín Ocampo\nSobre los autores",
   "titles": [
     {
       "localeCode": "ES",

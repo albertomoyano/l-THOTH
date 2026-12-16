@@ -1,4 +1,4 @@
-This is LuaTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=dvilualatex 2025.1.29)  15 DEC 2026 18:50
+This is LuaTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=dvilualatex 2025.1.29)  16 DEC 2026 08:06
  restricted system commands enabled.
 **\makeatletter\def\HCode{\futurelet\HCode\HChar}\def\HChar{\ifx"\HCode\def\HCo
 de"##1"{\Link##1}\expandafter\HCode\else\expandafter\Link\fi}\def\Link#1.a.b.c.
@@ -1163,7 +1163,7 @@ Package biblatex Info: Reference section=0 on input line 26.
 Package biblatex Info: Reference segment=0 on input line 26.
 Package hyperref Info: Link coloring ON on input line 26.
 --- file citas.css ---
-) (./c-fm-03-DEDICATORIA.tex) (./c-fm-10-PROLOGO.tex [1
+) (./c-fm-04-DEDICATORIA.tex) (./c-fm-10-PROLOGO.tex [1
 
 ] [2
 

@@ -7,8 +7,8 @@
            version="5.4.0"
            xsi:schemaLocation="http://www.crossref.org/schema/5.4.0 https://www.crossref.org/schemas/crossref5.4.0.xsd">
    <head>
-      <doi_batch_id>l-THOTH-20261213214403</doi_batch_id>
-      <timestamp>20261213214403</timestamp>
+      <doi_batch_id>l-THOTH-20261216080102</doi_batch_id>
+      <timestamp>20261216080102</timestamp>
       <depositor>
          <depositor_name>Editorial Universitaria de Prueba</depositor_name>
          <email_address>depositos@example.org</email_address>
@@ -128,7 +128,7 @@
             </jats:abstract>
             <pages>
                <first_page>3</first_page>
-               <last_page>4</last_page>
+               <last_page>5</last_page>
             </pages>
             <fr:program name="fundref">
                <fr:assertion name="fundgroup">
@@ -141,6 +141,28 @@
                <doi>10.5555/lthoth.2027.01</doi>
                <resource>https://example.org/l-thoth/h-a-01-CATALOGOS.html</resource>
             </doi_data>
+            <citation_list>
+               <citation key="cap-111-bib-5255-DARNTON2007">
+                  <doi>10.1017/S1479244307001370</doi>
+                  <author>Darnton</author>
+                  <journal_title>Modern Intellectual History</journal_title>
+                  <article_title>What is the history of books? revisited</article_title>
+                  <volume>4</volume>
+                  <issue>3</issue>
+                  <first_page>495</first_page>
+                  <cYear>2007</cYear>
+               </citation>
+               <citation key="cap-111-bib-5250-DEDIEGO2006">
+                  <author>de Diego</author>
+                  <volume_title>Editores y políticas editoriales en Argentina, 1880-2000</volume_title>
+                  <cYear>2006</cYear>
+               </citation>
+               <citation key="cap-111-bib-5254-MCKENZIE1999">
+                  <author>McKenzie</author>
+                  <volume_title>Bibliography and the sociology of texts</volume_title>
+                  <cYear>1999</cYear>
+               </citation>
+            </citation_list>
          </content_item>
          <content_item component_type="chapter" publication_type="full_text" language="es">
             <contributors>
@@ -156,13 +178,31 @@
                <jats:p>A partir de los libros de trabajo de tres imprentas locales, el capítulo muestra qué datos de producción —tiradas, papel, plazos— pueden recuperarse cuando falta el archivo de la editorial.</jats:p>
             </jats:abstract>
             <pages>
-               <first_page>5</first_page>
-               <last_page>5</last_page>
+               <first_page>7</first_page>
+               <last_page>8</last_page>
             </pages>
             <doi_data>
                <doi>10.5555/lthoth.2027.02</doi>
                <resource>https://example.org/l-thoth/h-a-02-IMPRENTAS.html</resource>
             </doi_data>
+            <citation_list>
+               <citation key="cap-112-bib-5253-EISENSTEIN1980">
+                  <doi>10.1017/CBO9781107049963</doi>
+                  <author>Eisenstein</author>
+                  <volume_title>The printing press as an agent of change</volume_title>
+                  <cYear>1980</cYear>
+               </citation>
+               <citation key="cap-112-bib-5252-JOHNS1998">
+                  <author>Johns</author>
+                  <volume_title>The nature of the book: Print and knowledge in the making</volume_title>
+                  <cYear>1998</cYear>
+               </citation>
+               <citation key="cap-112-bib-5251-CHARTIER1994">
+                  <author>Chartier</author>
+                  <volume_title>El orden de los libros: Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII</volume_title>
+                  <cYear>1994</cYear>
+               </citation>
+            </citation_list>
          </content_item>
          <content_item component_type="chapter" publication_type="full_text" language="es">
             <contributors>
@@ -178,13 +218,20 @@
                <jats:p>The chapter examines legal deposit records as an archive no one set out to build and discusses their limits as a source for publishing history.</jats:p>
             </jats:abstract>
             <pages>
-               <first_page>9</first_page>
-               <last_page>9</last_page>
+               <first_page>11</first_page>
+               <last_page>11</last_page>
             </pages>
             <doi_data>
                <doi>10.5555/lthoth.2027.03</doi>
                <resource>https://example.org/l-thoth/h-a-03-DEPOSITO-LEGAL.html</resource>
             </doi_data>
+            <citation_list>
+               <citation key="cap-113-bib-5250-DEDIEGO2006">
+                  <author>de Diego</author>
+                  <volume_title>Editores y políticas editoriales en Argentina, 1880-2000</volume_title>
+                  <cYear>2006</cYear>
+               </citation>
+            </citation_list>
          </content_item>
          <content_item component_type="chapter" publication_type="full_text" language="es">
             <contributors>
@@ -210,13 +257,31 @@
                <jats:p>A autora analisa os programas de tradução que fizeram circular livros acadêmicos brasileiros na Argentina entre 1990 e 2020.</jats:p>
             </jats:abstract>
             <pages>
-               <first_page>11</first_page>
-               <last_page>11</last_page>
+               <first_page>13</first_page>
+               <last_page>14</last_page>
             </pages>
             <doi_data>
                <doi>10.5555/lthoth.2027.04</doi>
                <resource>https://example.org/l-thoth/h-a-04-TRADUCCIONES.html</resource>
             </doi_data>
+            <citation_list>
+               <citation key="cap-114-bib-5249-SAPIRO2008">
+                  <doi>10.1080/14781700802113473</doi>
+                  <author>Sapiro</author>
+                  <journal_title>Translation Studies</journal_title>
+                  <article_title>Translation and the field of publishing</article_title>
+                  <volume>1</volume>
+                  <issue>2</issue>
+                  <first_page>154</first_page>
+                  <cYear>2008</cYear>
+               </citation>
+               <citation key="cap-114-bib-5248-VENUTI2017">
+                  <doi>10.4324/9781315098746</doi>
+                  <author>Venuti</author>
+                  <volume_title>The translator's invisibility: A history of translation</volume_title>
+                  <cYear>2017</cYear>
+               </citation>
+            </citation_list>
          </content_item>
       </book>
    </body>

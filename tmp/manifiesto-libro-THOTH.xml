@@ -9,8 +9,8 @@
     info_libro="tmp/info-libro-THOTH.xml"/>
   <capitulos>
     <capitulo
-      path="jats/c-fm-03-DEDICATORIA.xml"
-      nombre_archivo="fm-03-DEDICATORIA"
+      path="jats/c-fm-04-DEDICATORIA.xml"
+      nombre_archivo="fm-04-DEDICATORIA"
       id_capitulo="108"
       tipo_capitulo="dedicatoria"/>
     <capitulo
@@ -27,21 +27,25 @@
       path="jats/c-a-01-CATALOGOS.xml"
       nombre_archivo="a-01-CATALOGOS"
       id_capitulo="111"
+      id_parte="14"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-02-IMPRENTAS.xml"
       nombre_archivo="a-02-IMPRENTAS"
       id_capitulo="112"
+      id_parte="14"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-03-DEPOSITO-LEGAL.xml"
       nombre_archivo="a-03-DEPOSITO-LEGAL"
       id_capitulo="113"
+      id_parte="15"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-04-TRADUCCIONES.xml"
       nombre_archivo="a-04-TRADUCCIONES"
       id_capitulo="114"
+      id_parte="15"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-bm-10-APENDICE.xml"
@@ -54,4 +58,16 @@
       id_capitulo="116"
       tipo_capitulo="sobre_autores"/>
   </capitulos>
+  <partes>
+    <parte
+      id_parte="14"
+      orden="1"
+      titulo="Materialidades del archivo"
+      subtitulo=""/>
+    <parte
+      id_parte="15"
+      orden="2"
+      titulo="Circulaciones"
+      subtitulo=""/>
+  </partes>
 </manifiesto-libro>

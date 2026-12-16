@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  15 DEC 2026 18:50
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  16 DEC 2026 08:06
  restricted system commands enabled.
 **latex/main.tex
 (/home/alberto/00_Produccion/Thoth/latex/main.tex
@@ -2045,7 +2045,7 @@ Package csquotes Info: ... found 'babel' package.
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 
-(/home/alberto/00_Produccion/Thoth/latex/c-fm-03-DEDICATORIA.aux)
+(/home/alberto/00_Produccion/Thoth/latex/c-fm-04-DEDICATORIA.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-fm-10-PROLOGO.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-fm-11-INTRODUCCION.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-a-01-CATALOGOS.aux)
@@ -2256,9 +2256,9 @@ LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
 
 
 ]
-\openout2 = c-fm-03-DEDICATORIA.aux
+\openout2 = c-fm-04-DEDICATORIA.aux
 
-(/home/alberto/00_Produccion/Thoth/latex/c-fm-03-DEDICATORIA.tex
+(/home/alberto/00_Produccion/Thoth/latex/c-fm-04-DEDICATORIA.tex
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
 (Font)              scaled to size 10.61993pt on input line 2.
  [7
@@ -2560,7 +2560,7 @@ LaTeX Info: Redefining \sptext on input line 13.
 LaTeX Info: Redefining \. on input line 13.
 LaTeX Info: Redefining \% on input line 13.
 
-(/home/alberto/00_Produccion/Thoth/latex/c-fm-03-DEDICATORIA.aux)
+(/home/alberto/00_Produccion/Thoth/latex/c-fm-04-DEDICATORIA.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-fm-10-PROLOGO.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-fm-11-INTRODUCCION.aux)
 (/home/alberto/00_Produccion/Thoth/latex/c-a-01-CATALOGOS.aux)
@@ -2583,15 +2583,15 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 Here is how much of LuaTeX's memory you used:
  56096 strings out of 476553
  305604,2848258 words of node,token memory allocated
- 270963 words of node memory still in use:
-   901 hlist, 12 vlist, 580 rule, 8 ins, 3318 disc, 406 local_par, 52 math, 4684
- glue, 2419 kern, 1150 penalty, 74 margin_kern, 21209 glyph, 3590 attribute, 989
+ 271111 words of node memory still in use:
+   902 hlist, 12 vlist, 580 rule, 8 ins, 3318 disc, 407 local_par, 52 math, 4689
+ glue, 2419 kern, 1150 penalty, 74 margin_kern, 21223 glyph, 3590 attribute, 989
  glue_spec, 1833 attribute_list, 72 write, 112 pdf_literal, 146 pdf_start_link, 
 148 pdf_end_link, 13 pdf_dest, 75 pdf_action, 584 pdf_colorstack, 2 pdf_setmatri
 x, 2 pdf_save, 2 pdf_restore nodes
-   avail lists: 1:5,2:73,3:157,4:102,5:76,6:49,7:1161,8:44,9:149,10:11,11:116
+   avail lists: 1:4,2:73,3:157,4:102,5:76,6:49,7:1161,8:44,9:149,10:11,11:116
  76678 multiletter control sequences out of 65536+600000
- 92 fonts using 26874299 bytes
+ 92 fonts using 26874231 bytes
  113i,8n,125p,974b,3529s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/Libertinus
 Serif-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus
@@ -2600,7 +2600,7 @@ m/plex/IBMPlexSansCondensed-Italic.otf></usr/share/texlive/texmf-dist/fonts/open
 type/ibm/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive/texmf-dist/f
 onts/opentype/ibm/plex/IBMPlexSansCondensed-Regular.otf></usr/share/texlive/texm
 f-dist/fonts/opentype/public/libertinus-fonts/LibertinusSerif-Regular.otf>
-Output written on main.pdf (34 pages, 207127 bytes).
+Output written on main.pdf (34 pages, 207104 bytes).
 
 PDF statistics: 423 PDF objects out of 1000 (max. 8388607)
  273 compressed objects within 3 object streams

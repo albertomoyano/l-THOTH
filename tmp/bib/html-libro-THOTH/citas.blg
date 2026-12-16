@@ -1,0 +1,37 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'citas.blg'
+[49] biber:340> INFO - === mié dic 16, 2026, 07:59:42
+[58] Biber.pm:419> INFO - Reading 'citas.bcf'
+[96] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[96] Biber.pm:979> INFO - Found 3 citekeys in bib section 1
+[96] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[97] Biber.pm:979> INFO - Found 3 citekeys in bib section 2
+[97] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[97] Biber.pm:979> INFO - Found 1 citekeys in bib section 3
+[97] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[97] Biber.pm:979> INFO - Found 2 citekeys in bib section 4
+[97] Biber.pm:979> INFO - Found 0 citekeys in bib section 0
+[117] Biber.pm:4419> INFO - Processing section 1
+[122] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-THOTH.bib' for section 1
+[123] bibtex.pm:1713> INFO - LaTeX decoding ...
+[128] bibtex.pm:1519> INFO - Found BibTeX data source 'ref-l-THOTH.bib'
+[158] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[158] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[158] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[160] Biber.pm:4419> INFO - Processing section 2
+[160] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-THOTH.bib' for section 2
+[172] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[172] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[172] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[174] Biber.pm:4419> INFO - Processing section 3
+[174] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-THOTH.bib' for section 3
+[181] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[181] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[181] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[181] Biber.pm:4419> INFO - Processing section 4
+[182] Biber.pm:4610> INFO - Looking for bibtex file 'ref-l-THOTH.bib' for section 4
+[191] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[191] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[191] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'es-ES'
+[192] bbl.pm:660> INFO - Writing 'citas.bbl' with encoding 'UTF-8'
+[194] bbl.pm:763> INFO - Output to citas.bbl

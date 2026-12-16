@@ -1,20 +1,7 @@
-jats/c-a-01-CATALOGOS.xml	bien_formado	ok	bien formado
-jats/c-a-01-CATALOGOS.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-02-IMPRENTAS.xml	bien_formado	ok	bien formado
-jats/c-a-02-IMPRENTAS.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-03-DEPOSITO-LEGAL.xml	bien_formado	ok	bien formado
-jats/c-a-03-DEPOSITO-LEGAL.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-04-TRADUCCIONES.xml	bien_formado	ok	bien formado
-jats/c-a-04-TRADUCCIONES.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-bm-10-APENDICE.xml	bien_formado	ok	bien formado
-jats/c-bm-10-APENDICE.xml	vigencia	ok	vigente respecto de sus archivos fuente (2 archivo(s) fuente sin cambios)
-jats/c-bm-20-SOBRE-AUTORES.xml	bien_formado	ok	bien formado
-jats/c-bm-20-SOBRE-AUTORES.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-fm-03-DEDICATORIA.xml	bien_formado	ok	bien formado
-jats/c-fm-03-DEDICATORIA.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-fm-10-PROLOGO.xml	bien_formado	ok	bien formado
-jats/c-fm-10-PROLOGO.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-fm-11-INTRODUCCION.xml	bien_formado	ok	bien formado
-jats/c-fm-11-INTRODUCCION.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
 jats/c-libro-THOTH.xml	bien_formado	ok	bien formado
 jats/c-libro-THOTH.xml	vigencia	ok	vigente respecto de sus archivos fuente (10 archivo(s) fuente sin cambios)
+jats/c-libro-THOTH.xml	recursos	ok	2 imagen(es) en media/
+jats/c-libro-THOTH.xml	docbook	ok	válido contra el RNG
+jats/c-libro-THOTH.xml	docbook	ok	cumple las reglas Schematron de DocBook
+jats/c-libro-THOTH.xml	proyecto	ok	cumple las reglas de gbpublisher
+jats/c-libro-THOTH.xml	proyecto	tenue	1 observación(es) de las reglas de gbpublisher:

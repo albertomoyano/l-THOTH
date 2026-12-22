@@ -63,8 +63,8 @@ traducción</keyword>
     <keyword>Brasil</keyword>
     <keyword>Argentina</keyword>
   </keywordset>
-  <bibliomisc role="paginas">13-14</bibliomisc>
-  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <bibliomisc role="paginas">11-11</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
@@ -98,36 +98,4 @@ Ana Beatriz Moreira</holder>
     Las traducciones ocuparon un lugar pequeño en los catálogos, pero duradero: varias siguen en circulación y algunas son hoy más leídas en español que en portugués.
   </para>
 </section>
-<bibliography>
-  <title>Referencias</title>
-    <biblioentry xml:id="bib-5249-SAPIRO2008" pubwork="article">
-      <author>
-        <personname>
-          <surname>Sapiro</surname>
-          <firstname>Gisèle</firstname>
-        </personname>
-      </author>
-      <title>Translation and the field of publishing</title>
-      <citetitle pubwork="journal">Translation Studies</citetitle>
-      <pubdate>2008</pubdate>
-      <volumenum>1</volumenum>
-      <issuenum>2</issuenum>
-      <artpagenums>154-166</artpagenums>
-      <biblioid class="doi">10.1080/14781700802113473</biblioid>
-    </biblioentry>
-    <biblioentry xml:id="bib-5248-VENUTI2017" pubwork="book">
-      <author>
-        <personname>
-          <surname>Venuti</surname>
-          <firstname>Lawrence</firstname>
-        </personname>
-      </author>
-      <citetitle pubwork="book">The translator's invisibility: A history of translation</citetitle>
-      <publisher>
-        <publishername>Routledge</publishername>
-        <address><city>Londres</city></address>
-      </publisher>
-      <pubdate>2017</pubdate>
-      <biblioid class="doi">10.4324/9781315098746</biblioid>
-    </biblioentry>
-</bibliography></chapter>
+</chapter>

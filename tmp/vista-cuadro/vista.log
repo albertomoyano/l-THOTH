@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  12 DEC 2026 11:46
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  16 DEC 2026 14:48
  restricted system commands enabled.
 **vista.tex
 (/home/alberto/00_Produccion/Thoth/tmp/vista-cuadro/vista.tex
@@ -844,17 +844,11 @@ Package babel Info: Main language set with 'main='. Except if you have
 (babel)             the main language, ie, as the last declared.
 (babel)             Reported on input line 4250.
 
-(/usr/share/texlive/texmf-dist/tex/generic/babel-portuges/portuguese.ldf
-Language: portuges 2021/07/09 v1.2t Portuguese support from the babel system
-Package babel Info: Making " an active character on input line 143.
-
-(/usr/share/texlive/texmf-dist/tex/generic/hyph-utf8/loadhyph/loadhyph-pt.tex
-UTF-8 Portuguese hyphenation patterns
-(/usr/share/texlive/texmf-dist/tex/generic/hyph-utf8/patterns/tex/hyph-pt.tex)))
- (/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+(/usr/share/texlive/texmf-dist/tex/generic/babel-spanish/spanish.ldf
 Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
 \es@quottoks=\toks41
 \es@quotdepth=\count338
+Package babel Info: Making " an active character on input line 570.
 Package babel Info: Making . an active character on input line 675.
 Package babel Info: Making < an active character on input line 722.
 Package babel Info: Making > an active character on input line 722.
@@ -865,10 +859,6 @@ UTF-8 Spanish hyphenation patterns
 ) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex
 Package babel Info: Importing font and identification data for spanish
 (babel)             from babel-es.ini. Reported on input line 11.
-)
-(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/pt/babel-portuguese.tex
-Package babel Info: Importing font and identification data for portuguese
-(babel)             from babel-pt.ini. Reported on input line 11.
 ) (/usr/share/texlive/texmf-dist/tex/latex/csquotes/csquotes.sty
 Package: csquotes 2022-09-14 v5.2n context-sensitive quotations (JAW)
 \csq@reset=\count339
@@ -1966,8 +1956,6 @@ nslations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
 or `spanish'. on input line 4.
-Package translations Info: no dictionary file `translations-basic-dictionary-po
-rtuges.trsl' found. on input line 4.
 Package biblatex Info: Trying to load language 'spanish' -> 'spanish-philosophy
 '...
 Package biblatex Info: ... file 'spanish-philosophy.lbx' found.
@@ -1986,12 +1974,6 @@ Package biblatex Info: ... file 'spanish.lbx' found.
 (/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/spanish.lbx
 File: spanish.lbx 2023/03/05 v3.19 biblatex localization (PK/MW)
 ))
-Package biblatex Info: Trying to load language 'portuguese'...
-Package biblatex Info: ... file 'portuguese.lbx' found.
-
-(/usr/share/texlive/texmf-dist/tex/latex/biblatex/lbx/portuguese.lbx
-File: portuguese.lbx 2023/03/05 v3.19 biblatex localization (PK/MW)
-)
 Package biblatex Info: Input encoding 'utf8' specified.
 Package biblatex Info: Data encoding 'utf8' specified.
 (biblatex)             No need to reencode data.
@@ -2151,15 +2133,15 @@ Package logreq Info: Writing requests to 'vista.run.xml'.
 )
 
 Here is how much of LuaTeX's memory you used:
- 47799 strings out of 476553
+ 47705 strings out of 476553
  125161,2373549 words of node,token memory allocated
  12564 words of node memory still in use:
    84 hlist, 6 vlist, 60 rule, 140 disc, 8 local_par, 4 math, 265 glue, 148 kern
 , 20 penalty, 777 glyph, 204 attribute, 112 glue_spec, 140 attribute_list, 2 wri
 te, 24 pdf_literal, 28 pdf_colorstack nodes
-   avail lists: 1:3,2:131,3:25,4:22,5:177,6:6,7:1082,8:4,9:166,10:2,11:132
- 68745 multiletter control sequences out of 65536+600000
- 69 fonts using 19367167 bytes
+   avail lists: 1:4,2:131,3:25,4:22,5:177,6:6,7:1082,8:3,9:166,10:2,11:132
+ 68678 multiletter control sequences out of 65536+600000
+ 69 fonts using 19366943 bytes
  118i,8n,128p,969b,2780s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/Libertinus
 Serif-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/libertinu

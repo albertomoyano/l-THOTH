@@ -14,24 +14,25 @@
 \contentsline {subsection}{\numberline {1.2.1}Confiabilidad de cada fuente}{4}{subsection.1.2.1}%
 \contentsline {section}{\numberline {1.3}Resultados}{4}{section.1.3}%
 \gbAutoresIndice {Valeria Sosa Quiroga}
-\contentsline {chapter}{\numberline {2}Libros de imprenta como fuente}{7}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Qué registra una imprenta}{7}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Tres imprentas locales}{7}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Lo que se puede recuperar}{7}{section.2.3}%
-\contentsline {part}{Parte 2\hspace {1em}Circulaciones}{9}{part.2}%
-\contentsline {chapter}{\numberline {3}El depósito legal como archivo involuntario}{11}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Un archivo que nadie quiso armar}{11}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Límites de la fuente}{11}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Usos posibles}{11}{section.3.3}%
+\contentsline {chapter}{\numberline {2}Libros de imprenta como fuente}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Qué registra una imprenta}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Tres imprentas locales}{5}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Lo que se puede recuperar}{5}{section.2.3}%
+\contentsline {part}{Parte 2\hspace {1em}Circulaciones}{7}{part.2}%
+\contentsline {chapter}{\numberline {3}El depósito legal como archivo involuntario}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Un archivo que nadie quiso armar}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Límites de la fuente}{9}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Usos posibles}{9}{section.3.3}%
 \gbAutoresIndice {Ana Beatriz Moreira}
-\contentsline {chapter}{\numberline {4}Traducir para circular}{13}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Los programas de traducción}{13}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Criterios de selección}{13}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Efectos en el catálogo}{13}{section.4.3}%
+\contentsline {chapter}{\numberline {4}Traducir para circular}{11}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Los programas de traducción}{11}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Criterios de selección}{11}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Efectos en el catálogo}{11}{section.4.3}%
 \gbAutoresIndice {Lucía Ferreyra Ibarra y Martín Ocampo}
-\contentsline {chapter}{\numberline {A}Apéndice}{15}{appendix.Alph1}%
-\contentsline {section}{\numberline {A.1}Datos mínimos para describir un fondo editorial}{15}{section.Alph1.1}%
-\contentsline {section}{\numberline {A.2}Identificadores}{15}{section.Alph1.2}%
-\contentsline {chapter}{Sobre los autores}{17}{appendix*.9}%
-\contentsline {chapter}{Índice de autores}{19}{appendix*.10}%
+\contentsline {chapter}{\numberline {A}Apéndice}{13}{appendix.Alph1}%
+\contentsline {section}{\numberline {A.1}Datos mínimos para describir un fondo editorial}{13}{section.Alph1.1}%
+\contentsline {section}{\numberline {A.2}Identificadores}{13}{section.Alph1.2}%
+\contentsline {chapter}{Sobre los autores}{15}{appendix*.9}%
+\contentsline {chapter}{Referencias}{17}{appendix*.10}%
+\contentsline {chapter}{Índice de autores}{19}{appendix*.11}%
 \contentsfinish 

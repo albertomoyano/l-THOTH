@@ -26,7 +26,7 @@ depósito legal</keyword>
 legal deposit</keyword>
     <keyword>national libraries</keyword>
   </keywordset>
-  <bibliomisc role="paginas">11-11</bibliomisc>
+  <bibliomisc role="paginas">9-9</bibliomisc>
   <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
@@ -58,20 +58,4 @@ Colectivo de Estudios del Libro</holder>
     Aun con esos límites, los registros permiten fechar ediciones, distinguir reimpresiones de nuevas ediciones y detectar títulos que no figuran en ninguna otra fuente.
   </para>
 </section>
-<bibliography>
-  <title>Referencias</title>
-    <biblioentry xml:id="bib-5250-DEDIEGO2006" pubwork="book">
-      <editor>
-        <personname>
-          <surname>de Diego</surname>
-          <firstname>José Luis</firstname>
-        </personname>
-      </editor>
-      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
-      <publisher>
-        <publishername>Fondo de Cultura Económica</publishername>
-        <address><city>Buenos Aires</city></address>
-      </publisher>
-      <pubdate>2006</pubdate>
-    </biblioentry>
-</bibliography></chapter>
+</chapter>

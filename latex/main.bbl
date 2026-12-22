@@ -17,8 +17,41 @@
 \endgroup
 
 
-\refsection{1}
+\refsection{0}
   \datalist[entry]{nyt/global//global/global}
+    \entry{5251-CHARTIER1994}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9cd69bfd637136b562ff811068438a96}{%
+           family={Chartier},
+           familyi={C\bibinitperiod},
+           given={Roger},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Barcelona}%
+      }
+      \list{publisher}{1}{%
+        {Gedisa}%
+      }
+      \strng{namehash}{9cd69bfd637136b562ff811068438a96}
+      \strng{fullhash}{9cd69bfd637136b562ff811068438a96}
+      \strng{bibnamehash}{9cd69bfd637136b562ff811068438a96}
+      \strng{authorbibnamehash}{9cd69bfd637136b562ff811068438a96}
+      \strng{authornamehash}{9cd69bfd637136b562ff811068438a96}
+      \strng{authorfullhash}{9cd69bfd637136b562ff811068438a96}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{subtitle}{Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII}
+      \field{title}{El orden de los libros}
+      \field{year}{1994}
+      \field{dateera}{ce}
+    \endentry
     \entry{5255-DARNTON2007}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=8f352f2683e8f4a1186f372af0cbe528}{%
@@ -86,76 +119,6 @@
       \field{langid}{spanish}
       \field{title}{Editores y políticas editoriales en Argentina, 1880-2000}
       \field{year}{2006}
-      \field{dateera}{ce}
-    \endentry
-    \entry{5254-MCKENZIE1999}{book}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=8c99d9b25d324875781078022a181d44}{%
-           family={McKenzie},
-           familyi={M\bibinitperiod},
-           given={Donald\bibnamedelima F.},
-           giveni={D\bibinitperiod\bibinitdelim F\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {Cambridge}%
-      }
-      \list{publisher}{1}{%
-        {Cambridge University Press}%
-      }
-      \strng{namehash}{8c99d9b25d324875781078022a181d44}
-      \strng{fullhash}{8c99d9b25d324875781078022a181d44}
-      \strng{bibnamehash}{8c99d9b25d324875781078022a181d44}
-      \strng{authorbibnamehash}{8c99d9b25d324875781078022a181d44}
-      \strng{authornamehash}{8c99d9b25d324875781078022a181d44}
-      \strng{authorfullhash}{8c99d9b25d324875781078022a181d44}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{english}
-      \field{title}{Bibliography and the sociology of texts}
-      \field{year}{1999}
-      \field{dateera}{ce}
-    \endentry
-  \enddatalist
-\endrefsection
-
-\refsection{2}
-  \datalist[entry]{nyt/global//global/global}
-    \entry{5251-CHARTIER1994}{book}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=9cd69bfd637136b562ff811068438a96}{%
-           family={Chartier},
-           familyi={C\bibinitperiod},
-           given={Roger},
-           giveni={R\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {Barcelona}%
-      }
-      \list{publisher}{1}{%
-        {Gedisa}%
-      }
-      \strng{namehash}{9cd69bfd637136b562ff811068438a96}
-      \strng{fullhash}{9cd69bfd637136b562ff811068438a96}
-      \strng{bibnamehash}{9cd69bfd637136b562ff811068438a96}
-      \strng{authorbibnamehash}{9cd69bfd637136b562ff811068438a96}
-      \strng{authornamehash}{9cd69bfd637136b562ff811068438a96}
-      \strng{authorfullhash}{9cd69bfd637136b562ff811068438a96}
-      \field{sortinit}{C}
-      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{langid}{spanish}
-      \field{subtitle}{Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII}
-      \field{title}{El orden de los libros}
-      \field{year}{1994}
       \field{dateera}{ce}
     \endentry
     \entry{5253-EISENSTEIN1980}{book}{}
@@ -226,50 +189,38 @@
       \field{year}{1998}
       \field{dateera}{ce}
     \endentry
-  \enddatalist
-\endrefsection
-
-\refsection{3}
-  \datalist[entry]{nyt/global//global/global}
-    \entry{5250-DEDIEGO2006}{collection}{}
-      \name{editor}{1}{}{%
-        {{un=0,uniquepart=base,hash=622437dce6a1aa754450c1dce7fb29ef}{%
-           family={Diego},
-           familyi={D\bibinitperiod},
-           given={José\bibnamedelima Luis},
-           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
-           givenun=0,
-           prefix={de},
-           prefixi={d\bibinitperiod}}}%
+    \entry{5254-MCKENZIE1999}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8c99d9b25d324875781078022a181d44}{%
+           family={McKenzie},
+           familyi={M\bibinitperiod},
+           given={Donald\bibnamedelima F.},
+           giveni={D\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
       }
       \list{location}{1}{%
-        {Buenos Aires}%
+        {Cambridge}%
       }
       \list{publisher}{1}{%
-        {Fondo de Cultura Económica}%
+        {Cambridge University Press}%
       }
-      \strng{namehash}{622437dce6a1aa754450c1dce7fb29ef}
-      \strng{fullhash}{622437dce6a1aa754450c1dce7fb29ef}
-      \strng{bibnamehash}{622437dce6a1aa754450c1dce7fb29ef}
-      \strng{editorbibnamehash}{622437dce6a1aa754450c1dce7fb29ef}
-      \strng{editornamehash}{622437dce6a1aa754450c1dce7fb29ef}
-      \strng{editorfullhash}{622437dce6a1aa754450c1dce7fb29ef}
-      \field{sortinit}{d}
-      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \strng{namehash}{8c99d9b25d324875781078022a181d44}
+      \strng{fullhash}{8c99d9b25d324875781078022a181d44}
+      \strng{bibnamehash}{8c99d9b25d324875781078022a181d44}
+      \strng{authorbibnamehash}{8c99d9b25d324875781078022a181d44}
+      \strng{authornamehash}{8c99d9b25d324875781078022a181d44}
+      \strng{authorfullhash}{8c99d9b25d324875781078022a181d44}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \field{labelnamesource}{editor}
+      \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{langid}{spanish}
-      \field{title}{Editores y políticas editoriales en Argentina, 1880-2000}
-      \field{year}{2006}
+      \field{langid}{english}
+      \field{title}{Bibliography and the sociology of texts}
+      \field{year}{1999}
       \field{dateera}{ce}
     \endentry
-  \enddatalist
-\endrefsection
-
-\refsection{4}
-  \datalist[entry]{nyt/global//global/global}
     \entry{5249-SAPIRO2008}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=19d4f6a6c4ff9df90396a2f5ef7b6cba}{%

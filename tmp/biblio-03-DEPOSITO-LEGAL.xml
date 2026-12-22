@@ -1,17 +1,1 @@
-<bibliography xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
-  <title>Referencias</title>
-    <biblioentry xml:id="bib-5250-DEDIEGO2006" pubwork="book">
-      <editor>
-        <personname>
-          <surname>de Diego</surname>
-          <firstname>José Luis</firstname>
-        </personname>
-      </editor>
-      <citetitle pubwork="book">Editores y políticas editoriales en Argentina, 1880-2000</citetitle>
-      <publisher>
-        <publishername>Fondo de Cultura Económica</publishername>
-        <address><city>Buenos Aires</city></address>
-      </publisher>
-      <pubdate>2006</pubdate>
-    </biblioentry>
-</bibliography>
+<bibliography xmlns="http://docbook.org/ns/docbook"/>

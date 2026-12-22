@@ -2405,51 +2405,15 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">./referencias/ref-l-THOTH.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-  </bcf:section>
-  <!-- SECTION 1 -->
-  <bcf:bibdata section="1">
-    <bcf:datasource type="file" datatype="bibtex" glob="false">./referencias/ref-l-THOTH.bib</bcf:datasource>
-  </bcf:bibdata>
-  <bcf:section number="1">
     <bcf:citekey order="1" intorder="1">5255-DARNTON2007</bcf:citekey>
     <bcf:citekey order="1" intorder="2">5250-DEDIEGO2006</bcf:citekey>
     <bcf:citekey order="2" intorder="1">5254-MCKENZIE1999</bcf:citekey>
-  </bcf:section>
-  <!-- SECTION 0 (cont.) -->
-  <bcf:section number="0">
-  </bcf:section>
-  <!-- SECTION 2 -->
-  <bcf:bibdata section="2">
-    <bcf:datasource type="file" datatype="bibtex" glob="false">./referencias/ref-l-THOTH.bib</bcf:datasource>
-  </bcf:bibdata>
-  <bcf:section number="2">
-    <bcf:citekey order="1" intorder="1">5253-EISENSTEIN1980</bcf:citekey>
-    <bcf:citekey order="1" intorder="2">5252-JOHNS1998</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">5251-CHARTIER1994</bcf:citekey>
-  </bcf:section>
-  <!-- SECTION 0 (cont.) -->
-  <bcf:section number="0">
-  </bcf:section>
-  <!-- SECTION 3 -->
-  <bcf:bibdata section="3">
-    <bcf:datasource type="file" datatype="bibtex" glob="false">./referencias/ref-l-THOTH.bib</bcf:datasource>
-  </bcf:bibdata>
-  <bcf:section number="3">
-    <bcf:citekey order="1" intorder="1">5250-DEDIEGO2006</bcf:citekey>
-  </bcf:section>
-  <!-- SECTION 0 (cont.) -->
-  <bcf:section number="0">
-  </bcf:section>
-  <!-- SECTION 4 -->
-  <bcf:bibdata section="4">
-    <bcf:datasource type="file" datatype="bibtex" glob="false">./referencias/ref-l-THOTH.bib</bcf:datasource>
-  </bcf:bibdata>
-  <bcf:section number="4">
-    <bcf:citekey order="1" intorder="1">5249-SAPIRO2008</bcf:citekey>
-    <bcf:citekey order="1" intorder="2">5248-VENUTI2017</bcf:citekey>
-  </bcf:section>
-  <!-- SECTION 0 (cont.) -->
-  <bcf:section number="0">
+    <bcf:citekey order="3" intorder="1">5253-EISENSTEIN1980</bcf:citekey>
+    <bcf:citekey order="3" intorder="2">5252-JOHNS1998</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">5251-CHARTIER1994</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">5250-DEDIEGO2006</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">5249-SAPIRO2008</bcf:citekey>
+    <bcf:citekey order="6" intorder="2">5248-VENUTI2017</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">
@@ -2481,34 +2445,7 @@
     </bcf:sort>
   </bcf:sortingtemplate>
   <!-- DATALISTS -->
-  <bcf:datalist section="1"
-                name="nyt/global//global/global"
-                type="entry"
-                sortingtemplatename="nyt"
-                sortingnamekeytemplatename="global"
-                labelprefix=""
-                uniquenametemplatename="global"
-                labelalphanametemplatename="global">
-  </bcf:datalist>
-  <bcf:datalist section="2"
-                name="nyt/global//global/global"
-                type="entry"
-                sortingtemplatename="nyt"
-                sortingnamekeytemplatename="global"
-                labelprefix=""
-                uniquenametemplatename="global"
-                labelalphanametemplatename="global">
-  </bcf:datalist>
-  <bcf:datalist section="3"
-                name="nyt/global//global/global"
-                type="entry"
-                sortingtemplatename="nyt"
-                sortingnamekeytemplatename="global"
-                labelprefix=""
-                uniquenametemplatename="global"
-                labelalphanametemplatename="global">
-  </bcf:datalist>
-  <bcf:datalist section="4"
+  <bcf:datalist section="0"
                 name="nyt/global//global/global"
                 type="entry"
                 sortingtemplatename="nyt"

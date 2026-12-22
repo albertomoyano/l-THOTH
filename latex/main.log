@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  16 DEC 2026 08:06
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  17 DEC 2026 08:44
  restricted system commands enabled.
 **latex/main.tex
 (/home/alberto/00_Produccion/Thoth/latex/main.tex
@@ -2353,152 +2353,106 @@ LaTeX Info: Redefining \% on input line 94.
 ] [2]
 \openout2 = c-a-01-CATALOGOS.aux
  (/home/alberto/00_Produccion/Thoth/latex/c-a-01-CATALOGOS.tex
-\blx@maxsegment@1=\count536
-\blx@sectionciteorder@1=\count537
-Package biblatex Info: Reference section=1 on input line 2.
-Package biblatex Info: Setting label 'refsection:1' on input line 2.
 Capítulo 1.
-Package biblatex Info: Resetting trackers on input line 4.
+Package biblatex Info: Resetting trackers on input line 2.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/sc' will be
-(Font)              scaled to size 16.99188pt on input line 4.
-<media/fig-mural.jpg, id=204, 963.6pt x 641.39626pt>
+(Font)              scaled to size 16.99188pt on input line 2.
+<media/fig-mural.jpg, id=211, 963.6pt x 641.39626pt>
 File: media/fig-mural.jpg Graphic file (type jpg)
 <use media/fig-mural.jpg>
-Package luatex.def Info: media/fig-mural.jpg  used on input line 31.
+Package luatex.def Info: media/fig-mural.jpg  used on input line 29.
 (luatex.def)             Requested size: 327.20671pt x 217.7978pt.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/b/n' will be
-(Font)              scaled to size 10.61993pt on input line 32.
+(Font)              scaled to size 10.61993pt on input line 30.
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
-(Font)              scaled to size 11.7724pt on input line 37.
-LaTeX Info: Redefining \. on input line 40.
-LaTeX Info: Redefining \% on input line 40.
-LaTeX Info: Redefining \. on input line 40.
-LaTeX Info: Redefining \% on input line 40.
+(Font)              scaled to size 11.7724pt on input line 35.
+LaTeX Info: Redefining \. on input line 38.
+LaTeX Info: Redefining \% on input line 38.
+LaTeX Info: Redefining \. on input line 38.
+LaTeX Info: Redefining \% on input line 38.
 [3
 
 
 ]
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
-(Font)              scaled to size 8.8293pt on input line 42.
-LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/sc' will be
-(Font)              scaled to size 10.61993pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/it' will be
-(Font)              scaled to size 10.61993pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
-(Font)              scaled to size 7.07996pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
-(Font)              scaled to size 10.61993pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
-(Font)              scaled to size 5.89996pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(2)/m/n' will be
-(Font)              scaled to size 10.61993pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(2)/m/n' will be
-(Font)              scaled to size 5.89996pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(3)/m/n' will be
-(Font)              scaled to size 10.61993pt on input line 54.
-LaTeX Font Info:    Font shape `TU/LibertinusMath(3)/m/n' will be
-(Font)              scaled to size 5.89996pt on input line 54.
-LaTeX Info: Redefining \. on input line 54.
-LaTeX Info: Redefining \% on input line 54.
-LaTeX Info: Redefining \. on input line 54.
-LaTeX Info: Redefining \% on input line 54.
- [4</home/alberto/00_Produccion/Thoth/media/fig-mural.jpg>]
-Package biblatex Info: Reference section=0 on input line 55.
+(Font)              scaled to size 8.8293pt on input line 40.
 )
 LaTeX Info: Redefining \. on input line 98.
 LaTeX Info: Redefining \% on input line 98.
 LaTeX Info: Redefining \. on input line 98.
 LaTeX Info: Redefining \% on input line 98.
- [5]
+ [4</home/alberto/00_Produccion/Thoth/media/fig-mural.jpg>]
 \openout2 = c-a-02-IMPRENTAS.aux
 
 (/home/alberto/00_Produccion/Thoth/latex/c-a-02-IMPRENTAS.tex
-\blx@maxsegment@2=\count538
-\blx@sectionciteorder@2=\count539
-Package biblatex Info: Reference section=2 on input line 2.
-Package biblatex Info: Setting label 'refsection:2' on input line 2.
- [6
+Capítulo 2.
+Package biblatex Info: Resetting trackers on input line 2.
+)
+LaTeX Info: Redefining \. on input line 102.
+LaTeX Info: Redefining \% on input line 102.
+LaTeX Info: Redefining \. on input line 102.
+LaTeX Info: Redefining \% on input line 102.
+ [5
 
+
+
+
+] [6
 
 
 
 ]
-Capítulo 2.
-Package biblatex Info: Resetting trackers on input line 4.
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
-[7]
-Package biblatex Info: Reference section=0 on input line 32.
-)
-LaTeX Info: Redefining \. on input line 102.
-LaTeX Info: Redefining \% on input line 102.
-LaTeX Info: Redefining \. on input line 102.
-LaTeX Info: Redefining \% on input line 102.
- [8]
 LaTeX Info: Redefining \. on input line 104.
 LaTeX Info: Redefining \% on input line 104.
 LaTeX Info: Redefining \. on input line 104.
 LaTeX Info: Redefining \% on input line 104.
- [9
-
-
-
-] [10]
+ [7] [8]
 \openout2 = c-a-03-DEPOSITO-LEGAL.aux
 
 (/home/alberto/00_Produccion/Thoth/latex/c-a-03-DEPOSITO-LEGAL.tex
-\blx@maxsegment@3=\count540
-\blx@sectionciteorder@3=\count541
-Package biblatex Info: Reference section=3 on input line 2.
-Package biblatex Info: Setting label 'refsection:3' on input line 2.
-
 Capítulo 3.
-Package biblatex Info: Resetting trackers on input line 4.
-Package biblatex Info: Reference section=0 on input line 25.
+Package biblatex Info: Resetting trackers on input line 2.
 )
 LaTeX Info: Redefining \. on input line 108.
 LaTeX Info: Redefining \% on input line 108.
 LaTeX Info: Redefining \. on input line 108.
 LaTeX Info: Redefining \% on input line 108.
- [11
+ [9
 
 
 ]
 \openout2 = c-a-04-TRADUCCIONES.aux
- (/home/alberto/00_Produccion/Thoth/latex/c-a-04-TRADUCCIONES.tex
-\blx@maxsegment@4=\count542
-\blx@sectionciteorder@4=\count543
-Package biblatex Info: Reference section=4 on input line 2.
-Package biblatex Info: Setting label 'refsection:4' on input line 2.
-
-[12
+ (/home/alberto/00_Produccion/Thoth/latex/c-a-04-TRADUCCIONES.tex [10
 
 
 
 
 ]
 Capítulo 4.
-Package biblatex Info: Resetting trackers on input line 4.
-LaTeX Info: Redefining \. on input line 25.
-LaTeX Info: Redefining \% on input line 25.
-LaTeX Info: Redefining \. on input line 25.
-LaTeX Info: Redefining \% on input line 25.
-[13]
-Package biblatex Info: Reference section=0 on input line 26.
+Package biblatex Info: Resetting trackers on input line 2.
 )
 LaTeX Info: Redefining \. on input line 112.
 LaTeX Info: Redefining \% on input line 112.
 LaTeX Info: Redefining \. on input line 112.
 LaTeX Info: Redefining \% on input line 112.
- [14]
+ [11]
 \openout2 = c-bm-10-APENDICE.aux
- (/home/alberto/00_Produccion/Thoth/latex/c-bm-10-APENDICE.tex
+ (/home/alberto/00_Produccion/Thoth/latex/c-bm-10-APENDICE.tex [12
+
+
+
+
+]
 Apéndice A.
 Package biblatex Info: Resetting trackers on input line 2.
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
 (Font)              scaled to size 7.84827pt on input line 10.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
+(Font)              scaled to size 5.89996pt on input line 12.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(2)/m/n' will be
+(Font)              scaled to size 5.89996pt on input line 12.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(3)/m/n' will be
+(Font)              scaled to size 5.89996pt on input line 12.
 LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/b/n' will be
 (Font)              scaled to size 7.75806pt on input line 14.
 )
@@ -2506,12 +2460,7 @@ LaTeX Info: Redefining \. on input line 121.
 LaTeX Info: Redefining \% on input line 121.
 LaTeX Info: Redefining \. on input line 121.
 LaTeX Info: Redefining \% on input line 121.
- [15
-
-
-
-
-] [16
+ [13] [14
 
 
 
@@ -2526,24 +2475,44 @@ LaTeX Info: Redefining \. on input line 133.
 LaTeX Info: Redefining \% on input line 133.
 LaTeX Info: Redefining \. on input line 133.
 LaTeX Info: Redefining \% on input line 133.
-[17
+[15
 
 
-] [18
+] [16
 
 
 
 ]
 Package biblatex Info: Resetting trackers on input line 134.
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/sc' will be
+(Font)              scaled to size 10.61993pt on input line 135.
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/it' will be
+(Font)              scaled to size 10.61993pt on input line 135.
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
+(Font)              scaled to size 7.07996pt on input line 135.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
+(Font)              scaled to size 10.61993pt on input line 135.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(2)/m/n' will be
+(Font)              scaled to size 10.61993pt on input line 135.
+LaTeX Font Info:    Font shape `TU/LibertinusMath(3)/m/n' will be
+(Font)              scaled to size 10.61993pt on input line 135.
+LaTeX Info: Redefining \. on input line 136.
+LaTeX Info: Redefining \% on input line 136.
+LaTeX Info: Redefining \. on input line 136.
+LaTeX Info: Redefining \% on input line 136.
+ [17] [18
+
+]
+Package biblatex Info: Resetting trackers on input line 136.
  (/home/alberto/00_Produccion/Thoth/latex/names.ind
 Package biblatex Info: Resetting trackers on input line 1.
 )
-LaTeX Info: Redefining \. on input line 136.
-LaTeX Info: Redefining \% on input line 136.
-LaTeX Info: Redefining \. on input line 136.
-LaTeX Info: Redefining \% on input line 136.
- [19]
-(/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
+LaTeX Info: Redefining \. on input line 138.
+LaTeX Info: Redefining \% on input line 138.
+LaTeX Info: Redefining \. on input line 138.
+LaTeX Info: Redefining \% on input line 138.
+
+[19] (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
 File: se-pdfdoc.def 2019/11/29 v1.12 stringenc: PDFDocEncoding
 )
 (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-utf32be.def
@@ -2574,25 +2543,25 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 1A6910EE73F2C52A896A611DB8889C05;1862.
+(rerunfilecheck)             Checksum: 330D544DB0CAD12E6CDC46188CD6BFEC;1969.
 Package logreq Info: Writing requests to 'main.run.xml'.
 
 \openout1 = main.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 56096 strings out of 476553
- 305604,2848258 words of node,token memory allocated
- 271111 words of node memory still in use:
-   902 hlist, 12 vlist, 580 rule, 8 ins, 3318 disc, 407 local_par, 52 math, 4689
- glue, 2419 kern, 1150 penalty, 74 margin_kern, 21223 glyph, 3590 attribute, 989
- glue_spec, 1833 attribute_list, 72 write, 112 pdf_literal, 146 pdf_start_link, 
-148 pdf_end_link, 13 pdf_dest, 75 pdf_action, 584 pdf_colorstack, 2 pdf_setmatri
+ 56029 strings out of 476553
+ 305620,2848258 words of node,token memory allocated
+ 265601 words of node memory still in use:
+   895 hlist, 12 vlist, 564 rule, 8 ins, 3232 disc, 394 local_par, 52 math, 4633
+ glue, 2340 kern, 1129 penalty, 73 margin_kern, 20776 glyph, 3518 attribute, 961
+ glue_spec, 1797 attribute_list, 68 write, 112 pdf_literal, 149 pdf_start_link, 
+151 pdf_end_link, 13 pdf_dest, 77 pdf_action, 590 pdf_colorstack, 2 pdf_setmatri
 x, 2 pdf_save, 2 pdf_restore nodes
-   avail lists: 1:4,2:73,3:157,4:102,5:76,6:49,7:1161,8:44,9:149,10:11,11:116
- 76678 multiletter control sequences out of 65536+600000
- 92 fonts using 26874231 bytes
- 113i,8n,125p,974b,3529s stack positions out of 10000i,1000n,20000p,200000b,200000s
+   avail lists: 1:5,2:73,3:222,4:102,5:76,6:49,7:1567,8:44,9:149,10:11,11:116
+ 76611 multiletter control sequences out of 65536+600000
+ 92 fonts using 26874027 bytes
+ 113i,8n,125p,974b,2780s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/Libertinus
 Serif-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus
 -fonts/LibertinusSerif-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/ib
@@ -2600,10 +2569,10 @@ m/plex/IBMPlexSansCondensed-Italic.otf></usr/share/texlive/texmf-dist/fonts/open
 type/ibm/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive/texmf-dist/f
 onts/opentype/ibm/plex/IBMPlexSansCondensed-Regular.otf></usr/share/texlive/texm
 f-dist/fonts/opentype/public/libertinus-fonts/LibertinusSerif-Regular.otf>
-Output written on main.pdf (34 pages, 207104 bytes).
+Output written on main.pdf (34 pages, 205709 bytes).
 
-PDF statistics: 423 PDF objects out of 1000 (max. 8388607)
- 273 compressed objects within 3 object streams
+PDF statistics: 427 PDF objects out of 1000 (max. 8388607)
+ 275 compressed objects within 3 object streams
  85 named destinations out of 1000 (max. 131072)
- 349 words of extra memory for PDF output out of 10000 (max. 100000000)
+ 357 words of extra memory for PDF output out of 10000 (max. 100000000)
 

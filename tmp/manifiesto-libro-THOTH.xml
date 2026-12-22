@@ -5,7 +5,7 @@
     id_proyecto="63"
     nombre_archivo_madre="THOTH"
     idioma_principal="es"
-    lugar_bibliografia="por_capitulo"
+    lugar_bibliografia="consolidada"
     info_libro="tmp/info-libro-THOTH.xml"/>
   <capitulos>
     <capitulo

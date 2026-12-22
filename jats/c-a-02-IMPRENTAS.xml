@@ -28,8 +28,8 @@ imprentas</keyword>
     <keyword>libros de trabajo</keyword>
     <keyword>tiradas</keyword>
   </keywordset>
-  <bibliomisc role="paginas">7-8</bibliomisc>
-  <bibliomisc role="numero-paginas">2</bibliomisc>
+  <bibliomisc role="paginas">5-5</bibliomisc>
+  <bibliomisc role="numero-paginas">1</bibliomisc>
   <legalnotice role="licencia">
     <para>CC BY 4.0</para>
     <para><link xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</link></para>
@@ -79,49 +79,4 @@ Valeria Sosa Quiroga</holder>
     Estos datos no reemplazan el archivo de la editorial, pero permiten responder preguntas que ese archivo, aun completo, quizá no respondería <biblioref linkend="bib-5251-CHARTIER1994"/>.
   </para>
 </section>
-<bibliography>
-  <title>Referencias</title>
-    <biblioentry xml:id="bib-5253-EISENSTEIN1980" pubwork="book">
-      <author>
-        <personname>
-          <surname>Eisenstein</surname>
-          <firstname>Elizabeth L.</firstname>
-        </personname>
-      </author>
-      <citetitle pubwork="book">The printing press as an agent of change</citetitle>
-      <publisher>
-        <publishername>Cambridge University Press</publishername>
-        <address><city>Cambridge</city></address>
-      </publisher>
-      <pubdate>1980</pubdate>
-      <biblioid class="doi">10.1017/CBO9781107049963</biblioid>
-    </biblioentry>
-    <biblioentry xml:id="bib-5252-JOHNS1998" pubwork="book">
-      <author>
-        <personname>
-          <surname>Johns</surname>
-          <firstname>Adrian</firstname>
-        </personname>
-      </author>
-      <citetitle pubwork="book">The nature of the book: Print and knowledge in the making</citetitle>
-      <publisher>
-        <publishername>University of Chicago Press</publishername>
-        <address><city>Chicago</city></address>
-      </publisher>
-      <pubdate>1998</pubdate>
-    </biblioentry>
-    <biblioentry xml:id="bib-5251-CHARTIER1994" pubwork="book">
-      <author>
-        <personname>
-          <surname>Chartier</surname>
-          <firstname>Roger</firstname>
-        </personname>
-      </author>
-      <citetitle pubwork="book">El orden de los libros: Lectores, autores, bibliotecas en Europa entre los siglos XIV y XVIII</citetitle>
-      <publisher>
-        <publishername>Gedisa</publishername>
-        <address><city>Barcelona</city></address>
-      </publisher>
-      <pubdate>1994</pubdate>
-    </biblioentry>
-</bibliography></chapter>
+</chapter>
